@@ -432,7 +432,7 @@
       <div class="ctrl-section">
         <div class="ctrl-label">
           <span id="lblSec1">1. 文獻／實驗方法模型選單</span>
-          <span class="ctrl-val" id="studyCountTag">9 篇獨立模型</span>
+          <span class="ctrl-val" id="studyCountTag">8 篇獨立模型</span>
         </div>
         <div class="filter-row" id="matFilterRow"></div>
         <div class="study-list" id="studyList"></div>
@@ -543,7 +543,7 @@
           sec1: "1. 文獻／實驗方法模型選單",
           sec2: "2. 此文獻專屬實驗／模擬參數",
           sec3: "3. 遷移機制動畫與進度",
-          allFilter: "全部 (9)",
+          allFilter: "全部 (8)",
           playPause: "⏸ 暫停動畫",
           playResume: "▶ 播放動畫",
           stage0: "1. 初始狀態",
@@ -578,7 +578,7 @@
           sec1: "1. Literature & Method Models",
           sec2: "2. Study-Specific Parameters",
           sec3: "3. Mechanism Playback & Progress",
-          allFilter: "All (9)",
+          allFilter: "All (8)",
           playPause: "⏸ Pause",
           playResume: "▶ Play",
           stage0: "1. Initial",
@@ -921,156 +921,6 @@
           }
         },
 
-        /* ---------- a-SiO2 #1: Löper et al. (ACS AMI, 2018) ---------- */
-        {
-          id: "loper2018",
-          mat: "a-SiO2",
-          matLabel: "a-SiO₂",
-          tone: "coral",
-          evidence: "emp",
-          hasChart: false,
-          shortCite: "Löper et al. (ACS AMI, 2018)",
-          fullCite: {
-            zh: "P. Löper et al., ACS Applied Materials & Interfaces (2018) — 超高純無鹼熱氧化 SiO₂ 內嵌 Al–O 單層之 ToF-SIMS 深度剖析",
-            en: "P. Löper et al., ACS Applied Materials & Interfaces (2018) — ToF-SIMS depth profiling of an Al–O monolayer in ultra-pure alkali-free thermal a-SiO₂"
-          },
-          methodTag: {
-            zh: "超高純無鹼熱氧化 SiO₂ · ToF-SIMS (1000°C)",
-            en: "Ultra-Pure Alkali-Free Thermal SiO₂ · ToF-SIMS (1000°C)"
-          },
-          title: {
-            zh: "無鹼乾燥死鎖：過鍵 tricluster (BVS=2.50) 極限阻障",
-            en: "Alkali-Free Dry Deadlock: Over-Bonded Tricluster (BVS=2.50) Wall"
-          },
-          brief: {
-            zh: "1000°C 實測上限 D_max ≤ 4×10⁻¹⁸ cm²/s（1 分鐘僅移動 ≤ 3 Å！）",
-            en: "1000°C strict upper bound D_max ≤ 4×10⁻¹⁸ cm²/s (≤3 Å in 1 min!)"
-          },
-          scopeBadge: {
-            zh: "100% 純非晶無鹼基準 · SIMS 解析上限",
-            en: "100% Pure Amorphous Alkali-Free Benchmark (Upper Bound)",
-            cls: "emp"
-          },
-          contrastMetric: {
-            zh: "D(1000°C) ≤ 4×10⁻¹⁸ cm²/s (1 min ≤ 3 Å)",
-            en: "D(1000°C) ≤ 4×10⁻¹⁸ cm²/s (≤3 Å in 1 min)"
-          },
-          contrastWhy: {
-            zh: "少了 Na⁺ 或 H⁺ 幫忙中和 [AlO₄]⁻，被迫形成 BVS=2.50 過鍵 tricluster，比商用 Infrasil 慢 4–5 個數量級！",
-            en: "Lacking Na⁺/H⁺ to charge-balance [AlO₄]⁻ forces a BVS=2.50 tricluster — 4–5 orders slower than Infrasil!"
-          },
-          defaults: { temp: 1000, mins: 1 },
-          method: {
-            zh: [
-              "<strong>超高純樣品</strong>：在半導體級無鹼、低羥基熱氧化 a-SiO₂ 中夾入一層極薄 Al–O 單層，於 1000°C 乾燥退火（玻璃態 SiO₂ 至 &gt;1100°C 維持 100% 純非晶）。",
-              "<strong>ToF-SIMS 展寬分析</strong>：量測退火前後 Al 尖峰的高斯展寬 Δσ² = 2Dt。",
-              "<strong>為何叫「嚴格上限」</strong>：退火 1 分鐘只動了 ≤ 3 Å，已逼近 SIMS 深度解析極限，代表真實無鹼乾燥 D 只會更小！"
-            ],
-            en: [
-              "<strong>Ultra-pure stack:</strong> Embeds an Al–O monolayer inside alkali-free, dry thermal a-SiO₂ annealed at 1000°C (100% amorphous well past 1100°C).",
-              "<strong>ToF-SIMS profiling:</strong> Extracts D from Gaussian broadening (Δσ² = 2Dt) of the Al delta layer.",
-              "<strong>Strict upper bound:</strong> A 1-min shift of ≤3 Å hits the SIMS depth-resolution limit, meaning true dry intrinsic D is even lower!"
-            ]
-          },
-          findings: {
-            zh: [
-              "<strong>所有氧化物中最硬的阻障層</strong>：1000°C 實測 <strong>D<sub>max</sub> ≤ 4 × 10⁻¹⁸ cm²/s</strong>，幾乎完全凍死。",
-              "<strong>過鍵 tricluster 懲罰</strong>：較大的 Al³⁺ 擠進小籠 SiO₄（r_Al/r_Si = 1.50），沒有 Na⁺/H⁺ 補償只好硬擠成過鍵 <strong>O(AlO₄)₂(SiO₄)（BVS = 2.50!）</strong>，且熱力學上存在 1540°C 不互溶穹頂。",
-              "<strong>雙路鎖死</strong>：想置換得切斷 4.5 eV 超強 Si–O 鍵；想鑽 6 元環空洞又被環壁氧因高場強牢牢吸住（chemical pinning）。"
-            ],
-            en: [
-              "<strong>Stiffest barrier of all 5 oxides:</strong> <strong>D<sub>max</sub> ≤ 4 × 10⁻¹⁸ cm²/s</strong> at 1000°C — virtually immobile.",
-              "<strong>Over-bonded tricluster penalty:</strong> Large Al³⁺ enters tight SiO₄ (r_Al/r_Si = 1.50); without Na⁺/H⁺ compensation it forces <strong>O(AlO₄)₂(SiO₄) (BVS = 2.50!)</strong> inside a 1540°C immiscibility dome.",
-              "<strong>Dual-path deadlock:</strong> Substitutional hops require breaking 4.5 eV Si–O bonds, while 6-ring interstitials are chemically pinned by bridging oxygens."
-            ]
-          },
-          limits: {
-            zh: [
-              "<strong>極怕微量雜質破功</strong>：只要混進一點點 H⁺/–OH（例如 H₂O-ALD）或 Na⁺，就會立刻切換成 Frischat (1969) 模式並暴衝 <strong>4–5 個數量級</strong>。",
-              "<strong>釐清 0.73–0.9 eV 低值</strong>：那是局部空腔短跳、H 擴散（Simon 2014）或表面 TMA ALE 反應，不是乾燥體擴散。"
-            ],
-            en: [
-              "<strong>Extreme impurity sensitivity:</strong> Trace H⁺/–OH (H₂O-ALD) or Na⁺ instantly flips the system to the Frischat (1969) regime — <strong>4–5 orders faster</strong>.",
-              "<strong>Clarifying 0.73–0.9 eV values:</strong> Those reflect local cavity hops, H diffusion (Simon 2014), or surface TMA ALE chemistry — not dry bulk diffusion."
-            ]
-          }
-        },
-
-        /* ---------- a-SiO2 #2: Frischat (1969) & Fielitz / Borchardt ---------- */
-        {
-          id: "frischat1969",
-          mat: "a-SiO2",
-          matLabel: "a-SiO₂",
-          tone: "emerald",
-          evidence: "emp",
-          hasChart: false,
-          shortCite: "Frischat (1969) & Fielitz / Borchardt",
-          fullCite: {
-            zh: "G. H. Frischat (1969, ²⁶Al radiotracer on Infrasil 商用石英玻璃); Fielitz & Borchardt (SIMS 獨立複測)",
-            en: "G. H. Frischat (1969, ²⁶Al radiotracer in commercial Infrasil fused silica); Fielitz & Borchardt (independent SIMS verification)"
-          },
-          methodTag: {
-            zh: "商用石英玻璃 Infrasil (含微量 Na⁺/OH) · ²⁶Al radiotracer + SIMS",
-            en: "Commercial Fused Silica (Trace Na⁺/OH) · ²⁶Al Tracer + SIMS"
-          },
-          title: {
-            zh: "微量 Na⁺／H⁺ 補償解鎖：繞開 tricluster 暴快 10⁴–10⁵×",
-            en: "Trace Na⁺ / H⁺ Charge-Compensated Unlock: 10⁴–10⁵× Faster than Dry"
-          },
-          brief: {
-            zh: "1000°C 實測 D ≈ 1×10⁻¹³ cm²/s、E_a ≈ 3.1–4.7 eV；且 D_O > D_Al > D_Si",
-            en: "1000°C D ≈ 1×10⁻¹³ cm²/s, E_a ≈ 3.1–4.7 eV; verified D_O > D_Al > D_Si"
-          },
-          scopeBadge: {
-            zh: "含微量 Na⁺/OH 補償 · 比超純乾膜快 10⁴–10⁵×",
-            en: "Trace Na⁺/OH Compensated · 10⁴–10⁵× Faster than Ultra-Pure",
-            cls: "emp"
-          },
-          contrastMetric: {
-            zh: "D(1000°C) ≈ 1×10⁻¹³ cm²/s · E_a = 3.1–4.7 eV",
-            en: "D(1000°C) ≈ 1×10⁻¹³ cm²/s · E_a = 3.1–4.7 eV"
-          },
-          contrastWhy: {
-            zh: "同樣在 1000°C 卻比 Löper (2018) 快 4–5 個數量級！關鍵就是微量 Na⁺/H⁺ 幫 [AlO₄]⁻ 做電價補償、避開 tricluster。",
-            en: "At the exact same 1000°C, 4–5 orders faster than Löper (2018) because trace Na⁺/OH neutralizes [AlO₄]⁻ and avoids triclusters!"
-          },
-          defaults: { comp: "h", temp: 1000 },
-          method: {
-            zh: [
-              "<strong>²⁶Al 放射性示蹤（Frischat 1969）</strong>：將極稀放射性 <strong>²⁶Al</strong> 塗在商用熔融石英玻璃（<strong>Infrasil</strong>，內含微量 Na⁺ 與 OH）表面，高溫退火後逐層剝除量活度，完全沒有 SIMS 基體假象。",
-              "<strong>多元素複測（Fielitz &amp; Borchardt）</strong>：同步比較 O、Al、Si 在同類石英玻璃的擴散速率。",
-              "<strong>對應真實含氫 ALD</strong>：質子 H⁺ 形成電中性 <strong>Brønsted acid site Si–O(H)–Al（BVS ≈ 2.00）</strong>，電價補償效果與 Na⁺ 相同，還外加 –OH 剪斷 Si–O–Si 的軟化效應。"
-            ],
-            en: [
-              "<strong>²⁶Al radiotracer (Frischat 1969):</strong> Deposits ultra-dilute radioactive <strong>²⁶Al</strong> on commercial fused silica (<strong>Infrasil</strong>, trace Na⁺/OH) and profiles via serial sectioning (zero SIMS matrix artifact).",
-              "<strong>Multi-species verification (Fielitz &amp; Borchardt):</strong> Establishes the full O, Al, and Si diffusion hierarchy in fused silica.",
-              "<strong>Link to H-bearing ALD:</strong> Trace H⁺ forms neutral <strong>Brønsted acid sites Si–O(H)–Al (BVS ≈ 2.00)</strong>, giving the same charge balance as Na⁺ plus –OH ring scission."
-            ]
-          },
-          findings: {
-            zh: [
-              "<strong>同溫快 4–5 個數量級</strong>：1000°C 測得 <strong>D ≈ 1 × 10⁻¹³ cm²/s</strong>，狠甩超純無鹼 SiO₂（≤ 4×10⁻¹⁸）好幾個量級！",
-              "<strong>電價補償解除過鍵懲罰</strong>：微量 Na⁺ 或 H⁺ 緊鄰 [AlO₄]⁻ 中和負電，讓橋接氧 BVS 維持完美的 <strong>≈ 2.00</strong>，徹底繞開 BVS = 2.50 死鎖。",
-              "<strong>元素速率順序</strong>：明確測出 <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong>，但跨籠仍需斷強鍵故 <strong>E<sub>a</sub> ≈ 3.1–4.7 eV</strong>。"
-            ],
-            en: [
-              "<strong>4–5 orders of magnitude faster at 1000°C:</strong> Measured <strong>D ≈ 1 × 10⁻¹³ cm²/s</strong> (vs. ≤4×10⁻¹⁸ in ultra-pure dry SiO₂)!",
-              "<strong>Charge compensation eliminates triclusters:</strong> Trace Na⁺ or H⁺ pairs with [AlO₄]⁻ to keep bridging oxygen BVS at <strong>≈ 2.00</strong>.",
-              "<strong>Mobility hierarchy:</strong> Directly confirms <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong>, with <strong>E<sub>a</sub> ≈ 3.1–4.7 eV</strong>."
-            ]
-          },
-          limits: {
-            zh: [
-              "<strong>不能套用在無鹼熱氧化 IL SiO₂</strong>：Infrasil 含微量 Na⁺/OH，若拿去估算先進製程超純無鹼 SiO₂ 會嚴重高估 Al 穿透。",
-              "<strong>高溫玻璃態實驗</strong>：測於 800–1100°C，外推到 400–600°C 含水 ALD 需額外考慮非平衡 –OH 鬆弛。"
-            ],
-            en: [
-              "<strong>Not valid for ultra-pure alkali-free IL SiO₂:</strong> Trace Na⁺/OH fundamentally changes the mechanism and would overestimate Al penetration in dry thermal SiO₂.",
-              "<strong>High-T fused silica regime:</strong> Measured at 800–1100°C; extrapolating to 400–600°C wet ALD requires accounting for excess –OH."
-            ]
-          }
-        },
-
         /* ---------- High-k #1: Shong et al. (ACS, 2013) — ALD Surface CLE/PLE ---------- */
         {
           id: "shong2013",
@@ -1215,6 +1065,81 @@
             en: [
               "<strong>[Crystallinity Quarantine] Miotti (2007) ran NO XRD/TEM:</strong> 850–1025°C data serve as thermal-budget reference only, not verified 0%-crystalline proof.",
               "<strong>Tighter a-ZrO₂ amorphous window:</strong> Bulk T<sub>c</sub> is only <strong>300–400°C</strong> (vs. 450–550°C for HfO₂); 0% crystallinity requires &lt;1.5–2 nm confinement or Al-rich intermixing."
+            ]
+          }
+        },
+
+        /* ---------- a-SiO2 (MERGED!): Löper (2018) vs. Frischat (1969) & Fielitz ---------- */
+        {
+          id: "sio2_loper_frischat",
+          mat: "a-SiO2",
+          matLabel: "a-SiO₂",
+          tone: "coral",
+          evidence: "emp",
+          hasChart: true,
+          shortCite: "Löper (2018) vs. Frischat (1969) / Fielitz",
+          fullCite: {
+            zh: "P. Löper et al., ACS AMI (2018, 超高純無鹼熱氧化 SiO₂ ToF-SIMS) vs. G. H. Frischat (1969, Infrasil 商用石英玻璃 ²⁶Al radiotracer) & Fielitz / Borchardt (SIMS 複測)",
+            en: "P. Löper et al., ACS AMI (2018, ultra-pure alkali-free thermal SiO₂ ToF-SIMS) vs. G. H. Frischat (1969, commercial Infrasil ²⁶Al radiotracer) & Fielitz / Borchardt (SIMS)"
+          },
+          methodTag: {
+            zh: "ToF-SIMS (無鹼乾膜) vs. ²⁶Al radiotracer (微量 Na⁺/OH) · 1000°C 對決",
+            en: "ToF-SIMS (Alkali-Free Dry) vs. ²⁶Al Tracer (Trace Na⁺/OH) · 1000°C Contrast"
+          },
+          title: {
+            zh: "同溫 1000°C 差 4–5 個數量級：Löper (60 s ≤ 2.2 Å) vs. Frischat (明確觀察到移動)",
+            en: "4–5 Orders Gap at 1000°C: Löper (≤2.2 Å in 60 s) vs. Frischat (Clear Migration)"
+          },
+          brief: {
+            zh: "無鹼乾膜 1000°C 60 s 移動不超過 2.2 Å；微量 Na⁺/H⁺ 補償解鎖後移動達 ~34.6 nm！",
+            en: "Alkali-free moves ≤2.2 Å (1000°C, 60 s); trace Na⁺/H⁺ unlocks ~34.6 nm migration!"
+          },
+          scopeBadge: {
+            zh: "100% 純非晶雙基準 · 4–5 數量級落差真相",
+            en: "100% Pure Amorphous Dual Benchmark · 4–5 Orders Contrast",
+            cls: "emp"
+          },
+          contrastMetric: {
+            zh: "1000°C 60 s: Löper ≤ 2.2 Å vs. Frischat ~34.6 nm",
+            en: "1000°C 60 s: Löper ≤ 2.2 Å vs. Frischat ~34.6 nm"
+          },
+          contrastWhy: {
+            zh: "兩篇皆為 100% 純非晶 a-SiO₂，卻因「有無微量 Na⁺/H⁺ 補償 [AlO₄]⁻」而決定是否撞上 BVS=2.50 tricluster 死鎖！",
+            en: "Both are 100% amorphous a-SiO₂, yet trace Na⁺/H⁺ compensation of [AlO₄]⁻ decides whether Al hits the BVS=2.50 tricluster deadlock!"
+          },
+          defaults: { studyCase: "loper", comp: "h", temp: 1000, secs: 60 },
+          method: {
+            zh: [
+              "<strong>P. Löper et al. (2018) — 超高純無鹼熱氧化 SiO₂</strong>：在半導體級無鹼、低羥基熱氧化 SiO₂ 中嵌入 Al–O 單層，1000°C 退火 <strong>60 s</strong> 後用 <strong>ToF-SIMS</strong> 量測展寬，實測移動<strong>未超過 2.2 Å</strong>（D<sub>max</sub> ≤ 4×10⁻¹⁸ cm²/s，已達 SIMS 解析下限）。",
+              "<strong>G. H. Frischat (1969) &amp; Fielitz/Borchardt — 商用石英玻璃 Infrasil</strong>：在含微量 Na⁺ 與 OH 的熔融石英玻璃上以真實放射性 <strong>²⁶Al radiotracer</strong>（無 SIMS 基體假象）退火並逐層剝除量活度，清楚量到明顯擴散剖面（D ≈ 1×10⁻¹³ cm²/s）。",
+              "<strong>共同點</strong>：玻璃態 a-SiO₂ 在 1000°C 均為 <strong>100% 純非晶</strong>，完全排除結晶與晶界干擾。"
+            ],
+            en: [
+              "<strong>P. Löper et al. (2018) — Ultra-pure alkali-free thermal SiO₂:</strong> Anneals an Al–O monolayer in dry alkali-free SiO₂ at 1000°C for <strong>60 s</strong> and profiles via <strong>ToF-SIMS</strong>, measuring <strong>≤ 2.2 Å</strong> shift (D<sub>max</sub> ≤ 4×10⁻¹⁸ cm²/s, SIMS resolution limit).",
+              "<strong>G. H. Frischat (1969) &amp; Fielitz/Borchardt — Commercial Infrasil glass:</strong> Uses true radioactive <strong>²⁶Al radiotracer</strong> sectioning (zero SIMS matrix artifact) in fused silica containing trace Na⁺/OH, observing clear diffusion (D ≈ 1×10⁻¹³ cm²/s).",
+              "<strong>Shared rigor:</strong> Both are <strong>100% pure amorphous</strong> at 1000°C with zero crystallization or grain boundaries."
+            ]
+          },
+          findings: {
+            zh: [
+              "<strong>驚人對比（1000°C, 60 s）</strong>：Löper 無鹼乾膜移動 <strong>≤ 2.2 Å（小於一個化學鍵長！）</strong>；Frischat 商用石英玻璃則明確移動約 <strong>34.6 nm（~346 Å）</strong>，擴散係數 D 相差高達 <strong>4–5 個數量級</strong>！",
+              "<strong>為何 Löper 幾乎凍死？</strong>：較大的 Al³⁺ 進入小籠 SiO₄（r_Al/r_Si = 1.50），沒有 Na⁺/H⁺ 幫忙中和 [AlO₄]⁻ 負電，被迫形成過鍵 <strong>tricluster O(AlO₄)₂(SiO₄)（BVS = 2.50!）</strong>，加上 4.5 eV 剛性 Si–O 鍵與 6 元環壁釘扎。",
+              "<strong>為何 Frischat 能觀察到移動？</strong>：Infrasil 內微量 <strong>Na⁺ 或 H⁺</strong> 緊鄰 [AlO₄]⁻ 完成電價補償（形成電中性 <strong>Si–O(H)–Al Brønsted acid site</strong>，BVS 回到 <strong>≈ 2.00</strong>），直接繞開 tricluster 死鎖！同時測得 <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong>、E<sub>a</sub> ≈ 3.1–4.7 eV。"
+            ],
+            en: [
+              "<strong>Stark 1000°C, 60 s contrast:</strong> Löper's alkali-free dry SiO₂ moves <strong>≤ 2.2 Å (less than one bond length!)</strong>, whereas Frischat's Infrasil clearly moves <strong>~34.6 nm (~346 Å)</strong> — a <strong>4–5 order-of-magnitude gap in D</strong>!",
+              "<strong>Why Löper stays frozen:</strong> Large Al³⁺ in tight SiO₄ (r_Al/r_Si = 1.50) lacks Na⁺/H⁺ to balance [AlO₄]⁻, forcing over-bonded <strong>tricluster O(AlO₄)₂(SiO₄) (BVS = 2.50!)</strong> plus 4.5 eV Si–O wall pinning.",
+              "<strong>Why Frischat observes migration:</strong> Trace <strong>Na⁺ or H⁺</strong> neutralizes [AlO₄]⁻ (forming neutral <strong>Si–O(H)–Al Brønsted acid sites</strong>, BVS <strong>≈ 2.00</strong>), bypassing tricluster deadlock! Also confirms <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong> (E<sub>a</sub> ≈ 3.1–4.7 eV)."
+            ]
+          },
+          limits: {
+            zh: [
+              "<strong>半導體製程啟示</strong>：超純無鹼熱氧化 IL SiO₂ 應參考 <strong>Löper (2018)</strong>；但若製程採用含氫 <strong>H₂O-ALD</strong> 或存在 ppm 級水氣／鹼污染，行為會瞬間滑向 <strong>Frischat (1969)</strong> 模式！",
+              "<strong>釐清文獻 0.73–0.9 eV 低值</strong>：那是局部空腔短跳、H 擴散（Simon 2014）或 250°C 表面 TMA ALE 化學反應，絕非乾燥巨觀體擴散。"
+            ],
+            en: [
+              "<strong>Semiconductor takeaway:</strong> Ultra-pure alkali-free thermal IL SiO₂ follows <strong>Löper (2018)</strong>, whereas H-bearing <strong>H₂O-ALD</strong> or trace alkali contamination flips rapidly toward the <strong>Frischat (1969)</strong> regime!",
+              "<strong>Clarifying 0.73–0.9 eV values:</strong> Those correspond to local cavity hops, H diffusion (Simon 2014), or surface TMA ALE chemistry — not dry macroscopic diffusion."
             ]
           }
         },
@@ -1399,8 +1324,8 @@
         var mats = [
           { id: "ALL", lbl: ui.allFilter },
           { id: "a-Al2O3", lbl: "a-Al₂O₃ (4)" },
-          { id: "a-SiO2", lbl: "a-SiO₂ (2)" },
           { id: "a-HK", lbl: "a-HfO₂/ZrO₂ (2)" },
+          { id: "a-SiO2", lbl: "a-SiO₂ (1)" },
           { id: "a-La2O3", lbl: "a-La₂O₃ (1)" }
         ];
         document.getElementById("matFilterRow").innerHTML = mats.map(function (m) {
@@ -1486,33 +1411,39 @@
                 '<button type="button" class="seg-btn' + (!p.showXe ? " is-active" : "") + '" data-param-bool="showXe" data-val="false">' + (en ? "Hide Marker" : "隱藏標記層") + '</button>' +
               '</div>' +
             '</div>';
-        } else if (id === "loper2018") {
-          var D = 4e-18 * Math.exp(-3.4 / 8.617e-5 * (1 / (p.temp + 273.15) - 1 / 1273.15));
-          var L_ang = Math.sqrt(2 * D * p.mins * 60) * 1e8;
+        } else if (id === "sio2_loper_frischat") {
+          var isLoper = p.studyCase === "loper";
+          var dLoper = 4e-18 * Math.exp(-3.4 / 8.617e-5 * (1 / (p.temp + 273.15) - 1 / 1273.15));
+          var dFrisch = 1e-13 * Math.exp(-3.5 / 8.617e-5 * (1 / (p.temp + 273.15) - 1 / 1273.15));
+          var lLoperA = Math.sqrt(2 * dLoper * p.secs) * 1e8;
+          var lFrischNm = Math.sqrt(2 * dFrisch * p.secs) * 1e7;
           html +=
             '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Dry Anneal Temp (Löper 2018)" : "乾燥退火溫度（Löper 2018）") + '</span><span class="ctrl-val">' + p.temp + ' °C</span></div>' +
-              '<input type="range" data-param="temp" min="700" max="1100" step="25" value="' + p.temp + '">' +
-            '</div>' +
-            '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Anneal Duration" : "退火時間") + '</span><span class="ctrl-val">' + p.mins + ' min</span></div>' +
-              '<input type="range" data-param="mins" min="1" max="60" step="1" value="' + p.mins + '">' +
-              '<div class="param-note">' + (en
-                ? ("Upper-bound length L = √(2Dt) ≤ <strong>" + L_ang.toFixed(1) + " Å</strong> (1000°C, 1 min ≈ 2.2–3.0 Å!)")
-                : ("上限擴散長度 L = √(2Dt) ≤ <strong>" + L_ang.toFixed(1) + " Å</strong>（1000°C 1 分鐘僅 ~2.2–3.0 Å！）")) + '</div>' +
-            '</div>';
-        } else if (id === "frischat1969") {
-          html +=
-            '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Charge Compensator Species" : "電價補償載體") + '</span></div>' +
+              '<div class="param-head"><span>' + (en ? "Select Study Regime to Visualize" : "切換比較兩篇 a-SiO₂ 文獻情境") + '</span></div>' +
               '<div class="seg-group">' +
-                '<button type="button" class="seg-btn tone-emerald' + (p.comp === "h" ? " is-active" : "") + '" data-param-str="comp" data-val="h">' + (en ? "Trace H⁺ / –OH<br><span style='font-size:9.8px;opacity:0.8'>Si–O(H)–Al</span>" : "痕量 H⁺ / –OH<br><span style='font-size:9.8px;opacity:0.8'>Si–O(H)–Al 位點</span>") + '</button>' +
-                '<button type="button" class="seg-btn tone-amber' + (p.comp === "na" ? " is-active" : "") + '" data-param-str="comp" data-val="na">' + (en ? "Trace Na⁺<br><span style='font-size:9.8px;opacity:0.8'>Infrasil Glass</span>" : "微量 Na⁺<br><span style='font-size:9.8px;opacity:0.8'>Infrasil 石英玻璃</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-coral' + (isLoper ? " is-active" : "") + '" data-param-str="studyCase" data-val="loper">' + (en ? "Löper (2018)<br><span style='font-size:9.6px;opacity:0.82'>Ultra-Pure Dry (≤2.2 Å)</span>" : "Löper (2018)<br><span style='font-size:9.6px;opacity:0.82'>無鹼乾膜 (≤2.2 Å)</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-emerald' + (!isLoper ? " is-active" : "") + '" data-param-str="studyCase" data-val="frischat">' + (en ? "Frischat (1969)<br><span style='font-size:9.6px;opacity:0.82'>Trace Na⁺/OH (~34.6 nm)</span>" : "Frischat (1969)<br><span style='font-size:9.6px;opacity:0.82'>微量 Na⁺/OH (~34.6 nm)</span>") + '</button>' +
               '</div>' +
-            '</div>' +
+            '</div>';
+          if (!isLoper) {
+            html +=
+              '<div class="param-box">' +
+                '<div class="param-head"><span>' + (en ? "Charge Compensator Species" : "電價補償載體") + '</span></div>' +
+                '<div class="seg-group">' +
+                  '<button type="button" class="seg-btn tone-emerald' + (p.comp === "h" ? " is-active" : "") + '" data-param-str="comp" data-val="h">' + (en ? "Trace H⁺ / –OH<br><span style='font-size:9.6px;opacity:0.8'>Si–O(H)–Al</span>" : "痕量 H⁺ / –OH<br><span style='font-size:9.6px;opacity:0.8'>Si–O(H)–Al</span>") + '</button>' +
+                  '<button type="button" class="seg-btn tone-amber' + (p.comp === "na" ? " is-active" : "") + '" data-param-str="comp" data-val="na">' + (en ? "Trace Na⁺<br><span style='font-size:9.6px;opacity:0.8'>Infrasil Glass</span>" : "微量 Na⁺<br><span style='font-size:9.6px;opacity:0.8'>Infrasil 玻璃</span>") + '</button>' +
+                '</div>' +
+              '</div>';
+          }
+          html +=
             '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Anneal Temp (²⁶Al Tracer)" : "退火溫度（²⁶Al 示蹤）") + '</span><span class="ctrl-val">' + p.temp + ' °C</span></div>' +
-              '<input type="range" data-param="temp" min="800" max="1100" step="25" value="' + p.temp + '">' +
+              '<div class="param-head"><span>' + (en ? "Anneal Temp (Baseline: 1000°C)" : "退火溫度（基準：1000°C）") + '</span><span class="ctrl-val">' + p.temp + ' °C</span></div>' +
+              '<input type="range" data-param="temp" min="700" max="1100" step="25" value="' + p.temp + '">' +
+              '<div class="param-head" style="margin-top:4px;"><span>' + (en ? "Anneal Time (Baseline: 60 s)" : "退火時間（基準：60 s）") + '</span><span class="ctrl-val">' + p.secs + ' s</span></div>' +
+              '<input type="range" data-param="secs" min="10" max="300" step="10" value="' + p.secs + '">' +
+              '<div class="param-note">' + (en
+                ? ("Live L = √(2Dt): Löper ≤ <strong>" + lLoperA.toFixed(1) + " Å</strong> vs. Frischat ≈ <strong>" + lFrischNm.toFixed(1) + " nm</strong>")
+                : ("即時計算 L = √(2Dt)：Löper ≤ <strong>" + lLoperA.toFixed(1) + " Å</strong> vs. Frischat ≈ <strong>" + lFrischNm.toFixed(1) + " nm</strong>")) + '</div>' +
             '</div>';
         } else if (id === "shong2013") {
           html +=
@@ -1894,6 +1825,42 @@
           out.push('<text x="' + x1 + '" y="200" fill="var(--text-muted)" font-size="10.5" font-weight="700" text-anchor="middle">Next Soft Cage</text>');
         }
 
+        /* --- CHART 4B: Merged a-SiO2 Comparison (Löper 2018 vs. Frischat 1969) --- */
+        else if (id === "sio2_loper_frischat") {
+          var isLoper = prm.studyCase === "loper";
+          var dL = 4e-18 * Math.exp(-3.4 / 8.617e-5 * (1 / (prm.temp + 273.15) - 1 / 1273.15));
+          var dF = 1e-13 * Math.exp(-3.5 / 8.617e-5 * (1 / (prm.temp + 273.15) - 1 / 1273.15));
+          var lLA = Math.sqrt(2 * dL * prm.secs) * 1e8;
+          var lFNm = Math.sqrt(2 * dF * prm.secs) * 1e7;
+
+          titleEl.textContent = en
+            ? ("Side-by-Side a-SiO₂ Benchmark (" + prm.temp + "°C, " + prm.secs + " s): Löper (2018) vs. Frischat (1969)")
+            : ("a-SiO₂ 兩篇文獻直接對比（" + prm.temp + "°C, " + prm.secs + " s）：Löper (2018) vs. Frischat (1969)");
+          tagEl.textContent = "Gap: 10⁴–10⁵× in D · ≤ " + lLA.toFixed(1) + " Å vs. " + lFNm.toFixed(1) + " nm";
+
+          out.push('<rect x="16" y="14" width="424" height="192" rx="10" fill="' + (isLoper ? "var(--coral-bg)" : "var(--bg-card)") + '" stroke="' + (isLoper ? "var(--coral)" : "var(--border-subtle)") + '" stroke-width="' + (isLoper ? "2" : "1.2") + '"/>');
+          out.push('<text x="32" y="38" fill="var(--coral-strong)" font-size="12" font-weight="800">P. Löper et al. (ACS AMI, 2018) — ' + (en ? "Ultra-Pure Alkali-Free" : "超高純無鹼熱氧化 SiO₂") + '</text>');
+          out.push('<text x="32" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≤ 4 × 10⁻¹⁸ cm²/s (ToF-SIMS Upper Bound)" : "擴散係數 D(1000°C)：≤ 4 × 10⁻¹⁸ cm²/s（ToF-SIMS 解析上限）") + '</text>');
+          out.push('<rect x="32" y="72" width="388" height="16" rx="8" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
+          out.push('<rect x="32" y="72" width="16" height="16" rx="8" fill="var(--coral)"/>');
+          out.push('<text x="58" y="84" fill="var(--coral-strong)" font-size="10.2" font-weight="900">L = √(2Dt) ≤ ' + lLA.toFixed(1) + ' Å (' + (en ? "Less than 1 bond length!" : "不到一個化學鍵長，幾乎不動！") + ')</text>');
+          out.push('<text x="32" y="114" fill="var(--text-primary)" font-size="10.8" font-weight="800">' + (en ? "Why frozen:" : "為何幾乎凍死：") + '</text>');
+          out.push('<text x="32" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "No Na⁺/H⁺ to balance [AlO₄]⁻ → Over-bonded tricluster (BVS = 2.50!)" : "無 Na⁺/H⁺ 補償 [AlO₄]⁻ → 被迫擠成過鍵 tricluster（BVS = 2.50!）") + '</text>');
+          out.push('<text x="32" y="154" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "4.5 eV rigid Si–O wall + 6-ring oxygen chemical pinning" : "4.5 eV 剛性 Si–O 鍵高牆 ＋ 6 元環壁氧化學釘扎") + '</text>');
+          out.push('<text x="32" y="182" fill="var(--coral-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ≤ 2.2 Å" : "▸ 1000°C 退火 60 s 實測基準：移動不超過 2.2 Å") + '</text>');
+
+          out.push('<rect x="460" y="14" width="424" height="192" rx="10" fill="' + (!isLoper ? "var(--emerald-bg)" : "var(--bg-card)") + '" stroke="' + (!isLoper ? "var(--emerald)" : "var(--border-subtle)") + '" stroke-width="' + (!isLoper ? "2" : "1.2") + '"/>');
+          out.push('<text x="476" y="38" fill="var(--emerald-strong)" font-size="12" font-weight="800">G. H. Frischat (1969) &amp; Fielitz — ' + (en ? "Infrasil (Trace Na⁺/OH)" : "商用石英玻璃 Infrasil") + '</text>');
+          out.push('<text x="476" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≈ 1 × 10⁻¹³ cm²/s (²⁶Al Radiotracer)" : "擴散係數 D(1000°C)：≈ 1 × 10⁻¹³ cm²/s（²⁶Al radiotracer）") + '</text>');
+          out.push('<rect x="476" y="72" width="388" height="16" rx="8" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
+          out.push('<rect x="476" y="72" width="356" height="16" rx="8" fill="var(--emerald)"/>');
+          out.push('<text x="486" y="84" fill="#052e16" font-size="10.2" font-weight="900">L ≈ ' + lFNm.toFixed(1) + ' nm (~' + (lFNm * 10).toFixed(0) + ' Å · 10⁴–10⁵× faster D!)</text>');
+          out.push('<text x="476" y="114" fill="var(--text-primary)" font-size="10.8" font-weight="800">' + (en ? "Why migration is observed:" : "為何能明確觀察到移動：") + '</text>');
+          out.push('<text x="476" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "Trace Na⁺ / H⁺ neutralizes [AlO₄]⁻ → BVS ≈ 2.00 (no tricluster!)" : "微量 Na⁺ / H⁺ 中和 [AlO₄]⁻ → BVS ≈ 2.00（徹底免除過鍵死鎖！）") + '</text>');
+          out.push('<text x="476" y="154" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "Directly measured D_O > D_Al > D_Si, E_a ≈ 3.1–4.7 eV" : "實測確認 D_O > D_Al > D_Si，活化能 E_a ≈ 3.1–4.7 eV") + '</text>');
+          out.push('<text x="476" y="182" fill="var(--emerald-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ~34.6 nm (>150× farther!)" : "▸ 1000°C 退火 60 s 基準：移動約 34.6 nm（距離多 150 倍以上！）") + '</text>');
+        }
+
         /* --- CHART 5: Cheng & Navrotsky + FPMD — 3-Regime Al vs La Mobility Chart --- */
         else if (id === "cheng2003_fpmd") {
           titleEl.textContent = en
@@ -2204,89 +2171,92 @@
                 : (en ? "<strong>3. RBS/TEM Reads t_Al = 0.40–0.43:</strong> ~42% new oxide grows outside Xe (Al³⁺) and ~58% inside (O²⁻/OH⁻)." : "<strong>3. RBS/TEM 讀出 t<sub>Al</sub> = 0.40–0.43</strong>：Xe 外側長出 ~42% 新膜、內側 ~58%，直接證實雙向同遷！"));
         }
 
-        /* --- 5. Löper et al. (2018) — Dry Alkali-Free a-SiO2 Deadlock --- */
-        else if (id === "loper2018") {
-          var push = Math.sin(pRaw * Math.PI);
-          var alX = 342 + push * 58, alY = 232;
-          out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--coral)" fill-opacity="0.05" stroke="var(--coral)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/>');
-          out.push('<text x="460" y="66" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en ? "Löper (2018) Ultra-Pure Alkali-Free a-SiO₂: Over-Bonded Tricluster O(AlO₄)₂(SiO₄) (BVS=2.50!) + Rigid Si–O Wall" : "Löper (2018) 超高純無鹼乾燥 a-SiO₂：過鍵 tricluster O(AlO₄)₂(SiO₄) (BVS=2.50!) ＋ 剛性 4.5 eV Si–O 環壁死鎖") + '</text>');
-
-          var oOld = { x: 242, y: 232 }, oTop = { x: 460, y: 132 }, oMid = { x: 454, y: 254 }, oBot = { x: 460, y: 332 }, oNew = { x: 678, y: 232 };
-          [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
-            out.push('<line x1="' + sn.x + '" y1="' + sn.y + '" x2="' + (sn.x < 300 ? oOld.x : (sn.x > 600 ? oNew.x : oTop.x)) + '" y2="' + (sn.x < 300 ? oOld.y : (sn.x > 600 ? oNew.y : oTop.y)) + '" stroke="var(--svg-bond)" stroke-width="2.1"/>');
-            out.push('<circle cx="' + sn.x + '" cy="' + sn.y + '" r="14.5" fill="var(--svg-host-fill)" stroke="var(--coral)" stroke-width="1.8"/>');
-            out.push('<text x="' + sn.x + '" y="' + (sn.y + 4) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Si⁴⁺</text>');
-          });
-          out.push('<line x1="560" y1="90" x2="' + oTop.x + '" y2="' + oTop.y + '" stroke="var(--coral)" stroke-width="2.6"/>');
-          out.push('<circle cx="564" cy="88" r="14" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="1.9"/>');
-          out.push('<text x="564" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="800" text-anchor="middle">Al</text>');
-          out.push('<text x="646" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="900">BVS = 2.50!</text>');
-
-          [oOld, oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--coral)" stroke-width="2.8"/>'); });
-          if (push > 0.35) {
-            out.push('<line x1="485" y1="168" x2="485" y2="296" stroke="var(--coral)" stroke-width="3" stroke-dasharray="6 4" opacity="' + push.toFixed(2) + '"/>');
-            out.push('<text x="542" y="236" fill="var(--coral-strong)" font-size="11" font-weight="900" opacity="' + push.toFixed(2) + '">' + (en ? "3.1–3.6 eV Wall!" : "3.1–3.6 eV 死鎖高牆！") + '</text>');
-          }
-          [{ pt: oOld, lbl: "O₁", c: "var(--svg-oxy-stroke)" }, { pt: oTop, lbl: "O*", c: "var(--coral)" }, { pt: oMid, lbl: "O₃", c: "var(--svg-oxy-stroke)" }, { pt: oBot, lbl: "O₄", c: "var(--svg-oxy-stroke)" }, { pt: oNew, lbl: "O₅", c: "var(--svg-oxy-stroke)" }].forEach(function (o) {
-            out.push('<circle cx="' + o.pt.x + '" cy="' + o.pt.y + '" r="14" fill="var(--svg-oxy-fill)" stroke="' + o.c + '" stroke-width="2.2"/>');
-            out.push('<text x="' + o.pt.x + '" y="' + (o.pt.y + 4) + '" fill="var(--text-primary)" font-size="10.5" font-weight="800" text-anchor="middle">' + o.lbl + '</text>');
-          });
-          out.push('<circle cx="' + alX + '" cy="' + alY + '" r="23" fill="var(--coral)" fill-opacity="0.22"/>');
-          out.push('<circle cx="' + alX + '" cy="' + alY + '" r="18" fill="var(--coral)" stroke="#fff" stroke-width="2"/>');
-          out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
-
-          var Dval = 4e-18 * Math.exp(-3.4 / 8.617e-5 * (1 / (prm.temp + 273.15) - 1 / 1273.15));
-          var L_a = Math.sqrt(2 * Dval * prm.mins * 60) * 1e8;
-          hudLeft = '<div class="hud-chip is-coral"><span class="k">D<sub>max</sub>(1000°C)</span> ≤ 4×10⁻¹⁸ cm²/s</div><div class="hud-chip is-coral"><span class="k">BVS(O*)</span> 2.50 (+0.50!)</div><div class="hud-chip"><span class="k">L = √2Dt</span> ≤ ' + L_a.toFixed(1) + ' Å</div>';
-          hudRight = '<span class="k">ToF-SIMS</span> ' + (en ? "Alkali-Free Deadlock" : "無鹼超純乾燥死鎖");
-          narr = en
-            ? "<strong>Alkali-Free Deadlock (Löper 2018):</strong> Without Na⁺ or H⁺ to neutralize [AlO₄]⁻, Al³⁺ forces a BVS=2.50 tricluster and moves ≤ " + L_a.toFixed(1) + " Å at " + prm.temp + "°C (" + prm.mins + " min)."
-            : "<strong>無鹼乾燥死鎖（Löper 2018）</strong>：沒有 Na⁺/H⁺ 補償 [AlO₄]⁻，被迫形成 BVS=2.50 過鍵 tricluster，在 " + prm.temp + "°C 退火 " + prm.mins + " 分鐘總位移上限仍僅 ≤ " + L_a.toFixed(1) + " Å！";
-        }
-
-        /* --- 6. Frischat (1969) — Trace Na+/H+ Compensated Unlock --- */
-        else if (id === "frischat1969") {
+        /* --- 5. MERGED a-SiO2: Löper (2018) Deadlock vs. Frischat (1969) Compensated Unlock --- */
+        else if (id === "sio2_loper_frischat") {
+          var isLoper = prm.studyCase === "loper";
           var isH = prm.comp === "h";
-          var alX = lerp(332, 588, s), alY = 232 - saddleBell * 12;
-          out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--emerald)" fill-opacity="0.05" stroke="var(--emerald)" stroke-opacity="0.42" stroke-width="1.8" stroke-dasharray="5 4"/>');
-          out.push('<text x="460" y="66" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (isH
-            ? (en ? "Proton Compensation (Brønsted Site): Trace H⁺ Forms Si–O(H)–Al (BVS≈2.00) & Unlocks 10⁴–10⁵× Faster Hop!" : "質子補償破冰：痕量 H⁺ 形成 Brønsted acid site Si–O(H)–Al (BVS≈2.00)，繞開 tricluster 暴快 10⁴–10⁵×！")
-            : (en ? "Frischat (1969) Infrasil Glass: Trace Na⁺ Neutralizes [AlO₄]⁻ (BVS≈2.00) → D(1000°C) ≈ 1×10⁻¹³ cm²/s!" : "Frischat (1969) Infrasil 石英玻璃：微量 Na⁺ 中和 [AlO₄]⁻ (BVS≈2.00) → 1000°C D ≈ 1×10⁻¹³ cm²/s！")) + '</text>');
+          var dL = 4e-18 * Math.exp(-3.4 / 8.617e-5 * (1 / (prm.temp + 273.15) - 1 / 1273.15));
+          var dF = 1e-13 * Math.exp(-3.5 / 8.617e-5 * (1 / (prm.temp + 273.15) - 1 / 1273.15));
+          var lLA = Math.sqrt(2 * dL * prm.secs) * 1e8;
+          var lFNm = Math.sqrt(2 * dF * prm.secs) * 1e7;
 
-          var oOld = { x: 242 - s * 10, y: 232 }, oTop = { x: 460, y: 132 + saddleBell * 8 }, oMid = { x: 454 + lerp(-14, 14, s), y: 254 }, oBot = { x: 460, y: 332 - saddleBell * 8 }, oNew = { x: 678 + (1 - s) * 10, y: 232 };
-          [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
-            out.push('<line x1="' + sn.x + '" y1="' + sn.y + '" x2="' + (sn.x < 300 ? oOld.x : (sn.x > 600 ? oNew.x : oTop.x)) + '" y2="' + (sn.x < 300 ? oOld.y : (sn.x > 600 ? oNew.y : oTop.y)) + '" stroke="var(--svg-bond)" stroke-width="2"/>');
-            out.push('<circle cx="' + sn.x + '" cy="' + sn.y + '" r="14" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="1.8"/>');
-            out.push('<text x="' + sn.x + '" y="' + (sn.y + 4) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Si⁴⁺</text>');
-          });
-          if (isH) {
-            var hx = oTop.x + 24, hy = oTop.y - 16;
-            out.push('<line x1="' + oTop.x + '" y1="' + oTop.y + '" x2="' + hx + '" y2="' + hy + '" stroke="var(--emerald)" stroke-width="2.4"/>');
-            out.push('<circle cx="' + hx + '" cy="' + hy + '" r="11" fill="var(--emerald)" stroke="#fff" stroke-width="1.5"/>');
-            out.push('<text x="' + hx + '" y="' + (hy + 3.5) + '" fill="#052e16" font-size="9.5" font-weight="900" text-anchor="middle">H⁺</text>');
-            out.push('<text x="' + (hx + 66) + '" y="' + (hy + 3) + '" fill="var(--emerald-strong)" font-size="10.2" font-weight="800">Si–O(H)–Al (BVS≈2.00)</text>');
+          if (isLoper) {
+            var push = Math.sin(pRaw * Math.PI);
+            var alX = 342 + push * 58, alY = 232;
+            out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--coral)" fill-opacity="0.05" stroke="var(--coral)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/>');
+            out.push('<text x="460" y="66" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en ? "Löper (2018) Ultra-Pure Alkali-Free a-SiO₂: Over-Bonded Tricluster (BVS=2.50!) → ≤ 2.2 Å in 60 s at 1000°C!" : "Löper (2018) 超高純無鹼 a-SiO₂：過鍵 tricluster (BVS=2.50!) 死鎖 → 1000°C 60 s 移動不超過 2.2 Å！") + '</text>');
+
+            var oOld = { x: 242, y: 232 }, oTop = { x: 460, y: 132 }, oMid = { x: 454, y: 254 }, oBot = { x: 460, y: 332 }, oNew = { x: 678, y: 232 };
+            [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
+              out.push('<line x1="' + sn.x + '" y1="' + sn.y + '" x2="' + (sn.x < 300 ? oOld.x : (sn.x > 600 ? oNew.x : oTop.x)) + '" y2="' + (sn.x < 300 ? oOld.y : (sn.x > 600 ? oNew.y : oTop.y)) + '" stroke="var(--svg-bond)" stroke-width="2.1"/>');
+              out.push('<circle cx="' + sn.x + '" cy="' + sn.y + '" r="14.5" fill="var(--svg-host-fill)" stroke="var(--coral)" stroke-width="1.8"/>');
+              out.push('<text x="' + sn.x + '" y="' + (sn.y + 4) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Si⁴⁺</text>');
+            });
+            out.push('<line x1="560" y1="90" x2="' + oTop.x + '" y2="' + oTop.y + '" stroke="var(--coral)" stroke-width="2.6"/>');
+            out.push('<circle cx="564" cy="88" r="14" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="1.9"/>');
+            out.push('<text x="564" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="800" text-anchor="middle">Al</text>');
+            out.push('<text x="646" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="900">BVS = 2.50!</text>');
+
+            [oOld, oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--coral)" stroke-width="2.8"/>'); });
+            if (push > 0.35) {
+              out.push('<line x1="485" y1="168" x2="485" y2="296" stroke="var(--coral)" stroke-width="3" stroke-dasharray="6 4" opacity="' + push.toFixed(2) + '"/>');
+              out.push('<text x="542" y="236" fill="var(--coral-strong)" font-size="11" font-weight="900" opacity="' + push.toFixed(2) + '">' + (en ? "Deadlock Wall!" : "過鍵死鎖高牆！") + '</text>');
+            }
+            [{ pt: oOld, lbl: "O₁", c: "var(--svg-oxy-stroke)" }, { pt: oTop, lbl: "O*", c: "var(--coral)" }, { pt: oMid, lbl: "O₃", c: "var(--svg-oxy-stroke)" }, { pt: oBot, lbl: "O₄", c: "var(--svg-oxy-stroke)" }, { pt: oNew, lbl: "O₅", c: "var(--svg-oxy-stroke)" }].forEach(function (o) {
+              out.push('<circle cx="' + o.pt.x + '" cy="' + o.pt.y + '" r="14" fill="var(--svg-oxy-fill)" stroke="' + o.c + '" stroke-width="2.2"/>');
+              out.push('<text x="' + o.pt.x + '" y="' + (o.pt.y + 4) + '" fill="var(--text-primary)" font-size="10.5" font-weight="800" text-anchor="middle">' + o.lbl + '</text>');
+            });
+            out.push('<circle cx="' + alX + '" cy="' + alY + '" r="23" fill="var(--coral)" fill-opacity="0.22"/>');
+            out.push('<circle cx="' + alX + '" cy="' + alY + '" r="18" fill="var(--coral)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
+
+            hudLeft = '<div class="hud-chip is-coral"><span class="k">Löper D<sub>max</sub></span> ≤ 4×10⁻¹⁸ cm²/s</div><div class="hud-chip is-coral"><span class="k">BVS(O*)</span> 2.50 (+0.50!)</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≤ ' + lLA.toFixed(1) + ' Å</div>';
+            hudRight = '<span class="k">ToF-SIMS</span> ' + (en ? "Alkali-Free Deadlock" : "無鹼乾膜幾乎不動");
+            narr = en
+              ? "<strong>Löper (2018) Alkali-Free Deadlock:</strong> Without Na⁺ or H⁺ to neutralize [AlO₄]⁻, Al³⁺ forces a BVS=2.50 tricluster and moves ≤ " + lLA.toFixed(1) + " Å at " + prm.temp + "°C for " + prm.secs + " s. Switch left to Frischat (1969) to see the 10⁴–10⁵× jump!"
+              : "<strong>Löper (2018) 無鹼乾膜死鎖</strong>：少了 Na⁺/H⁺ 補償 [AlO₄]⁻，被迫生成 BVS=2.50 過鍵 tricluster，在 " + prm.temp + "°C 退火 " + prm.secs + " s 總位移仍 ≤ " + lLA.toFixed(1) + " Å！點擊左側切換 Frischat (1969) 立刻看補償後如何暴衝 4–5 個數量級！";
           } else {
-            var nax = alX + 18, nay = alY - 52;
-            out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + nax + '" y2="' + nay + '" stroke="var(--amber)" stroke-width="1.8" stroke-dasharray="3 3"/>');
-            out.push('<circle cx="' + nax + '" cy="' + nay + '" r="13" fill="var(--amber)" stroke="#fff" stroke-width="1.6"/>');
-            out.push('<text x="' + nax + '" y="' + (nay + 3.5) + '" fill="#451a03" font-size="9.5" font-weight="900" text-anchor="middle">Na⁺</text>');
-          }
-          [oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--emerald)" stroke-width="2.8"/>'); });
-          if (s < 0.94) out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + oOld.x + '" y2="' + oOld.y + '" stroke="' + (s > 0.25 ? "var(--coral)" : "var(--cyan)") + '" stroke-width="2.4" stroke-dasharray="' + (s > 0.2 ? "5 4" : "none") + '" stroke-opacity="' + (1 - s * 0.8).toFixed(2) + '"/>');
-          if (s > 0.06) out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + oNew.x + '" y2="' + oNew.y + '" stroke="var(--emerald)" stroke-width="3" stroke-dasharray="' + (s > 0.75 ? "none" : "5 4") + '"/>');
-          [oOld, oTop, oMid, oBot, oNew].forEach(function (pt, idx) {
-            out.push('<circle cx="' + pt.x + '" cy="' + pt.y + '" r="13.5" fill="var(--svg-oxy-fill)" stroke="' + (idx === 1 ? "var(--emerald)" : "var(--svg-oxy-stroke)") + '" stroke-width="2"/>');
-            out.push('<text x="' + pt.x + '" y="' + (pt.y + 4) + '" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">O' + (idx + 1) + '</text>');
-          });
-          out.push('<circle cx="' + alX + '" cy="' + alY + '" r="22" fill="var(--emerald)" fill-opacity="0.22"/>');
-          out.push('<circle cx="' + alX + '" cy="' + alY + '" r="17.5" fill="var(--emerald)" stroke="#fff" stroke-width="2"/>');
-          out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#052e16" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
+            var alX = lerp(332, 588, s), alY = 232 - saddleBell * 12;
+            out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--emerald)" fill-opacity="0.05" stroke="var(--emerald)" stroke-opacity="0.42" stroke-width="1.8" stroke-dasharray="5 4"/>');
+            out.push('<text x="460" y="66" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (isH
+              ? (en ? "Frischat (1969) / Wet Unlock: Trace H⁺ Forms Si–O(H)–Al (BVS≈2.00) → ~34.6 nm in 60 s at 1000°C!" : "Frischat (1969) / 質子解鎖：痕量 H⁺ 形成 Si–O(H)–Al (BVS≈2.00) → 1000°C 60 s 明確移動 ~34.6 nm！")
+              : (en ? "Frischat (1969) Infrasil Glass: Trace Na⁺ Neutralizes [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s!" : "Frischat (1969) Infrasil 石英玻璃：微量 Na⁺ 中和 [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s！")) + '</text>');
 
-          hudLeft = '<div class="hud-chip is-emerald"><span class="k">D(1000°C)</span> ≈ 1×10⁻¹³ cm²/s (10⁴–10⁵×!)</div><div class="hud-chip is-emerald"><span class="k">BVS(O₂)</span> ≈ 2.00</div><div class="hud-chip"><span class="k">²⁶Al E<sub>a</sub></span> 3.1–4.7 eV</div>';
-          hudRight = '<span class="k">Infrasil</span> D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub>';
-          narr = en
-            ? "<strong>Charge-Compensated Unlock (Frischat 1969):</strong> Trace " + (isH ? "H⁺" : "Na⁺") + " neutralizes [AlO₄]⁻ so BVS stays ≈ 2.00 (no tricluster!), unlocking 4–5 orders faster migration!"
-            : "<strong>電價補償解鎖（Frischat 1969）</strong>：微量 " + (isH ? "H⁺（Si–O(H)–Al）" : "Na⁺（Infrasil）") + " 中和 [AlO₄]⁻，讓橋接氧 BVS 維持 ≈ 2.00，同溫速率比超純無鹼 SiO₂ 暴快 4–5 個數量級！";
+            var oOld = { x: 242 - s * 10, y: 232 }, oTop = { x: 460, y: 132 + saddleBell * 8 }, oMid = { x: 454 + lerp(-14, 14, s), y: 254 }, oBot = { x: 460, y: 332 - saddleBell * 8 }, oNew = { x: 678 + (1 - s) * 10, y: 232 };
+            [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
+              out.push('<line x1="' + sn.x + '" y1="' + sn.y + '" x2="' + (sn.x < 300 ? oOld.x : (sn.x > 600 ? oNew.x : oTop.x)) + '" y2="' + (sn.x < 300 ? oOld.y : (sn.x > 600 ? oNew.y : oTop.y)) + '" stroke="var(--svg-bond)" stroke-width="2"/>');
+              out.push('<circle cx="' + sn.x + '" cy="' + sn.y + '" r="14" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="1.8"/>');
+              out.push('<text x="' + sn.x + '" y="' + (sn.y + 4) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Si⁴⁺</text>');
+            });
+            if (isH) {
+              var hx = oTop.x + 24, hy = oTop.y - 16;
+              out.push('<line x1="' + oTop.x + '" y1="' + oTop.y + '" x2="' + hx + '" y2="' + hy + '" stroke="var(--emerald)" stroke-width="2.4"/>');
+              out.push('<circle cx="' + hx + '" cy="' + hy + '" r="11" fill="var(--emerald)" stroke="#fff" stroke-width="1.5"/>');
+              out.push('<text x="' + hx + '" y="' + (hy + 3.5) + '" fill="#052e16" font-size="9.5" font-weight="900" text-anchor="middle">H⁺</text>');
+              out.push('<text x="' + (hx + 66) + '" y="' + (hy + 3) + '" fill="var(--emerald-strong)" font-size="10.2" font-weight="800">Si–O(H)–Al (BVS≈2.00)</text>');
+            } else {
+              var nax = alX + 18, nay = alY - 52;
+              out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + nax + '" y2="' + nay + '" stroke="var(--amber)" stroke-width="1.8" stroke-dasharray="3 3"/>');
+              out.push('<circle cx="' + nax + '" cy="' + nay + '" r="13" fill="var(--amber)" stroke="#fff" stroke-width="1.6"/>');
+              out.push('<text x="' + nax + '" y="' + (nay + 3.5) + '" fill="#451a03" font-size="9.5" font-weight="900" text-anchor="middle">Na⁺</text>');
+            }
+            [oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--emerald)" stroke-width="2.8"/>'); });
+            if (s < 0.94) out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + oOld.x + '" y2="' + oOld.y + '" stroke="' + (s > 0.25 ? "var(--coral)" : "var(--cyan)") + '" stroke-width="2.4" stroke-dasharray="' + (s > 0.2 ? "5 4" : "none") + '" stroke-opacity="' + (1 - s * 0.8).toFixed(2) + '"/>');
+            if (s > 0.06) out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + oNew.x + '" y2="' + oNew.y + '" stroke="var(--emerald)" stroke-width="3" stroke-dasharray="' + (s > 0.75 ? "none" : "5 4") + '"/>');
+            [oOld, oTop, oMid, oBot, oNew].forEach(function (pt, idx) {
+              out.push('<circle cx="' + pt.x + '" cy="' + pt.y + '" r="13.5" fill="var(--svg-oxy-fill)" stroke="' + (idx === 1 ? "var(--emerald)" : "var(--svg-oxy-stroke)") + '" stroke-width="2"/>');
+              out.push('<text x="' + pt.x + '" y="' + (pt.y + 4) + '" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">O' + (idx + 1) + '</text>');
+            });
+            out.push('<circle cx="' + alX + '" cy="' + alY + '" r="22" fill="var(--emerald)" fill-opacity="0.22"/>');
+            out.push('<circle cx="' + alX + '" cy="' + alY + '" r="17.5" fill="var(--emerald)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#052e16" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
+
+            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Frischat D</span> ≈ 1×10⁻¹³ cm²/s (10⁴–10⁵×!)</div><div class="hud-chip is-emerald"><span class="k">BVS(O₂)</span> ≈ 2.00</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≈ ' + lFNm.toFixed(1) + ' nm</div>';
+            hudRight = '<span class="k">Infrasil</span> D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub>';
+            narr = en
+              ? "<strong>Frischat (1969) Charge-Compensated Unlock:</strong> Trace " + (isH ? "H⁺" : "Na⁺") + " neutralizes [AlO₄]⁻ (BVS ≈ 2.00, no tricluster!), allowing Al to migrate ~" + lFNm.toFixed(1) + " nm at " + prm.temp + "°C (" + prm.secs + " s) — over 150× farther than Löper (2018)!"
+              : "<strong>Frischat (1969) 電價補償解鎖</strong>：微量 " + (isH ? "H⁺（Si–O(H)–Al）" : "Na⁺（Infrasil）") + " 中和 [AlO₄]⁻（BVS ≈ 2.00，免除過鍵死鎖），在 " + prm.temp + "°C " + prm.secs + " s 下明確移動約 " + lFNm.toFixed(1) + " nm（比 Löper 遠 150 倍以上！）";
+          }
         }
 
         /* --- 7. Shong (2013) — TMA ALD Surface CLE/PLE --- */
