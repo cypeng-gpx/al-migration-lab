@@ -1077,69 +1077,69 @@
           tone: "violet",
           evidence: "hybrid",
           hasChart: true,
-          shortCite: "Cho / Zhu / Ho + Chagarov (AlO/HK)",
+          shortCite: "AlOₓ / High-k Structure (Cho / Chagarov)",
           fullCite: {
-            zh: "M.-H. Cho et al. (XPS/NEXAFS); Chagarov & Kummel, J. Chem. Phys. 130, 124717 (2009, MD/DFT); W. J. Zhu et al. (IEEE EDL 2002) & M. Y. Ho et al. (APL 2002) / STEM-EELS-APT 相分離研究 ＋ 第一性原理 BVS 推論",
-            en: "M.-H. Cho et al. (XPS/NEXAFS); Chagarov & Kummel, J. Chem. Phys. 130, 124717 (2009, MD/DFT); W. J. Zhu et al. (IEEE EDL 2002) & M. Y. Ho et al. (APL 2002) / STEM-EELS-APT phase-separation studies + First-principles BVS inference"
+            zh: "M.-H. Cho et al. (XPS/NEXAFS); Chagarov & Kummel, J. Chem. Phys. 130, 124717 (2009, MD/DFT); Al L₂,₃-edge ELNES / AIMD 結構研究 ＋ 第一性原理 BVS 推論（備註引用：W. J. Zhu 2002 / M. Y. Ho 2002）",
+            en: "M.-H. Cho et al. (XPS/NEXAFS); Chagarov & Kummel, J. Chem. Phys. 130, 124717 (2009, MD/DFT); Al L₂,₃-edge ELNES / AIMD studies + First-principles BVS inference (Caveat ref: W. J. Zhu 2002 / M. Y. Ho 2002)"
           },
           methodTag: {
-            zh: "XPS/NEXAFS · MD/DFT · STEM-EELS/APT ＋ [第一性原理推論]",
-            en: "XPS/NEXAFS · MD/DFT · STEM-EELS/APT + [First-Principles Inference]"
+            zh: "XPS/NEXAFS · ELNES · MD/DFT ＋ [第一性原理推論]",
+            en: "XPS/NEXAFS · ELNES · MD/DFT + [First-Principles Inference]"
           },
           title: {
-            zh: "AlO / High-k 混成多面體結構（非晶配位 vs. 結晶排擠析出）",
-            en: "AlO / High-k Mixed Polyhedral Structure (Amorphous vs. Crystallization Expulsion)"
+            zh: "AlOₓ / High-k 結構：非晶混成多面體網路與配位狀態",
+            en: "AlOₓ / High-k Structure: Amorphous Intermixed Polyhedral Network"
           },
           brief: {
-            zh: "非晶為 AlO₄/AlO₅ + MO₆₋₈ 交織網；結晶後晶粒排擠 Al 偏析至晶界與富 Al 非晶區",
-            en: "Amorphous: AlO₄/AlO₅ + MO₆₋₈ interwoven network; crystallized: grains expel Al to boundaries"
+            zh: "聚焦非晶混成態：AlO₄/AlO₅（少量 AlO₆）與 MO₆₋₈ 經三配位混合氧交織（結晶將偏離此結構）",
+            en: "Amorphous intermixed network: AlO₄/AlO₅ (minor AlO₆) + MO₆₋₈ linked via mixed 3-coord O"
           },
           scopeBadge: {
-            zh: "文獻實測/模擬 ＋ 明確標註 [推論]",
-            en: "Literature Data + Explicitly Labeled [Inference]",
+            zh: "聚焦非晶混成結構 · 明確標註 [文獻] / [推論]",
+            en: "Amorphous Mixed Structure · Explicit [Lit] / [Inference]",
             cls: "hybrid"
           },
           contrastMetric: {
-            zh: "非晶：AlO₄/₅ + MO₆₋₈ · 結晶：Al 排擠至晶界",
-            en: "Amorphous: AlO₄/₅ + MO₆₋₈ · Crystal: Al expelled to GB"
+            zh: "非晶混成：AlO₄/₅（主）＋ MO₆₋₈ ＋ 三配位混合氧",
+            en: "Amorphous Mix: AlO₄/₅ (major) + MO₆₋₈ + Mixed 3-Coord O"
           },
           contrastWhy: {
-            zh: "聚焦 AlO/HK 混成後的「微觀多面體配位」與「結晶後的排擠相分離」，明確區分文獻觀測與第一性原理推論。",
-            en: "Focuses strictly on mixed polyhedral coordination in amorphous AlO/HK and Al expulsion upon crystallization, separating data from inference."
+            zh: "聚焦 AlOₓ 與 High-k 混成後的非晶多面體配位與鍵結結構（備註：若結晶將偏離此非晶模型，可能導致 AlOₓ 析出）。",
+            en: "Focuses on amorphous polyhedral coordination in mixed AlOₓ/High-k (Note: crystallization diverges from this model and may precipitate AlOₓ)."
           },
-          defaults: { phaseMode: "amorphous" },
+          defaults: { viewMode: "network" },
           method: {
             zh: [
-              "<strong>[文獻] 配位光譜與模擬</strong>：<strong>M.-H. Cho et al.</strong>（XPS / NEXAFS）與 <strong>Al L₂,₃-edge ELNES / AIMD</strong> 研究用來辨識非晶 HfAlO 中 Al 的四／五／六配位特徵；<strong>Chagarov &amp; Kummel (JCP 2009)</strong> 以混合 MD/DFT 模擬非晶 Al₂O₃/ZrO₂ 介面多面體配位。",
-              "<strong>[文獻] 結晶相分離觀測</strong>：<strong>W. J. Zhu (2002)</strong>、<strong>M. Y. Ho (2002)</strong> 與後續 <strong>STEM-HAADF / EELS / APT</strong> 研究追蹤 HfAlO 結晶後的奈米級元素偏析與晶界結構。",
-              "<strong>[推論] 鍵價和（BVS）與偏心塌縮</strong>：以 Pauling 鍵價和計算三配位混合氧穩定度，以及小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內的偏心幾何鬆弛（均明確標註為推論）。"
+              "<strong>[文獻] 配位光譜辨識</strong>：<strong>M.-H. Cho et al.</strong>（XPS / NEXAFS）與 <strong>Al L₂,₃-edge ELNES</strong> 用來區分非晶 HfAlO 混成結構中 Al 的四／五／六配位化學環境。",
+              "<strong>[文獻] 原子級多面體模擬</strong>：<strong>Chagarov &amp; Kummel (JCP 2009)</strong> 與多篇 AIMD/MD 透過徑向分布函數 g(r) 積分，直接統計非晶混層中 AlO₄/AlO₅/AlO₆ 與 HfO₆₋₈/ZrO₆₋₈ 配位分布。",
+              "<strong>[推論] 鍵價和（BVS）與偏心幾何</strong>：以 Pauling 鍵價和檢驗三配位混合氧橋的鍵結平衡，以及小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內的偏心鬆弛（明確標註為推論）。"
             ],
             en: [
-              "<strong>[Literature] Coordination spectroscopy &amp; MD:</strong> <strong>M.-H. Cho et al.</strong> (XPS/NEXAFS) and <strong>Al L₂,₃-edge ELNES / AIMD</strong> probe 4-/5-/6-fold Al motifs in amorphous HfAlO; <strong>Chagarov &amp; Kummel (JCP 2009)</strong> simulate amorphous Al₂O₃/ZrO₂ interface polyhedra via MD/DFT.",
-              "<strong>[Literature] Crystallization phase separation:</strong> <strong>W. J. Zhu (2002)</strong>, <strong>M. Y. Ho (2002)</strong>, and <strong>STEM-HAADF / EELS / APT</strong> studies map nanoscale Al segregation and grain boundaries after crystallization.",
-              "<strong>[Inference] Bond-Valence Sum (BVS) &amp; off-center collapse:</strong> Pauling BVS analysis of mixed 3-coordinated oxygen bridges and off-center Al³⁺ relaxation inside MO₇₋₈ cages (explicitly labeled as inference)."
+              "<strong>[Literature] Coordination spectroscopy:</strong> <strong>M.-H. Cho et al.</strong> (XPS/NEXAFS) and <strong>Al L₂,₃-edge ELNES</strong> resolve 4-/5-/6-fold Al chemical environments in amorphous HfAlO.",
+              "<strong>[Literature] Atomistic polyhedral MD/AIMD:</strong> <strong>Chagarov &amp; Kummel (JCP 2009)</strong> and AIMD/MD studies integrate partial RDFs g(r) to quantify AlO₄/AlO₅/AlO₆ and HfO₆₋₈/ZrO₆₋₈ coordination.",
+              "<strong>[Inference] Bond-Valence Sum (BVS) &amp; off-center geometry:</strong> Pauling BVS analysis of mixed 3-coordinated oxygen bridges and off-center Al³⁺ relaxation inside MO₇₋₈ cages (labeled as inference)."
             ]
           },
           findings: {
             zh: [
-              "<strong>[文獻] 非晶混成態配位</strong>：非晶 HfAlO / ZrAlO 並非單一配位，而是<strong>無序交織多面體網路</strong>——<strong>Al³⁺ 以 AlO₄ 與 AlO₅ 為主（伴隨少量 AlO₆）</strong>，<strong>Hf⁴⁺ / Zr⁴⁺ 維持高配位 MO₆₋₈（平均 ~7，歪斜 MO₇/MO₈）</strong>，彼此交錯連結。",
-              "<strong>[推論] 混合氧橋與偏心塌縮</strong>：母體 High-k 原生為三配位氧，形成混合橋接氧 <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> 與 <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong>，鍵價高度和諧；且小半徑 Al³⁺ 進入寬大 MO₇₋₈ 籠時傾向<strong>偏心塌縮 0.3–0.5 Å</strong> 緊抓單側 4–5 顆氧（此細部幾何屬第一性原理推論）。",
-              "<strong>[文獻＋推論] 結晶後的排擠析出</strong>：一旦 High-k 晶粒成核長大，規則晶格排斥小半徑異價 Al³⁺，將過量 Al <strong>向晶粒外推擠（expulsion / phase separation）</strong>，最終形成<strong>結晶 HfO₂/ZrO₂ 晶粒 ＋ 偏析於晶界與介面的富 Al 非晶區（intergranular amorphous film）</strong>（STEM/EELS/APT 實測晶界富 Al；動態雪犁推擠機制屬微觀推論）。"
+              "<strong>[文獻] Al³⁺ 在非晶混層中呈現多配位共存，傾向 AlO₄ / AlO₅</strong>：非晶 AlOₓ / High-k 並非單一配位；Al³⁺ 以四配位 <strong>AlO₄</strong> 與五配位 <strong>AlO₅</strong> 為主（伴隨少量 <strong>AlO₆</strong>），提供高度彈性的共價網路骨架。",
+              "<strong>[文獻] Hf⁴⁺ / Zr⁴⁺ 維持高配位軟籠 MO₆₋₈</strong>：受限於較大離子半徑與離子性鍵結，Hf/Zr 維持平均 <strong>CN ≈ 7（歪斜 MO₇ / MO₈，鄰近 Al 或缺氧時局部降為 MO₆）</strong>，與低配位 Al 多面體交錯互連。",
+              "<strong>[推論] 三配位混合氧橋達成鍵價和諧 ＋ 單籠偏心塌縮</strong>：原生三配位氧串接 Al 與 Hf/Zr 形成 <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> 與 <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong>，幾乎無過鍵應變；且小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內傾向<strong>偏心塌縮 0.3–0.5 Å</strong> 緊抓單側 4–5 顆氧、對側留出自由體積口袋（屬第一性原理推論）。"
             ],
             en: [
-              "<strong>[Literature] Amorphous mixed coordination:</strong> Amorphous HfAlO / ZrAlO forms an <strong>interwoven polyhedral network</strong> — <strong>Al³⁺ favors AlO₄ and AlO₅ (with minor AlO₆)</strong> while <strong>Hf⁴⁺ / Zr⁴⁺ stay high-CN MO₆₋₈ (avg. ~7, distorted MO₇/MO₈)</strong>.",
-              "<strong>[Inference] Mixed oxygen bridges &amp; off-center collapse:</strong> Native 3-coordinated host oxygens form balanced mixed bridges <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> and <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong>; small Al³⁺ relaxes <strong>0.3–0.5 Å off-center</strong> toward one cage wall to grab 4–5 oxygens (first-principles inference).",
-              "<strong>[Literature + Inference] Crystallization expulsion:</strong> Growing crystalline HfO₂/ZrO₂ grains reject undersized aliovalent Al³⁺, driving <strong>phase separation</strong> into <strong>crystalline High-k grains + Al-rich amorphous grain-boundary / interfacial films</strong> (GB Al enrichment observed via STEM/EELS/APT; dynamic snowplow trajectory is mechanistic inference)."
+              "<strong>[Literature] Multi-CN Al³⁺ favoring AlO₄ / AlO₅:</strong> Mixed amorphous AlOₓ / High-k is never single-coordinated; Al³⁺ predominantly forms <strong>AlO₄</strong> and <strong>AlO₅</strong> (with minor <strong>AlO₆</strong>), giving a flexible covalent sub-network.",
+              "<strong>[Literature] High-CN MO₆₋₈ host cages:</strong> Larger ionic Hf⁴⁺ / Zr⁴⁺ maintain <strong>avg. CN ≈ 7 (distorted MO₇ / MO₈, locally dropping to MO₆ near Al or V_O)</strong>, interwoven with Al polyhedra.",
+              "<strong>[Inference] Balanced mixed 3-coord O bridges &amp; off-center collapse:</strong> Native 3-coordinated oxygens form <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> and <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong> with minimal strain; small Al³⁺ relaxes <strong>0.3–0.5 Å off-center</strong> inside MO₇₋₈ to grab 4–5 oxygens (first-principles inference)."
             ]
           },
           limits: {
             zh: [
-              "<strong>[量測盲區] Al K-edge EXAFS 受限</strong>：在 HfAlO 中，Hf M₅ 邊（1662 eV）緊貼 Al K 邊（1560 eV）僅差 102 eV，截斷 Al EXAFS 解析度；因此非晶 HfAlO 中「精確 AlO₄/AlO₅/AlO₆ 百分比與 0.3–0.5 Å 偏心距」仍待高場 ²⁷Al MQMAS NMR 等直接實測確認（目前保留為<strong>[推論]</strong>）。",
-              "<strong>[文獻差異] 結晶後 Al 落點非唯一</strong>：實測中 Al 除偏析於晶界非晶膜外，亦可能局部殘留於晶格缺陷處或向相鄰介面累積，視局部 Al 濃度與晶粒尺寸而定。"
+              "<strong>[重要備註 — 結晶後將偏離本頁非晶結構]</strong>：本頁僅描述<strong>非晶混成態</strong>的多面體交織結構；若後續高溫發生結晶，規則 High-k 晶格不再相容大量 Al，行為會與此頁完全不同，實際上可能導致相分離與 <strong>AlOₓ 析出</strong>等現象（參見 W. J. Zhu 2002; M. Y. Ho 2002; STEM/EELS/APT 觀測）。",
+              "<strong>[量測盲區] Al K-edge EXAFS 受 Hf M₅ 截斷</strong>：Hf M₅ 邊（1662 eV）距 Al K 邊（1560 eV）僅 102 eV，截斷 Al EXAFS 解析度；因此非晶混層中「精確 AlO₄/AlO₅/AlO₆ 比例與 0.3–0.5 Å 偏心距」仍保留為<strong>[推論]</strong>，待高場 ²⁷Al MQMAS NMR 驗證。"
             ],
             en: [
-              "<strong>[Metrology limit] Al K-edge EXAFS truncation:</strong> In HfAlO, the Hf M₅ edge (1662 eV) sits just 102 eV above the Al K edge (1560 eV), limiting EXAFS resolution — exact AlO₄/AlO₅/AlO₆ fractions and 0.3–0.5 Å off-center collapse remain <strong>[Inference]</strong> pending high-field ²⁷Al MQMAS NMR.",
-              "<strong>[Segregation nuance]</strong> Beyond intergranular amorphous films, expelled Al can also accumulate at interfaces or defect sites depending on local Al fraction and grain size."
+              "<strong>[Scope Note — Crystallization Diverges from This Model]:</strong> This page describes the <strong>amorphous intermixed network</strong> only. If crystallization occurs, the ordered High-k lattice behaves differently and may trigger phase separation and <strong>AlOₓ precipitation</strong> (cf. W. J. Zhu 2002; M. Y. Ho 2002; STEM/EELS/APT).",
+              "<strong>[Metrology Limit] Al K-edge EXAFS truncation:</strong> Hf M₅ (1662 eV) sits just 102 eV above Al K (1560 eV), limiting EXAFS resolution — exact AlO₄/AlO₅/AlO₆ ratios and 0.3–0.5 Å off-center collapse remain <strong>[Inference]</strong> pending high-field ²⁷Al MQMAS NMR."
             ]
           }
         },
@@ -1487,17 +1487,17 @@
               '</div>' +
             '</div>';
         } else if (id === "hk_mixed_structure") {
-          var isAm = p.phaseMode === "amorphous";
+          var isNet = p.viewMode === "network";
           html +=
             '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Microstructural State Toggle" : "切換混成微結構狀態") + '</span></div>' +
+              '<div class="param-head"><span>' + (en ? "Amorphous Structure View" : "切換非晶混成結構視角") + '</span></div>' +
               '<div class="seg-group">' +
-                '<button type="button" class="seg-btn tone-violet' + (isAm ? " is-active" : "") + '" data-param-str="phaseMode" data-val="amorphous">' + (en ? "Amorphous Mixed<br><span style='font-size:9.6px;opacity:0.82'>AlO₄/₅ + MO₆₋₈</span>" : "非晶混成態<br><span style='font-size:9.6px;opacity:0.82'>AlO₄/₅ + MO₆₋₈</span>") + '</button>' +
-                '<button type="button" class="seg-btn tone-amber' + (!isAm ? " is-active" : "") + '" data-param-str="phaseMode" data-val="crystal">' + (en ? "After Crystallization<br><span style='font-size:9.6px;opacity:0.82'>Al Expulsion to GB</span>" : "結晶後排擠析出<br><span style='font-size:9.6px;opacity:0.82'>Al 偏析至晶界</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-violet' + (isNet ? " is-active" : "") + '" data-param-str="viewMode" data-val="network">' + (en ? "Interwoven Network<br><span style='font-size:9.6px;opacity:0.82'>AlO₄/₅ + MO₆₋₈</span>" : "整體多面體交織網<br><span style='font-size:9.6px;opacity:0.82'>AlO₄/₅ + MO₆₋₈</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-cyan' + (!isNet ? " is-active" : "") + '" data-param-str="viewMode" data-val="local">' + (en ? "Local Off-Center Cage<br><span style='font-size:9.6px;opacity:0.82'>BVS &amp; Pocket [Inf.]</span>" : "單籠偏心與混合氧<br><span style='font-size:9.6px;opacity:0.82'>BVS 與口袋 [推論]</span>") + '</button>' +
               '</div>' +
               '<div class="param-note">' + (en
-                ? "Strictly distinguishes literature observations [Lit] from first-principles BVS / off-center [Inference]."
-                : "嚴格區分 [文獻] 實測/模擬與 [推論]（BVS 計算與偏心塌縮細節）。") + '</div>' +
+                ? "Note: Describes the amorphous mixed state only; crystallization diverges and may precipitate AlOₓ."
+                : "備註：本頁聚焦非晶混成態；若發生結晶，結構將偏離本模型並可能導致 AlOₓ 析出。") + '</div>' +
             '</div>';
         } else if (id === "sio2_loper_frischat") {
           var isLoper = p.studyCase === "loper";
@@ -1913,30 +1913,30 @@
           out.push('<text x="' + x1 + '" y="200" fill="var(--text-muted)" font-size="10.5" font-weight="700" text-anchor="middle">Next Soft Cage</text>');
         }
 
-        /* --- CHART 4A: AlO / HK Mixed Structure — Coordination & Expulsion Summary --- */
+        /* --- CHART 4A: AlOx / HK Amorphous Mixed Structure Coordination Summary --- */
         else if (id === "hk_mixed_structure") {
-          var isAm = prm.phaseMode === "amorphous";
+          var isNet = prm.viewMode === "network";
           titleEl.textContent = en
-            ? "Coordination States in Amorphous AlO/HK vs. Post-Crystallization Expulsion ([Lit] vs. [Inference])"
-            : "AlO / High-k 非晶混成配位總覽 vs. 結晶排擠析出（明確標註 [文獻] 與 [推論]）";
-          tagEl.textContent = isAm ? (en ? "Mode: Amorphous Interwoven Network" : "目前：非晶混成多面體網路") : (en ? "Mode: Crystallization Al Expulsion" : "目前：結晶晶粒排擠 Al 偏析");
+            ? "AlOₓ / High-k Amorphous Mixed Polyhedra Summary ([Literature] vs. [Inference])"
+            : "AlOₓ / High-k 非晶混成多面體配位總覽（明確區分 [文獻] 與 [推論]）";
+          tagEl.textContent = isNet ? (en ? "View: Interwoven Network" : "視角：整體多面體交織網") : (en ? "View: Local Off-Center Cage [Inf.]" : "視角：單籠偏心與混合氧 [推論]");
 
           var cards = [
             {
               x: 16, col: "var(--cyan)", colStr: "var(--cyan-strong)",
               head: en ? "1. Guest Al³⁺ [Lit + Inference]" : "1. 客體 Al³⁺ [文獻＋推論]",
-              line1: en ? "• [Lit] Mixed AlO₄ / AlO₅ / AlO₆ coexistence" : "• [文獻] AlO₄ / AlO₅ / AlO₆ 共存（以 AlO₄/₅ 為主）",
-              line2: en ? "• [Lit] MD/DFT & ELNES confirm flexible low-CN" : "• [文獻] MD/DFT 與 ELNES 證實偏好低配位彈性網",
+              line1: en ? "• [Lit] Mixed AlO₄ / AlO₅ / AlO₆ coexistence" : "• [文獻] AlO₄ / AlO₅ / AlO₆ 共存（傾向 AlO₄/AlO₅）",
+              line2: en ? "• [Lit] XPS/ELNES & MD confirm flexible low-CN" : "• [文獻] XPS/ELNES 與 MD 證實偏好低配位彈性網",
               line3: en ? "• [Inference] 0.3–0.5 Å off-center collapse in MO₇" : "• [推論] 於寬大 MO₇₋₈ 籠內偏心塌縮 0.3–0.5 Å",
-              foot: en ? "→ Expelled to GB amorphous film upon crystal" : "→ 結晶後被排擠至晶界／介面富 Al 非晶區"
+              foot: en ? "→ Covalent sub-network interwoven with High-k" : "→ 形成彈性共價子網路，穿插於 High-k 基質中"
             },
             {
               x: 312, col: "var(--emerald)", colStr: "var(--emerald-strong)",
               head: en ? "2. Host Hf⁴⁺ / Zr⁴⁺ [Literature]" : "2. 宿主 Hf⁴⁺ / Zr⁴⁺ [文獻]",
               line1: en ? "• [Lit] High-CN MO₆₋₈ (avg. ~7, distorted MO₇/₈)" : "• [文獻] 高配位 MO₆₋₈（平均 ~7，歪斜 MO₇/MO₈）",
-              line2: en ? "• [Lit] Ionic, angularly soft cages in amorphous" : "• [文獻] 非晶態角度柔軟，可與 AlO₄/₅ 交錯互連",
-              line3: en ? "• [Lit] Drops locally to MO₆ near V_O / Al" : "• [文獻] 鄰近氧空缺或 Al 時局部可降為 MO₆",
-              foot: en ? "→ Orders into crystalline grains & rejects Al" : "→ 結晶後排成規則晶粒，將異價 Al 排擠出晶格"
+              line2: en ? "• [Lit] Ionic, angularly soft cages in amorphous" : "• [文獻] 非晶態鍵角柔軟，可與 AlO₄/₅ 交錯互連",
+              line3: en ? "• [Lit] Locally drops to MO₆ near V_O or Al" : "• [文獻] 鄰近氧空缺或 Al 時局部可降為 MO₆",
+              foot: en ? "→ High-CN ionic matrix hosting Al polyhedra" : "→ 高配位離子骨架，容納低配位 Al 多面體"
             },
             {
               x: 608, col: "var(--violet)", colStr: "var(--violet-strong)",
@@ -1944,18 +1944,18 @@
               line1: en ? "• [Inference] Mixed 3-coord O links Al & Hf/Zr" : "• [推論] 以三配位混合氧串接 Al 與 Hf/Zr 多面體",
               line2: en ? "• [Inference] O(AlO₄)(MO₇)₂ → BVS = 1.89" : "• [推論] O(AlO₄)(MO₇)₂ → BVS = 1.89（極平衡）",
               line3: en ? "• [Inference] O(AlO₅)(MO₆)₂ → BVS = 1.94 (|Δs|≤0.11)" : "• [推論] O(AlO₅)(MO₆)₂ → BVS = 1.94（|Δs|≤0.11）",
-              foot: en ? "→ Explains strain-free amorphous mixing (no 2.50!)" : "→ 解釋為何非晶態無過鍵懲罰、直到結晶才排斥"
+              foot: en ? "⚠ Caveat: Crystallization diverges (AlOₓ may precipitate)" : "⚠ 備註：若結晶將偏離本模型，可能導致 AlOₓ 析出"
             }
           ];
 
-          cards.forEach(function (c) {
+          cards.forEach(function (c, idx) {
             out.push('<rect x="' + c.x + '" y="14" width="276" height="192" rx="10" fill="var(--bg-card)" stroke="' + c.col + '" stroke-opacity="0.48" stroke-width="1.5"/>');
             out.push('<text x="' + (c.x + 12) + '" y="38" fill="' + c.colStr + '" font-size="11.2" font-weight="800">' + c.head + '</text>');
             out.push('<text x="' + (c.x + 12) + '" y="68" fill="var(--text-secondary)" font-size="10.2">' + c.line1 + '</text>');
             out.push('<text x="' + (c.x + 12) + '" y="94" fill="var(--text-secondary)" font-size="10.2">' + c.line2 + '</text>');
             out.push('<text x="' + (c.x + 12) + '" y="120" fill="var(--text-secondary)" font-size="10.2">' + c.line3 + '</text>');
             out.push('<line x1="' + (c.x + 12) + '" y1="146" x2="' + (c.x + 264) + '" y2="146" stroke="var(--border-subtle)" stroke-width="1"/>');
-            out.push('<text x="' + (c.x + 12) + '" y="172" fill="' + (isAm ? "var(--text-primary)" : "var(--amber-strong)") + '" font-size="10.2" font-weight="800">' + c.foot + '</text>');
+            out.push('<text x="' + (c.x + 12) + '" y="172" fill="' + (idx === 2 ? "var(--amber-strong)" : "var(--text-primary)") + '" font-size="10.1" font-weight="800">' + c.foot + '</text>');
           });
         }
 
@@ -2305,29 +2305,25 @@
                 : (en ? "<strong>3. RBS/TEM Reads t_Al = 0.40–0.43:</strong> ~42% new oxide grows outside Xe (Al³⁺) and ~58% inside (O²⁻/OH⁻)." : "<strong>3. RBS/TEM 讀出 t<sub>Al</sub> = 0.40–0.43</strong>：Xe 外側長出 ~42% 新膜、內側 ~58%，直接證實雙向同遷！"));
         }
 
-        /* --- 8B. NEW: AlO / HK Mixed Polyhedral Structure & Crystallization Expulsion --- */
+        /* --- 8B. AlOx / HK Amorphous Mixed Polyhedral Structure (Network vs. Local Off-Center) --- */
         else if (id === "hk_mixed_structure") {
-          var isAm = prm.phaseMode === "amorphous";
+          var isNet = prm.viewMode === "network";
           var breathe = Math.sin(pRaw * Math.PI * 2) * 4;
 
-          if (isAm) {
+          if (isNet) {
             out.push('<text x="460" y="66" fill="var(--violet-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "Amorphous AlO/HK Interwoven Network: AlO₄/AlO₅ (minor AlO₆) + High-CN HfO₇/ZrO₇ Linked by Mixed 3-Coord O [Inference]"
-              : "非晶 AlO / High-k 交織網路：AlO₄/AlO₅（少量 AlO₆）與高配位 HfO₇/ZrO₇ 經三配位混合氧和諧串接 [文獻＋推論]") + '</text>');
+              ? "AlOₓ / High-k Amorphous Interwoven Network: AlO₄/AlO₅ (minor AlO₆) + High-CN HfO₇/ZrO₇ Linked by Mixed 3-Coord O [Inf.]"
+              : "AlOₓ / High-k 非晶混成網路：AlO₄/AlO₅（少量 AlO₆）與高配位 HfO₇/ZrO₇ 經三配位混合氧和諧交織 [文獻＋推論]") + '</text>');
 
-            // Background translucent network halo
             out.push('<ellipse cx="460" cy="236" rx="386" ry="132" fill="var(--violet)" fill-opacity="0.05" stroke="var(--violet-border)" stroke-width="1.4" stroke-dasharray="6 4"/>');
 
-            // Two High-CN HfO7/ZrO7 host polyhedra (left & right)
             drawHostPoly7(out, 178, 232 + breathe * 0.4, "Hf/Zr", "var(--emerald)", -1, en ? "Host MO₇₋₈ [Lit]" : "宿主 MO₇₋₈ [文獻]");
             drawHostPoly7(out, 742, 232 - breathe * 0.4, "Hf/Zr", "var(--emerald)", 5, en ? "Local MO₆ [Lit]" : "局部 MO₆ [文獻]");
 
-            // Central coexisting AlO4 (top-left), AlO5 (center), AlO6 (bottom-right)
             drawMiniAlUnit(out, 368, 174 - breathe * 0.5, 4, en ? "(Major)" : "(主)", "var(--cyan)", en ? "Tetrahedron [Lit]" : "四面體 [文獻]");
             drawMiniAlUnit(out, 476, 266 + breathe * 0.5, 5, en ? "(Major)" : "(主)", "var(--amber)", en ? "5-Fold [Lit]" : "五配位 [文獻]");
             drawMiniAlUnit(out, 578, 172 - breathe * 0.4, 6, en ? "(Minor)" : "(少)", "var(--violet)", en ? "Octahedron" : "六配位");
 
-            // Highlighted Mixed 3-Coord Oxygen Bridge between Host MO7 and AlO4/AlO5 [Inference]
             var bx = 278, by = 204;
             out.push('<line x1="234" y1="211" x2="' + bx + '" y2="' + by + '" stroke="var(--violet)" stroke-width="2.4"/>');
             out.push('<line x1="340" y1="189" x2="' + bx + '" y2="' + by + '" stroke="var(--violet)" stroke-width="2.4"/>');
@@ -2337,71 +2333,74 @@
             out.push('<text x="278" y="152" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">BVS = 1.89–1.94 (|Δs|≤0.11)</text>');
 
             hudLeft = '<div class="hud-chip is-cyan"><span class="k">Al³⁺ [Lit]</span> AlO₄ / AlO₅ &gt; AlO₆</div><div class="hud-chip is-emerald"><span class="k">Hf/Zr [Lit]</span> MO₆₋₈ (avg ~7)</div><div class="hud-chip is-violet"><span class="k">Mixed O [Inf.]</span> BVS 1.89–1.94</div>';
-            hudRight = '<span class="k">' + (en ? "State" : "狀態") + '</span> ' + (en ? "Amorphous Interwoven" : "無序非晶交織混成");
+            hudRight = '<span class="k">' + (en ? "State" : "狀態") + '</span> ' + (en ? "Amorphous Interwoven" : "非晶多面體交織網");
+            alertAmber = true;
+            alertHtml = en ? "ℹ Scope Note: Applies to amorphous state only; crystallization may cause AlOₓ precipitation." : "ℹ 備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
             narr = en
-              ? "<strong>Amorphous Mixed Network ([Lit] + [Inference]):</strong> Al³⁺ prefers AlO₄/AlO₅ (with minor AlO₆) interwoven with high-CN HfO₆₋₈/ZrO₆₋₈ cages [Lit]; balanced 3-coordinated mixed oxygen bridges (BVS 1.89–1.94) avoid over-bonding strain [Inference]."
+              ? "<strong>Amorphous Interwoven Network ([Lit] + [Inference]):</strong> Al³⁺ favors AlO₄/AlO₅ (with minor AlO₆) interwoven with high-CN HfO₆₋₈/ZrO₆₋₈ cages [Lit]; balanced 3-coordinated mixed oxygen bridges (BVS 1.89–1.94) relieve local strain [Inference]."
               : "<strong>非晶混成多面體網路（[文獻]＋[推論]）</strong>：Al³⁺ 以 AlO₄/AlO₅ 為主（帶少量 AlO₆），與高配位 HfO₆₋₈/ZrO₆₋₈ 交織共存 [文獻]；三配位混合氧鍵價和落在 1.89–1.94（幾乎無過鍵應變）[推論]。";
           } else {
-            // Crystallization Expulsion mode: expanding ordered High-k crystal grain in center expelling Al to left/right amorphous GB films!
-            var exp = s; // 0 -> 1 grain growth & Al expulsion
-            var grainW = lerp(180, 420, exp);
-            var gx0 = 460 - grainW / 2, gx1 = 460 + grainW / 2;
+            // Zoomed-in Local Off-Center Collapse inside a single wide MO7-8 cage [Inference]
+            var shift = smoothstep(Math.sin(pRaw * Math.PI)) * 44; // Animates Al3+ collapsing off-center from cage center -> left wall!
+            var alX = 460 - shift, alY = 232;
 
-            out.push('<text x="460" y="66" fill="var(--amber-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "Post-Crystallization Expulsion: Expanding Crystalline HfO₂/ZrO₂ Grain Rejects Al³⁺ into Amorphous Grain-Boundary Films [Lit + Inf.]"
-              : "結晶後排擠析出：成長中的結晶 HfO₂/ZrO₂ 晶粒將 Al³⁺ 向外排擠，偏析於晶界與富 Al 非晶區 [文獻＋推論]") + '</text>');
+            out.push('<text x="460" y="66" fill="var(--cyan-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "Local Single-Cage View [Inference]: Small Al³⁺ Relaxes 0.3–0.5 Å Off-Center in Wide MO₇₋₈ Cage to Form Covalent AlO₄/AlO₅"
+              : "單籠微觀視角 [第一性原理推論]：小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內偏心塌縮 0.3–0.5 Å，緊抓單側 4–5 顆氧成 AlO₄/AlO₅ 巢") + '</text>');
 
-            // Left & Right Al-rich Amorphous Grain Boundary Regions
-            out.push('<rect x="64" y="102" width="' + (gx0 - 64).toFixed(1) + '" height="252" rx="8" fill="var(--cyan)" fill-opacity="0.10" stroke="var(--cyan-border)" stroke-width="1.5" stroke-dasharray="5 4"/>');
-            out.push('<rect x="' + gx1.toFixed(1) + '" y="102" width="' + (856 - gx1).toFixed(1) + '" height="252" rx="8" fill="var(--cyan)" fill-opacity="0.10" stroke="var(--cyan-border)" stroke-width="1.5" stroke-dasharray="5 4"/>');
-            out.push('<text x="' + ((64 + gx0) / 2).toFixed(1) + '" y="124" fill="var(--cyan-strong)" font-size="10.5" font-weight="800" text-anchor="middle">' + (en ? "Al-Rich Amorphous GB" : "富 Al 非晶晶界區") + '</text>');
-            out.push('<text x="' + ((gx1 + 856) / 2).toFixed(1) + '" y="124" fill="var(--cyan-strong)" font-size="10.5" font-weight="800" text-anchor="middle">' + (en ? "Al-Rich Amorphous GB" : "富 Al 非晶晶界區") + '</text>');
+            // Wide host MO7-8 cage boundary
+            out.push('<ellipse cx="460" cy="232" rx="164" ry="122" fill="var(--emerald)" fill-opacity="0.06" stroke="var(--emerald)" stroke-opacity="0.45" stroke-width="1.8" stroke-dasharray="6 4"/>');
+            out.push('<text x="460" y="372" fill="var(--emerald-strong)" font-size="10.5" font-weight="800" text-anchor="middle">' + (en ? "Original Wide HfO₇₋₈ / ZrO₇₋₈ Cage (r_M = 0.78 Å vs. r_Al = 0.39–0.53 Å)" : "原本寬大的 HfO₇₋₈ / ZrO₇₋₈ 氧籠（r_M = 0.78 Å vs. r_Al = 0.39–0.53 Å）") + '</text>');
 
-            // Expanding Ordered Crystalline HfO2/ZrO2 Grain (Center)
-            out.push('<rect x="' + gx0.toFixed(1) + '" y="102" width="' + grainW.toFixed(1) + '" height="252" rx="8" fill="var(--emerald)" fill-opacity="0.11" stroke="var(--emerald)" stroke-width="2.2"/>');
-            out.push('<text x="460" y="124" fill="var(--emerald-strong)" font-size="11.2" font-weight="900" text-anchor="middle">' + (en ? "Crystalline HfO₂ / ZrO₂ Grain (Ordered Lattice)" : "結晶 HfO₂ / ZrO₂ 晶粒（規則晶格）") + '</text>');
-
-            // Regular crystal lattice rows of Hf/Zr inside the expanding grain
-            var cols = Math.max(3, Math.round(grainW / 68));
-            for (var r = 0; r < 3; r++) {
-              var ly = 172 + r * 68;
-              for (var c = 0; c < cols; c++) {
-                var lx = gx0 + 36 + (c / Math.max(1, cols - 1)) * Math.max(1, grainW - 72);
-                out.push('<circle cx="' + lx.toFixed(1) + '" cy="' + ly + '" r="13" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="1.8"/>');
-                out.push('<text x="' + lx.toFixed(1) + '" y="' + (ly + 4) + '" fill="var(--text-primary)" font-size="9" font-weight="800" text-anchor="middle">M⁴⁺</text>');
-              }
+            // Opposite free-volume pocket opening up on the right as Al collapses left!
+            if (shift > 10) {
+              out.push('<ellipse cx="534" cy="232" rx="' + (28 + shift * 0.65).toFixed(1) + '" ry="' + (48 + shift * 0.45).toFixed(1) + '" fill="var(--amber)" fill-opacity="' + (0.14 * (shift / 44)).toFixed(3) + '" stroke="var(--amber)" stroke-opacity="' + (0.65 * (shift / 44)).toFixed(2) + '" stroke-width="1.6" stroke-dasharray="4 3"/>');
+              out.push('<text x="536" y="236" fill="var(--amber-strong)" font-size="10.2" font-weight="800" text-anchor="middle" opacity="' + (shift / 44).toFixed(2) + '">' + (en ? "Free-Volume" : "對側空出") + '</text>');
+              out.push('<text x="536" y="250" fill="var(--amber-strong)" font-size="10.2" font-weight="800" text-anchor="middle" opacity="' + (shift / 44).toFixed(2) + '">' + (en ? "Pocket [Inf.]" : "自由體積口袋") + '</text>');
             }
 
-            // Expelled Al3+ atoms being pushed outward to Left & Right GBs!
-            var leftAls = [
-              { x: lerp(385, gx0 - 34, exp), y: 164 },
-              { x: lerp(405, gx0 - 52, exp), y: 236 },
-              { x: lerp(392, gx0 - 32, exp), y: 306 }
+            // 7 cage oxygens around periphery (4 left bonded tightly to Al, 3 right detached/long)
+            var cageOx = [
+              { x: 312, y: 232, bound: true, lbl: "O₁" },
+              { x: 368, y: 142, bound: true, lbl: "O₂" },
+              { x: 368, y: 322, bound: true, lbl: "O₃" },
+              { x: 454, y: 120, bound: true, lbl: "O₄" },
+              { x: 562, y: 148, bound: false, lbl: "O₅" },
+              { x: 610, y: 232, bound: false, lbl: "O₆" },
+              { x: 556, y: 320, bound: false, lbl: "O₇" }
             ];
-            var rightAls = [
-              { x: lerp(535, gx1 + 34, exp), y: 164 },
-              { x: lerp(515, gx1 + 52, exp), y: 236 },
-              { x: lerp(528, gx1 + 32, exp), y: 306 }
-            ];
-            leftAls.forEach(function (a) {
-              out.push('<circle cx="' + a.x.toFixed(1) + '" cy="' + a.y + '" r="14" fill="var(--amber)" stroke="#fff" stroke-width="1.8"/>');
-              out.push('<text x="' + a.x.toFixed(1) + '" y="' + (a.y + 4) + '" fill="#451a03" font-size="9.5" font-weight="900" text-anchor="middle">Al</text>');
-            });
-            rightAls.forEach(function (a) {
-              out.push('<circle cx="' + a.x.toFixed(1) + '" cy="' + a.y + '" r="14" fill="var(--amber)" stroke="#fff" stroke-width="1.8"/>');
-              out.push('<text x="' + a.x.toFixed(1) + '" y="' + (a.y + 4) + '" fill="#451a03" font-size="9.5" font-weight="900" text-anchor="middle">Al</text>');
+            // Neighbor Hf/Zr cations connected to O2 & O4 forming mixed 3-coord O(AlO4)(MO7)2
+            out.push('<line x1="258" y1="114" x2="368" y2="142" stroke="var(--svg-bond)" stroke-width="2"/>');
+            out.push('<circle cx="246" cy="110" r="16" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2"/>');
+            out.push('<text x="246" y="114" fill="var(--text-primary)" font-size="9.5" font-weight="800" text-anchor="middle">Hf/Zr</text>');
+
+            cageOx.forEach(function (ox) {
+              if (ox.bound) {
+                out.push('<line x1="' + alX.toFixed(1) + '" y1="' + alY + '" x2="' + ox.x + '" y2="' + ox.y + '" stroke="var(--cyan)" stroke-width="3"/>');
+              } else {
+                out.push('<line x1="' + alX.toFixed(1) + '" y1="' + alY + '" x2="' + ox.x + '" y2="' + ox.y + '" stroke="var(--svg-bond-back)" stroke-width="1.3" stroke-dasharray="4 4" stroke-opacity="' + (0.6 - 0.45 * (shift / 44)).toFixed(2) + '"/>');
+              }
+              out.push('<circle cx="' + ox.x + '" cy="' + ox.y + '" r="13.5" fill="var(--svg-oxy-fill)" stroke="' + (ox.bound ? "var(--cyan)" : "var(--svg-oxy-stroke)") + '" stroke-width="' + (ox.bound ? "2.2" : "1.5") + '"/>');
+              out.push('<text x="' + ox.x + '" y="' + (ox.y + 4) + '" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">' + ox.lbl + '</text>');
             });
 
-            // Outward snowplow arrows
-            out.push('<line x1="' + (gx0 + 18).toFixed(1) + '" y1="236" x2="' + (gx0 - 20).toFixed(1) + '" y2="236" stroke="var(--amber)" stroke-width="2.4" marker-end="url(#arrAmber)"/>');
-            out.push('<line x1="' + (gx1 - 18).toFixed(1) + '" y1="236" x2="' + (gx1 + 20).toFixed(1) + '" y2="236" stroke="var(--amber)" stroke-width="2.4" marker-end="url(#arrAmber)"/>');
-            out.push('<text x="460" y="378" fill="var(--amber-strong)" font-size="10.5" font-weight="800" text-anchor="middle">' + (en ? "STEM-HAADF / EELS / APT [Lit]: Al-rich intergranular amorphous phase surrounds crystallized HfO₂/ZrO₂ grains" : "STEM-HAADF / EELS / APT [文獻]：結晶 HfO₂/ZrO₂ 晶粒周圍觀察到富 Al 非晶晶界相（推擠過程為 [推論]）") + '</text>');
+            // Collapse vector arrow
+            if (shift > 8) {
+              out.push('<line x1="464" y1="202" x2="' + (alX + 8).toFixed(1) + '" y2="202" stroke="var(--cyan)" stroke-width="2.2" marker-end="url(#arrCyan)"/>');
+              out.push('<text x="442" y="192" fill="var(--cyan-strong)" font-size="9.8" font-weight="900" text-anchor="middle">0.3–0.5 Å</text>');
+            }
 
-            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Grain [Lit]</span> Ordered HfO₂/ZrO₂</div><div class="hud-chip is-amber"><span class="k">Al Fate [Lit]</span> Segregated to GB</div><div class="hud-chip"><span class="k">Mechanism</span> Snowplow [Inf.]</div>';
-            hudRight = '<span class="k">' + (en ? "State" : "狀態") + '</span> ' + (en ? "Phase-Separated Composite" : "結晶排擠相分離");
+            out.push('<circle cx="' + alX.toFixed(1) + '" cy="' + alY + '" r="23" fill="var(--cyan)" fill-opacity="0.22"/>');
+            out.push('<circle cx="' + alX.toFixed(1) + '" cy="' + alY + '" r="17.5" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + alX.toFixed(1) + '" y="' + (alY + 4.5) + '" fill="#082f49" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
+
+            hudLeft = '<div class="hud-chip is-cyan"><span class="k">Off-Center [Inf.]</span> 0.3–0.5 Å</div><div class="hud-chip is-cyan"><span class="k">Al–O Bond</span> 1.75–1.85 Å (AlO₄/₅)</div><div class="hud-chip is-violet"><span class="k">O₂ BVS [Inf.]</span> 1.89–1.94</div>';
+            hudRight = '<span class="k">' + (en ? "Epistemic Tag" : "證據層級") + '</span> ' + (en ? "First-Principles [Inference]" : "第一性原理 [推論]");
+            alertAmber = true;
+            alertHtml = en ? "ℹ Scope Note: Applies to amorphous state only; crystallization may cause AlOₓ precipitation." : "ℹ 備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
             narr = en
-              ? "<strong>Crystallization-Induced Expulsion ([Lit] + [Inference]):</strong> Once High-k orders into crystalline grains, undersized aliovalent Al³⁺ is expelled outward into Al-rich amorphous grain-boundary films (GB segregation observed by STEM/EELS/APT [Lit]; snowplow front is mechanistic [Inference])."
-              : "<strong>結晶排擠析出（[文獻]＋[推論]）</strong>：一旦 High-k 排成規則晶粒，小半徑異價 Al³⁺ 難以留在晶格內而被向外排擠，最終偏析形成包覆晶粒的富 Al 非晶晶界相（晶界富 Al 為 STEM/EELS/APT [文獻] 實測；動態雪犁推擠為 [推論]）。";
+              ? "<strong>Why Al³⁺ Prefers AlO₄/AlO₅ Over AlO₆ in Wide MO₇₋₈ Cages [Inference]:</strong> Staying centered stretches Al–O bonds too long (>2.1 Å, under-bonded); collapsing 0.3–0.5 Å toward one wall restores optimal covalent Al–O length (1.75–1.85 Å) and opens an opposite free-volume pocket."
+              : "<strong>為何 Al³⁺ 在寬大 MO₇₋₈ 籠內偏愛 AlO₄/AlO₅ 而非 AlO₆ [推論]</strong>：若待在籠正中央會把 Al–O 鍵拉太長（>2.1 Å、鍵價不足）；向單側偏心塌縮 0.3–0.5 Å 就能抓回最舒服的 4–5 根共價鍵（1.75–1.85 Å），對側則空出自由體積口袋。";
           }
         }
 
