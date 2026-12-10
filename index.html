@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-theme="dark">
+<html lang="zh-Hant" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -421,7 +421,7 @@
         <kbd class="lang-kbd">L</kbd>
       </div>
       <button type="button" class="btn-pill" id="themeToggle" title="切換亮/暗主題 (T)">
-        <span id="themeIcon">☀</span> <span id="themeLabel">期刊亮色</span> <kbd>T</kbd>
+        <span id="themeIcon">☾</span> <span id="themeLabel">實驗暗色</span> <kbd>T</kbd>
       </button>
     </div>
   </header>
@@ -528,7 +528,7 @@
          1. BILINGUAL UI DICTIONARY (繁體中文 + English Technical Terms / EN)
          ==================================================================== */
       var LANG_KEY = "gate_oxide_al_lab_v4_lang";
-      var THEME_KEY = "gate_oxide_al_lab_theme";
+      var THEME_KEY = "gate_oxide_al_lab_theme_v2";
 
       var UI = {
         zh: {
@@ -1091,8 +1091,8 @@
             en: "AlOₓ / High-k Structure: Amorphous Intermixed Polyhedral Network"
           },
           brief: {
-            zh: "聚焦非晶混成態：AlO₄/AlO₅（少量 AlO₆）與 MO₆₋₈ 經三配位混合氧交織（結晶將偏離此結構）",
-            en: "Amorphous intermixed network: AlO₄/AlO₅ (minor AlO₆) + MO₆₋₈ linked via mixed 3-coord O"
+            zh: "聚焦非晶混成態：AlOₓ 配位 4–6（非晶常見 4–5）與 MOₓ（HfOₓ/ZrOₓ）配位 6–8（穩定 7–8）共頂三配位氧交織",
+            en: "Amorphous mix: AlOₓ CN 4–6 (mostly 4–5) & MOₓ (HfOₓ/ZrOₓ) CN 6–8 (stable 7–8) sharing 3-coord vertex O"
           },
           scopeBadge: {
             zh: "聚焦非晶混成結構 · 明確標註 [文獻] / [推論]",
@@ -1100,8 +1100,8 @@
             cls: "hybrid"
           },
           contrastMetric: {
-            zh: "非晶混成：AlO₄/₅（主）＋ MO₆₋₈ ＋ 三配位混合氧",
-            en: "Amorphous Mix: AlO₄/₅ (major) + MO₆₋₈ + Mixed 3-Coord O"
+            zh: "非晶混成：AlO₄₋₆（常見 4–5）＋ MO₆₋₈（穩定 7–8）",
+            en: "Amorphous Mix: AlO₄₋₆ (mostly 4–5) + MO₆₋₈ (stable 7–8)"
           },
           contrastWhy: {
             zh: "聚焦 AlOₓ 與 High-k 混成後的非晶多面體配位與鍵結結構（備註：若結晶將偏離此非晶模型，可能導致 AlOₓ 析出）。",
@@ -1122,14 +1122,14 @@
           },
           findings: {
             zh: [
-              "<strong>[文獻] Al³⁺ 在非晶混層中呈現多配位共存，傾向 AlO₄ / AlO₅</strong>：非晶 AlOₓ / High-k 並非單一配位；Al³⁺ 以四配位 <strong>AlO₄</strong> 與五配位 <strong>AlO₅</strong> 為主（伴隨少量 <strong>AlO₆</strong>），提供高度彈性的共價網路骨架。",
-              "<strong>[文獻] Hf⁴⁺ / Zr⁴⁺ 維持高配位軟籠 MO₆₋₈</strong>：受限於較大離子半徑與離子性鍵結，Hf/Zr 維持平均 <strong>CN ≈ 7（歪斜 MO₇ / MO₈，鄰近 Al 或缺氧時局部降為 MO₆）</strong>，與低配位 Al 多面體交錯互連。",
-              "<strong>[推論] 三配位混合氧橋達成鍵價和諧 ＋ 單籠偏心塌縮</strong>：原生三配位氧串接 Al 與 Hf/Zr 形成 <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> 與 <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong>，幾乎無過鍵應變；且小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內傾向<strong>偏心塌縮 0.3–0.5 Å</strong> 緊抓單側 4–5 顆氧、對側留出自由體積口袋（屬第一性原理推論）。"
+              "<strong>[文獻] AlOₓ 具有配位 4–6 的可能性，非晶常見為 4–5</strong>：非晶 AlOₓ / High-k 混層中 Al³⁺ 並非單一配位；可存在 <strong>AlO₄、AlO₅、AlO₆</strong>，但非晶態最常見為四配位 <strong>AlO₄</strong> 與五配位 <strong>AlO₅</strong>（少量 <strong>AlO₆</strong>），形成高彈性共價子網路。",
+              "<strong>[文獻] MOₓ（包含 HfOₓ、ZrOₓ）具有配位 6–8 的各種情形（穩定為 7–8）</strong>：受限於較大離子半徑與離子性鍵結，Hf⁴⁺ / Zr⁴⁺ 在非晶中涵蓋 <strong>MO₆、MO₇、MO₈</strong> 等多面體，以 <strong>7–8 配位（MO₇ / MO₈）最穩定</strong>，鄰近 Al 或氧空缺時則可局部呈現 MO₆。",
+              "<strong>[推論] 兩個 MOₓ 與一個 AlOₓ 共用頂點形成三配位混合氧 O₃</strong>：兩顆 Hf/Zr⁴⁺ 與一顆 Al³⁺ 共用同一頂點氧 O₃，構成 <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> 與 <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong>，鍵價高度平衡；且小半徑 Al³⁺ 在寬大 MO₇₋₈ 籠內傾向<strong>偏心塌縮 0.3–0.5 Å</strong> 緊抓單側 4–5 顆氧（屬第一性原理推論）。"
             ],
             en: [
-              "<strong>[Literature] Multi-CN Al³⁺ favoring AlO₄ / AlO₅:</strong> Mixed amorphous AlOₓ / High-k is never single-coordinated; Al³⁺ predominantly forms <strong>AlO₄</strong> and <strong>AlO₅</strong> (with minor <strong>AlO₆</strong>), giving a flexible covalent sub-network.",
-              "<strong>[Literature] High-CN MO₆₋₈ host cages:</strong> Larger ionic Hf⁴⁺ / Zr⁴⁺ maintain <strong>avg. CN ≈ 7 (distorted MO₇ / MO₈, locally dropping to MO₆ near Al or V_O)</strong>, interwoven with Al polyhedra.",
-              "<strong>[Inference] Balanced mixed 3-coord O bridges &amp; off-center collapse:</strong> Native 3-coordinated oxygens form <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> and <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong> with minimal strain; small Al³⁺ relaxes <strong>0.3–0.5 Å off-center</strong> inside MO₇₋₈ to grab 4–5 oxygens (first-principles inference)."
+              "<strong>[Literature] AlOₓ spans CN 4–6, with CN 4–5 most common in amorphous films:</strong> Mixed amorphous AlOₓ / High-k contains <strong>AlO₄, AlO₅, and AlO₆</strong>, predominantly favoring <strong>AlO₄</strong> and <strong>AlO₅</strong> (minor <strong>AlO₆</strong>) to form a flexible covalent sub-network.",
+              "<strong>[Literature] MOₓ (HfOₓ, ZrOₓ) spans CN 6–8 (stable at 7–8):</strong> Larger ionic Hf⁴⁺ / Zr⁴⁺ adopt <strong>MO₆, MO₇, and MO₈</strong> polyhedra, with <strong>CN 7–8 (MO₇ / MO₈) most stable</strong> and local MO₆ occurring near Al or V_O.",
+              "<strong>[Inference] Two MOₓ + one AlOₓ share a 3-coordinated vertex oxygen O₃:</strong> Two Hf/Zr⁴⁺ and one Al³⁺ share one vertex oxygen forming <strong>O(AlO₄)(MO₇)₂ (BVS = 1.89)</strong> and <strong>O(AlO₅)(MO₆)₂ (BVS = 1.94, |Δs| ≤ 0.11)</strong> with minimal strain; small Al³⁺ also relaxes <strong>0.3–0.5 Å off-center</strong> inside MO₇₋₈ (first-principles inference)."
             ]
           },
           limits: {
@@ -1321,7 +1321,7 @@
          4. THEME & LANGUAGE MANAGEMENT
          ==================================================================== */
       function applyTheme(theme) {
-        var t = theme === "light" ? "light" : "dark";
+        var t = theme === "dark" ? "dark" : "light";
         var ui = UI[state.lang];
         document.documentElement.setAttribute("data-theme", t);
         try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
@@ -1329,7 +1329,7 @@
         document.getElementById("themeLabel").textContent = t === "dark" ? ui.themeLight : ui.themeDark;
       }
       function toggleTheme() {
-        applyTheme((document.documentElement.getAttribute("data-theme") || "dark") === "dark" ? "light" : "dark");
+        applyTheme((document.documentElement.getAttribute("data-theme") || "light") === "dark" ? "light" : "dark");
       }
 
       function applyStaticLang() {
@@ -1352,7 +1352,7 @@
         document.querySelectorAll("#langSwitch .lang-btn").forEach(function (b) {
           b.classList.toggle("is-active", b.getAttribute("data-lang") === L);
         });
-        applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
+        applyTheme(document.documentElement.getAttribute("data-theme") || "light");
       }
 
       function setLang(lang) {
@@ -1362,7 +1362,7 @@
         renderAll();
       }
 
-      try { applyTheme(localStorage.getItem(THEME_KEY) || "dark"); } catch (e) { applyTheme("dark"); }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "light"); } catch (e) { applyTheme("light"); }
       document.getElementById("themeToggle").addEventListener("click", toggleTheme);
       document.getElementById("langSwitch").addEventListener("click", function (e) {
         var b = e.target.closest("[data-lang]");
@@ -1924,24 +1924,24 @@
           var cards = [
             {
               x: 16, col: "var(--cyan)", colStr: "var(--cyan-strong)",
-              head: en ? "1. Guest Al³⁺ [Lit + Inference]" : "1. 客體 Al³⁺ [文獻＋推論]",
-              line1: en ? "• [Lit] Mixed AlO₄ / AlO₅ / AlO₆ coexistence" : "• [文獻] AlO₄ / AlO₅ / AlO₆ 共存（傾向 AlO₄/AlO₅）",
-              line2: en ? "• [Lit] XPS/ELNES & MD confirm flexible low-CN" : "• [文獻] XPS/ELNES 與 MD 證實偏好低配位彈性網",
+              head: en ? "1. AlOₓ Polyhedra [Lit + Inference]" : "1. AlOₓ 多面體 [文獻＋推論]",
+              line1: en ? "• [Lit] Possible CN 4–6 (AlO₄ / AlO₅ / AlO₆)" : "• [文獻] 具有配位 4–6 可能性（AlO₄ / AlO₅ / AlO₆）",
+              line2: en ? "• [Lit] Amorphous phase mostly CN 4–5 (AlO₄/₅)" : "• [文獻] 非晶態最常見為配位 4–5（AlO₄ / AlO₅）",
               line3: en ? "• [Inference] 0.3–0.5 Å off-center collapse in MO₇" : "• [推論] 於寬大 MO₇₋₈ 籠內偏心塌縮 0.3–0.5 Å",
-              foot: en ? "→ Covalent sub-network interwoven with High-k" : "→ 形成彈性共價子網路，穿插於 High-k 基質中"
+              foot: en ? "→ Flexible covalent sub-network in High-k" : "→ 形成彈性共價子網路，穿插於 High-k 基質中"
             },
             {
               x: 312, col: "var(--emerald)", colStr: "var(--emerald-strong)",
-              head: en ? "2. Host Hf⁴⁺ / Zr⁴⁺ [Literature]" : "2. 宿主 Hf⁴⁺ / Zr⁴⁺ [文獻]",
-              line1: en ? "• [Lit] High-CN MO₆₋₈ (avg. ~7, distorted MO₇/₈)" : "• [文獻] 高配位 MO₆₋₈（平均 ~7，歪斜 MO₇/MO₈）",
-              line2: en ? "• [Lit] Ionic, angularly soft cages in amorphous" : "• [文獻] 非晶態鍵角柔軟，可與 AlO₄/₅ 交錯互連",
-              line3: en ? "• [Lit] Locally drops to MO₆ near V_O or Al" : "• [文獻] 鄰近氧空缺或 Al 時局部可降為 MO₆",
+              head: en ? "2. MOₓ (HfOₓ / ZrOₓ) [Literature]" : "2. MOₓ（HfOₓ / ZrOₓ）[文獻]",
+              line1: en ? "• [Lit] Spans CN 6–8 (MO₆ / MO₇ / MO₈)" : "• [文獻] 涵蓋配位 6–8 各種情形（MO₆ / MO₇ / MO₈）",
+              line2: en ? "• [Lit] Stable at CN 7–8 (distorted MO₇ / MO₈)" : "• [文獻] 以配位 7–8 最穩定（歪斜 MO₇ / MO₈）",
+              line3: en ? "• [Lit] Locally drops to MO₆ near V_O or Al" : "• [文獻] 鄰近氧空缺或 Al 時可局部呈現 MO₆",
               foot: en ? "→ High-CN ionic matrix hosting Al polyhedra" : "→ 高配位離子骨架，容納低配位 Al 多面體"
             },
             {
               x: 608, col: "var(--violet)", colStr: "var(--violet-strong)",
-              head: en ? "3. Bridging O²⁻ [Inference]" : "3. 橋接氧 O²⁻ [第一性原理推論]",
-              line1: en ? "• [Inference] Mixed 3-coord O links Al & Hf/Zr" : "• [推論] 以三配位混合氧串接 Al 與 Hf/Zr 多面體",
+              head: en ? "3. Shared 3-Coord Vertex O₃ [Inference]" : "3. 共頂三配位氧 O₃ [第一性原理推論]",
+              line1: en ? "• [Inference] Shared vertex of 2 MOₓ + 1 AlOₓ" : "• [推論] 兩個 MOₓ 與一個 AlOₓ 共用同一頂點 O₃",
               line2: en ? "• [Inference] O(AlO₄)(MO₇)₂ → BVS = 1.89" : "• [推論] O(AlO₄)(MO₇)₂ → BVS = 1.89（極平衡）",
               line3: en ? "• [Inference] O(AlO₅)(MO₆)₂ → BVS = 1.94 (|Δs|≤0.11)" : "• [推論] O(AlO₅)(MO₆)₂ → BVS = 1.94（|Δs|≤0.11）",
               foot: en ? "⚠ Caveat: Crystallization diverges (AlOₓ may precipitate)" : "⚠ 備註：若結晶將偏離本模型，可能導致 AlOₓ 析出"
@@ -2312,33 +2312,77 @@
 
           if (isNet) {
             out.push('<text x="460" y="66" fill="var(--violet-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "AlOₓ / High-k Amorphous Interwoven Network: AlO₄/AlO₅ (minor AlO₆) + High-CN HfO₇/ZrO₇ Linked by Mixed 3-Coord O [Inf.]"
-              : "AlOₓ / High-k 非晶混成網路：AlO₄/AlO₅（少量 AlO₆）與高配位 HfO₇/ZrO₇ 經三配位混合氧和諧交織 [文獻＋推論]") + '</text>');
+              ? "AlOₓ / High-k Amorphous Structure: Two MOₓ (CN 6–8, stable 7–8) + One AlOₓ (CN 4–6, mostly 4–5) Share a 3-Coord Vertex O₃"
+              : "AlOₓ / High-k 非晶混成結構：兩個 MOₓ（配位 6–8，穩定 7–8）與 AlOₓ（配位 4–6，常見 4–5）共用三配位頂點氧 O₃") + '</text>');
 
-            out.push('<ellipse cx="460" cy="236" rx="386" ry="132" fill="var(--violet)" fill-opacity="0.05" stroke="var(--violet-border)" stroke-width="1.4" stroke-dasharray="6 4"/>');
+            // Left zone: Exact 3-coordinated shared vertex oxygen O3 (2 MOx + 1 AlO4 meeting at the same vertex)
+            var bx = 264, by = 224 + breathe * 0.25;
+            var m1x = bx - 56, m1y = by + 21; // verts[1] = (+56, -21) -> lands EXACTLY on (bx, by)
+            var m2x = bx + 56, m2y = by + 21; // verts[5] = (-56, -21) -> lands EXACTLY on (bx, by)
+            var alCx = bx, alCy = by - 36;    // bottom vertex (0, +36) -> lands EXACTLY on (bx, by)
 
-            drawHostPoly7(out, 178, 232 + breathe * 0.4, "Hf/Zr", "var(--emerald)", -1, en ? "Host MO₇₋₈ [Lit]" : "宿主 MO₇₋₈ [文獻]");
-            drawHostPoly7(out, 742, 232 - breathe * 0.4, "Hf/Zr", "var(--emerald)", 5, en ? "Local MO₆ [Lit]" : "局部 MO₆ [文獻]");
+            out.push('<rect x="78" y="88" width="372" height="278" rx="14" fill="var(--violet)" fill-opacity="0.045" stroke="var(--violet-border)" stroke-width="1.3" stroke-dasharray="6 4"/>');
+            out.push('<text x="264" y="108" fill="var(--violet-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Shared 3-Coord Vertex O₃: 2 MOₓ + 1 AlOₓ [Inference]" : "共頂三配位混合氧 O₃：兩顆 MOₓ ＋ 一顆 AlOₓ [推論]") + '</text>');
+            out.push('<text x="264" y="122" fill="var(--text-muted)" font-size="9.4" font-weight="700" text-anchor="middle">O(AlO₄)(MO₇)₂ → BVS = 1.89 · O(AlO₅)(MO₆)₂ → 1.94 (|Δs|≤0.11)</text>');
 
-            drawMiniAlUnit(out, 368, 174 - breathe * 0.5, 4, en ? "(Major)" : "(主)", "var(--cyan)", en ? "Tetrahedron [Lit]" : "四面體 [文獻]");
-            drawMiniAlUnit(out, 476, 266 + breathe * 0.5, 5, en ? "(Major)" : "(主)", "var(--amber)", en ? "5-Fold [Lit]" : "五配位 [文獻]");
-            drawMiniAlUnit(out, 578, 172 - breathe * 0.4, 6, en ? "(Minor)" : "(少)", "var(--violet)", en ? "Octahedron" : "六配位");
+            // Draw two MOx polyhedra sharing (bx, by)
+            drawHostPoly7(out, m1x, m1y, "Hf/Zr", "var(--emerald)", -1, en ? "MO₇₋₈ (Stable)" : "MO₇₋₈（穩定）");
+            drawHostPoly7(out, m2x, m2y, "Hf/Zr", "var(--emerald)", -1, en ? "MO₆₋₈ (Host)" : "MO₆₋₈（宿主）");
 
-            var bx = 278, by = 204;
-            out.push('<line x1="234" y1="211" x2="' + bx + '" y2="' + by + '" stroke="var(--violet)" stroke-width="2.4"/>');
-            out.push('<line x1="340" y1="189" x2="' + bx + '" y2="' + by + '" stroke="var(--violet)" stroke-width="2.4"/>');
-            out.push('<circle cx="' + bx + '" cy="' + by + '" r="13" fill="var(--violet-bg)" stroke="var(--violet)" stroke-width="2.4"/>');
-            out.push('<text x="' + bx + '" y="' + (by + 4) + '" fill="var(--violet-strong)" font-size="9.5" font-weight="900" text-anchor="middle">O₃</text>');
-            out.push('<text x="278" y="138" fill="var(--violet-strong)" font-size="10" font-weight="800" text-anchor="middle">' + (en ? "Mixed 3-Coord O [Inference]" : "三配位混合氧橋 [推論]") + '</text>');
-            out.push('<text x="278" y="152" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">BVS = 1.89–1.94 (|Δs|≤0.11)</text>');
+            // Draw inverted AlO4 tetrahedron above (bx, by) whose bottom vertex IS (bx, by)
+            var alVerts = [
+              { x: bx, y: by, shared: true },
+              { x: alCx - 30, y: alCy - 18, shared: false },
+              { x: alCx + 30, y: alCy - 18, shared: false },
+              { x: alCx + 9, y: alCy - 6, back: true }
+            ];
+            out.push('<polygon points="' + bx.toFixed(1) + ',' + by.toFixed(1) + ' ' + (alCx - 30).toFixed(1) + ',' + (alCy - 18).toFixed(1) + ' ' + (alCx + 30).toFixed(1) + ',' + (alCy - 18).toFixed(1) + '" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-opacity="0.60" stroke-width="1.5"/>');
+            alVerts.forEach(function (v) {
+              if (!v.shared) {
+                out.push('<line x1="' + alCx.toFixed(1) + '" y1="' + alCy.toFixed(1) + '" x2="' + v.x.toFixed(1) + '" y2="' + v.y.toFixed(1) + '" stroke="' + (v.back ? "var(--svg-bond-back)" : "var(--svg-bond)") + '" stroke-width="1.5"/>');
+                out.push('<circle cx="' + v.x.toFixed(1) + '" cy="' + v.y.toFixed(1) + '" r="6" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.3"/>');
+              }
+            });
 
-            hudLeft = '<div class="hud-chip is-cyan"><span class="k">Al³⁺ [Lit]</span> AlO₄ / AlO₅ &gt; AlO₆</div><div class="hud-chip is-emerald"><span class="k">Hf/Zr [Lit]</span> MO₆₋₈ (avg ~7)</div><div class="hud-chip is-violet"><span class="k">Mixed O [Inf.]</span> BVS 1.89–1.94</div>';
+            // Highlight the 3 direct bonds radiating from shared vertex O3 to the 3 cations (2 Hf/Zr + 1 Al)
+            out.push('<line x1="' + bx.toFixed(1) + '" y1="' + by.toFixed(1) + '" x2="' + m1x.toFixed(1) + '" y2="' + m1y.toFixed(1) + '" stroke="var(--violet)" stroke-width="2.8"/>');
+            out.push('<line x1="' + bx.toFixed(1) + '" y1="' + by.toFixed(1) + '" x2="' + m2x.toFixed(1) + '" y2="' + m2y.toFixed(1) + '" stroke="var(--violet)" stroke-width="2.8"/>');
+            out.push('<line x1="' + bx.toFixed(1) + '" y1="' + by.toFixed(1) + '" x2="' + alCx.toFixed(1) + '" y2="' + alCy.toFixed(1) + '" stroke="var(--violet)" stroke-width="2.8"/>');
+
+            // Re-draw cation circles on top of bold violet bonds so endpoints look crisp
+            out.push('<circle cx="' + m1x.toFixed(1) + '" cy="' + m1y.toFixed(1) + '" r="16.5" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2.2"/>');
+            out.push('<text x="' + m1x.toFixed(1) + '" y="' + (m1y + 4).toFixed(1) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Hf/Zr⁴⁺</text>');
+            out.push('<circle cx="' + m2x.toFixed(1) + '" cy="' + m2y.toFixed(1) + '" r="16.5" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2.2"/>');
+            out.push('<text x="' + m2x.toFixed(1) + '" y="' + (m2y + 4).toFixed(1) + '" fill="var(--text-primary)" font-size="11" font-weight="800" text-anchor="middle">Hf/Zr⁴⁺</text>');
+            out.push('<circle cx="' + alCx.toFixed(1) + '" cy="' + alCy.toFixed(1) + '" r="12.5" fill="var(--svg-host-fill)" stroke="var(--cyan)" stroke-width="2"/>');
+            out.push('<text x="' + alCx.toFixed(1) + '" y="' + (alCy + 3.8).toFixed(1) + '" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">Al³⁺</text>');
+            out.push('<text x="' + (alCx + 52).toFixed(1) + '" y="' + (alCy - 6).toFixed(1) + '" fill="var(--cyan-strong)" font-size="9.5" font-weight="800" text-anchor="start">AlO₄</text>');
+
+            // Shared 3-coordinated vertex oxygen O3 right at the junction!
+            out.push('<circle cx="' + bx.toFixed(1) + '" cy="' + by.toFixed(1) + '" r="13.5" fill="var(--violet-bg)" stroke="var(--violet)" stroke-width="2.6"/>');
+            out.push('<text x="' + bx.toFixed(1) + '" y="' + (by + 4).toFixed(1) + '" fill="var(--violet-strong)" font-size="10" font-weight="900" text-anchor="middle">O₃</text>');
+
+            // Right zone: Coordination spectrum of AlOx (CN 4-6, common 4-5) & MOx (HfOx/ZrOx CN 6-8, stable 7-8)
+            out.push('<rect x="472" y="88" width="372" height="170" rx="14" fill="var(--cyan)" fill-opacity="0.045" stroke="var(--cyan-border)" stroke-width="1.3"/>');
+            out.push('<text x="658" y="109" fill="var(--cyan-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "AlOₓ Coordination: CN 4–6 (Amorphous Mostly 4–5) [Lit]" : "AlOₓ 配位分布：4–6 皆有可能（非晶常見 4–5）[文獻]") + '</text>');
+            drawMiniAlUnit(out, 536, 174 - breathe * 0.35, 4, en ? "(Common)" : "(常見)", "var(--cyan)", en ? "Tetrahedron" : "四面體");
+            drawMiniAlUnit(out, 658, 174 + breathe * 0.35, 5, en ? "(Common)" : "(常見)", "var(--amber)", en ? "5-Fold" : "五配位");
+            drawMiniAlUnit(out, 780, 174 - breathe * 0.35, 6, en ? "(Minor)" : "(少數)", "var(--violet)", en ? "Octahedron" : "六配位");
+
+            out.push('<rect x="472" y="270" width="372" height="96" rx="14" fill="var(--emerald)" fill-opacity="0.055" stroke="var(--emerald-border)" stroke-width="1.3"/>');
+            out.push('<text x="658" y="292" fill="var(--emerald-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "MOₓ (HfOₓ / ZrOₓ) Coordination: CN 6–8 (Stable 7–8) [Lit]" : "MOₓ（HfOₓ / ZrOₓ）配位分布：6–8（穩定為 7–8）[文獻]") + '</text>');
+            out.push('<text x="658" y="316" fill="var(--text-secondary)" font-size="9.9" font-weight="700" text-anchor="middle">' + (en ? "• MO₇ / MO₈ (Stable): distorted high-CN ionic cages dominate" : "• MO₇ / MO₈（穩定主流）：歪斜高配位離子軟籠佔主導") + '</text>');
+            out.push('<text x="658" y="336" fill="var(--text-secondary)" font-size="9.9" font-weight="700" text-anchor="middle">' + (en ? "• MO₆ (Local): appears near Al³⁺ neighbors or oxygen vacancies" : "• MO₆（局部存在）：鄰近 Al³⁺ 或氧空缺時可局部降為六配位") + '</text>');
+            out.push('<text x="658" y="355" fill="var(--text-muted)" font-size="9.2" font-weight="700" text-anchor="middle">' + (en ? "→ Both HfOₓ and ZrOₓ share similar ionic radius & CN 6–8 envelope" : "→ HfOₓ 與 ZrOₓ 離子半徑相近，皆呈現 CN 6–8（穩定 7–8）特徵") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-cyan"><span class="k">AlOₓ [Lit]</span> CN 4–6 (常見 4–5)</div><div class="hud-chip is-emerald"><span class="k">MOₓ [Lit]</span> CN 6–8 (穩定 7–8)</div><div class="hud-chip is-violet"><span class="k">O₃ [Inf.]</span> 2 MOₓ + 1 AlOₓ</div>';
+            if (en) hudLeft = '<div class="hud-chip is-cyan"><span class="k">AlOₓ [Lit]</span> CN 4–6 (mostly 4–5)</div><div class="hud-chip is-emerald"><span class="k">MOₓ [Lit]</span> CN 6–8 (stable 7–8)</div><div class="hud-chip is-violet"><span class="k">O₃ [Inf.]</span> 2 MOₓ + 1 AlOₓ</div>';
             hudRight = '<span class="k">' + (en ? "State" : "狀態") + '</span> ' + (en ? "Amorphous Interwoven" : "非晶多面體交織網");
             alertAmber = true;
             alertHtml = en ? "ℹ Scope Note: Applies to amorphous state only; crystallization may cause AlOₓ precipitation." : "ℹ 備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
             narr = en
-              ? "<strong>Amorphous Interwoven Network ([Lit] + [Inference]):</strong> Al³⁺ favors AlO₄/AlO₅ (with minor AlO₆) interwoven with high-CN HfO₆₋₈/ZrO₆₋₈ cages [Lit]; balanced 3-coordinated mixed oxygen bridges (BVS 1.89–1.94) relieve local strain [Inference]."
-              : "<strong>非晶混成多面體網路（[文獻]＋[推論]）</strong>：Al³⁺ 以 AlO₄/AlO₅ 為主（帶少量 AlO₆），與高配位 HfO₆₋₈/ZrO₆₋₈ 交織共存 [文獻]；三配位混合氧鍵價和落在 1.89–1.94（幾乎無過鍵應變）[推論]。";
+              ? "<strong>Amorphous Interwoven Network ([Lit] + [Inference]):</strong> Two MOₓ (HfOₓ/ZrOₓ, CN 6–8, stable 7–8) and one AlOₓ (CN 4–6, amorphous mostly 4–5) share a 3-coordinated vertex oxygen O₃ (BVS 1.89–1.94 [Inference])."
+              : "<strong>非晶混成多面體網路（[文獻]＋[推論]）</strong>：MOₓ（HfOₓ/ZrOₓ，配位 6–8、穩定 7–8）與 AlOₓ（配位 4–6、非晶常見 4–5）[文獻]，由兩顆 MOₓ 與一顆 AlOₓ 共用同一頂點形成三配位混合氧 O₃（BVS 1.89–1.94）[推論]。";
           } else {
             // Zoomed-in Local Off-Center Collapse inside a single wide MO7-8 cage [Inference]
             var shift = smoothstep(Math.sin(pRaw * Math.PI)) * 44; // Animates Al3+ collapsing off-center from cage center -> left wall!
@@ -2369,10 +2413,14 @@
               { x: 610, y: 232, bound: false, lbl: "O₆" },
               { x: 556, y: 320, bound: false, lbl: "O₇" }
             ];
-            // Neighbor Hf/Zr cations connected to O2 & O4 forming mixed 3-coord O(AlO4)(MO7)2
-            out.push('<line x1="258" y1="114" x2="368" y2="142" stroke="var(--svg-bond)" stroke-width="2"/>');
-            out.push('<circle cx="246" cy="110" r="16" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2"/>');
-            out.push('<text x="246" y="114" fill="var(--text-primary)" font-size="9.5" font-weight="800" text-anchor="middle">Hf/Zr</text>');
+            // Two neighbor Hf/Zr cations connected to O2 forming a true 3-coord vertex O(AlO4)(MO7)2
+            out.push('<line x1="258" y1="114" x2="368" y2="142" stroke="var(--violet)" stroke-width="2.2"/>');
+            out.push('<line x1="278" y1="168" x2="368" y2="142" stroke="var(--violet)" stroke-width="2.2"/>');
+            out.push('<circle cx="246" cy="112" r="16" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2"/>');
+            out.push('<text x="246" y="116" fill="var(--text-primary)" font-size="9.5" font-weight="800" text-anchor="middle">Hf/Zr</text>');
+            out.push('<circle cx="268" cy="168" r="16" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="2"/>');
+            out.push('<text x="268" y="172" fill="var(--text-primary)" font-size="9.5" font-weight="800" text-anchor="middle">Hf/Zr</text>');
+            out.push('<text x="220" y="144" fill="var(--violet-strong)" font-size="9.2" font-weight="800" text-anchor="end">' + (en ? "3-coord O₂ (2M+1Al)" : "三配位 O₂ (2M+1Al)") + '</text>');
 
             cageOx.forEach(function (ox) {
               if (ox.bound) {
