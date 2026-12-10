@@ -1144,6 +1144,81 @@
           }
         },
 
+        /* ---------- High-k #4 (NEW!): Why CN Change Does NOT Automatically Mean V_O ---------- */
+        {
+          id: "hk_cn_vs_vo",
+          mat: "a-HK",
+          matLabel: "a-HfO₂ / a-Al₂O₃",
+          tone: "amber",
+          evidence: "hybrid",
+          hasChart: true,
+          shortCite: "CN vs. V_O (Bond-Counting / Topology)",
+          fullCite: {
+            zh: "基礎鍵數守恆定律（[O]/[M] = CN_M / CN_O）；Sarou-Kanian (2013, a-Al₂O₃); Chagarov & Kummel (2009, a-HfO₂/ZrO₂); Foster / Broqvist / Robertson（High-k V_O 電子態與 XPS/EELS 判別基準）",
+            en: "Fundamental Bond-Counting Identity ([O]/[M] = CN_M / CN_O); Sarou-Kanian (2013, a-Al₂O₃); Chagarov & Kummel (2009, a-HfO₂/ZrO₂); Foster / Broqvist / Robertson (High-k V_O electronic signatures)"
+          },
+          methodTag: {
+            zh: "鍵數守恆拓撲分析 · RBS/XPS/XRR/EELS 實務判別",
+            en: "Bond-Counting Topology · RBS/XPS/XRR/EELS Diagnostics"
+          },
+          title: {
+            zh: "配位數增減 ≠ V_O 增減：鍵數守恆、拓撲鬆弛與真實缺氧的辨析",
+            en: "CN Change ≠ V_O Change: Bond-Counting Identity, Topological Relaxation vs. True V_O"
+          },
+          brief: {
+            zh: "由 [O]/[M] = CN_M / CN_O 證明：若氧配位 CN_O 同步下降，陽離子 CN 變小仍可完全計量、零額外 V_O",
+            en: "From [O]/[M] = CN_M / CN_O: when CN_O drops together with CN_M, stoichiometry stays intact with zero extra V_O"
+          },
+          scopeBadge: {
+            zh: "基礎物理辨析 · 適用 High-k 與 Al₂O₃",
+            en: "First-Principles Distinction · High-k & Al₂O₃",
+            cls: "hybrid"
+          },
+          contrastMetric: {
+            zh: "O/M = CN_M / CN_O · 拓撲降配位（零 V_O）≠ 化學抽氧（真 V_O）",
+            en: "O/M = CN_M / CN_O · Topological CN Drop (0 V_O) ≠ Chemical O Loss (True V_O)"
+          },
+          contrastWhy: {
+            zh: "V_O 變多會讓局部 CN 變小（因→果），但 CN 變小絕不必然代表 V_O 變多——在非晶膜中常只是低密度、共頂網路增多的拓撲鬆弛。",
+            en: "More V_O lowers local CN (cause → effect), but lower CN does NOT automatically imply more V_O — in amorphous oxides it often reflects lower-density corner-sharing topology."
+          },
+          defaults: { mode: "topo", oxide: "hk" },
+          method: {
+            zh: [
+              "<strong>[基礎守恆律] 鍵數守恆恆等式</strong>：任何氧化物 MₐO_b 中，每條 M–O 鍵一端接 M、一端接 O，必滿足 <strong>[O]/[M] = CN_M / CN_O</strong>（無論結晶或非晶皆嚴格成立）。",
+              "<strong>[結構對照] 同步追蹤 CN_M 與 CN_O</strong>：比較高密度共邊網路（如 α-Al₂O₃、c-/t-HfO₂）與低密度共頂非晶網路（a-Al₂O₃、a-HfO₂），驗證兩者可在相同 O/M 下擁有截然不同的陽離子配位數。",
+              "<strong>[實務判別] 多技術交叉驗證</strong>：單看 EXAFS / NMR 配位數無法直接斷言 V_O，必須搭配 <strong>XPS（sub-oxide / VBM gap states）</strong>、<strong>RBS（化學計量 O/M）</strong>與 <strong>XRR（膜密度）</strong> 區分拓撲降配位與真實缺氧。"
+            ],
+            en: [
+              "<strong>[Exact Identity] Bond-counting conservation:</strong> In any oxide MₐO_b, every M–O bond links one M to one O, strictly requiring <strong>[O]/[M] = CN_M / CN_O</strong> in both crystalline and amorphous phases.",
+              "<strong>[Structural Contrast] Tracking CN_M and CN_O together:</strong> Comparing dense edge-sharing phases (α-Al₂O₃, c-/t-HfO₂) with lower-density corner-sharing amorphous networks proves different CN_M values can share identical O/M.",
+              "<strong>[Experimental Diagnostics] Multi-technique cross-check:</strong> Coordination number alone (EXAFS/NMR) cannot prove V_O; combine <strong>XPS (sub-oxide / gap states)</strong>, <strong>RBS (O/M stoichiometry)</strong>, and <strong>XRR (density)</strong>."
+            ]
+          },
+          findings: {
+            zh: [
+              "<strong>[核心原理] CN_M 變小但 CN_O 同步變小 → 零額外 V_O</strong>：例如 α-Al₂O₃（AlO₆ + OAl₄ → 6/4 = 1.5）轉成非晶 a-Al₂O₃（AlO₄.₅ + OAl₃.₀ → 4.5/3.0 = 1.5）；或 HfO₂ 從 MO₈/OM₄（8/4 = 2.0）降到 m-MO₇/OM₃.₅（7/3.5 = 2.0）及非晶 MO₆.₅/OM₃.₂₅（2.0），<strong>完全不缺氧</strong>，只是共頂比例上升、密度變低。",
+              "<strong>[真實 V_O 的必要條件] 必須是 [O]/[M] 實質下降</strong>：只有當氧被化學抽走（如缺氧退火、Ti/Hf scavenging）使 [O]/[M] 偏離計量比，局部 MO₇→MO₆ 才真正代表 V_O 增加。",
+              "<strong>[電子結構指紋] 真實 V_O 會留下電性／光譜訊號</strong>：中性 V_O⁰ 會留下 2 顆未成鍵電子形成能隙態（gap states）與次氧化態（Hf³⁺ / Al^δ+）；帶電 V_O²⁺ 則伴隨固定正電荷與外推鬆弛——純拓撲降配位則完全不會出現 sub-oxide。"
+            ],
+            en: [
+              "<strong>[Core Principle] CN_M and CN_O dropping together → zero extra V_O:</strong> α-Al₂O₃ (AlO₆ + OAl₄ → 6/4 = 1.5) vs. stoichiometric a-Al₂O₃ (AlO₄.₅ + OAl₃.₀ → 4.5/3.0 = 1.5); or HfO₂ from MO₈/OM₄ (2.0) to m-MO₇/OM₃.₅ (2.0) and a-MO₆.₅/OM₃.₂₅ (2.0) — <strong>zero oxygen deficiency</strong>, just more corner-sharing and lower density.",
+              "<strong>[True V_O Condition] [O]/[M] must actually drop:</strong> Only when oxygen is chemically removed (O-poor anneal or metal scavenging) so [O]/[M] falls below stoichiometry does local MO₇ → MO₆ represent V_O creation.",
+              "<strong>[Electronic Fingerprint] True V_O leaves spectroscopic/electrical marks:</strong> Neutral V_O⁰ introduces 2 gap-state electrons and sub-oxide peaks (Hf³⁺ / Al^δ+); charged V_O²⁺ creates fixed positive charge — none of which appear in pure stoichiometric topological CN reduction."
+            ]
+          },
+          limits: {
+            zh: [
+              "<strong>[常見誤區警示]</strong>：切勿把「EXAFS / NMR 測到平均配位數較低」或「模擬出現局部 MO₆ / AlO₄」直接等同於「有很多氧空缺 V_O」；必須先檢查 O/M 化學計量比、密度與 XPS 價態。",
+              "<strong>[雙向邏輯區分]</strong>：「V_O 變多 ⇒ 局部陽離子配位數下降」成立；但反過來「配位數下降 ⇒ V_O 變多」<strong>不成立</strong>。"
+            ],
+            en: [
+              "<strong>[Common Pitfall]:</strong> Never equate lower average CN (from EXAFS/NMR) or local MO₆/AlO₄ directly to high V_O density without checking O/M stoichiometry, XRR density, and XPS oxidation states.",
+              "<strong>[Asymmetric Logic]:</strong> 'More V_O ⇒ lower local CN' is true, but the converse 'lower CN ⇒ more V_O' is <strong>false</strong>."
+            ]
+          }
+        },
+
         /* ---------- a-SiO2 (MERGED!): Löper (2018) vs. Frischat (1969) & Fielitz ---------- */
         {
           id: "sio2_loper_frischat",
@@ -1498,6 +1573,27 @@
               '<div class="param-note">' + (en
                 ? "Note: Describes the amorphous mixed state only; crystallization diverges and may precipitate AlOₓ."
                 : "備註：本頁聚焦非晶混成態；若發生結晶，結構將偏離本模型並可能導致 AlOₓ 析出。") + '</div>' +
+            '</div>';
+        } else if (id === "hk_cn_vs_vo") {
+          var isTopo = p.mode === "topo";
+          var isHk = p.oxide === "hk";
+          html +=
+            '<div class="param-box">' +
+              '<div class="param-head"><span>' + (en ? "Mechanism of Lower CN" : "切換配位數下降的兩種原因") + '</span></div>' +
+              '<div class="seg-group">' +
+                '<button type="button" class="seg-btn tone-emerald' + (isTopo ? " is-active" : "") + '" data-param-str="mode" data-val="topo">' + (en ? "Topological Drop<br><span style='font-size:9.6px;opacity:0.82'>Zero Extra V_O</span>" : "純拓撲降配位<br><span style='font-size:9.6px;opacity:0.82'>零額外 V_O</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-coral' + (!isTopo ? " is-active" : "") + '" data-param-str="mode" data-val="vo">' + (en ? "True O Loss (V_O)<br><span style='font-size:9.6px;opacity:0.82'>O/M Drops + Gap States</span>" : "真實缺氧抽氧<br><span style='font-size:9.6px;opacity:0.82'>產生 V_O 與缺陷態</span>") + '</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="param-box">' +
+              '<div class="param-head"><span>' + (en ? "Oxide System" : "切換氧化物體系") + '</span></div>' +
+              '<div class="seg-group">' +
+                '<button type="button" class="seg-btn tone-amber' + (isHk ? " is-active" : "") + '" data-param-str="oxide" data-val="hk">' + (en ? "High-k (HfO₂/ZrO₂)<br><span style='font-size:9.6px;opacity:0.82'>O/M = 2.0</span>" : "High-k (HfO₂/ZrO₂)<br><span style='font-size:9.6px;opacity:0.82'>O/M = 2.0</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-cyan' + (!isHk ? " is-active" : "") + '" data-param-str="oxide" data-val="al2o3">' + (en ? "Al₂O₃<br><span style='font-size:9.6px;opacity:0.82'>O/M = 1.5</span>" : "Al₂O₃<br><span style='font-size:9.6px;opacity:0.82'>O/M = 1.5</span>") + '</button>' +
+              '</div>' +
+              '<div class="param-note">' + (en
+                ? "Identity: [O]/[M] = CN_M / CN_O. Only deviations off the constant-O/M line signify true V_O."
+                : "核心恆等式：[O]/[M] = CN_M / CN_O。沿著等計量線移動時零 V_O，偏離等計量線才是真實缺氧。") + '</div>' +
             '</div>';
         } else if (id === "sio2_loper_frischat") {
           var isLoper = p.studyCase === "loper";
@@ -1957,6 +2053,82 @@
             out.push('<line x1="' + (c.x + 12) + '" y1="146" x2="' + (c.x + 264) + '" y2="146" stroke="var(--border-subtle)" stroke-width="1"/>');
             out.push('<text x="' + (c.x + 12) + '" y="172" fill="' + (idx === 2 ? "var(--amber-strong)" : "var(--text-primary)") + '" font-size="10.1" font-weight="800">' + c.foot + '</text>');
           });
+        }
+
+        /* --- CHART 4A2: Bond-Counting Map (CN_O vs CN_M) — Why CN Drop != V_O --- */
+        else if (id === "hk_cn_vs_vo") {
+          var isTopo = prm.mode === "topo";
+          var isHk = prm.oxide === "hk";
+          titleEl.textContent = en
+            ? "Bond-Counting Iso-Stoichiometry Map: [O]/[M] = CN_M / CN_O (Moving Along Line = Zero V_O)"
+            : "鍵數守恆等計量圖：[O]/[M] = CN_M / CN_O（沿等計量線移動 = 零額外 V_O）";
+          tagEl.textContent = isTopo
+            ? (en ? "Mode: Topological Relaxation (0 V_O)" : "模式：純拓撲降配位（零 V_O）")
+            : (en ? "Mode: True O Deficiency (V_O Formed)" : "模式：真實缺氧（偏離等計量線）");
+
+          // Left plot: CN_O (x: 2.4 -> 4.3) vs CN_M (y: 3.5 -> 8.6)
+          var ox0 = 62, ox1 = 560, oy0 = 182, oy1 = 22;
+          function xCno(v) { return ox0 + ((v - 2.4) / 1.9) * (ox1 - ox0); }
+          function yCnm(v) { return oy0 - ((v - 3.5) / 5.1) * (oy0 - oy1); }
+
+          out.push('<rect x="' + ox0 + '" y="' + oy1 + '" width="' + (ox1 - ox0) + '" height="' + (oy0 - oy1) + '" rx="6" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
+          [4, 5, 6, 7, 8].forEach(function (yv) {
+            var py = yCnm(yv);
+            out.push('<line x1="' + ox0 + '" y1="' + py.toFixed(1) + '" x2="' + ox1 + '" y2="' + py.toFixed(1) + '" stroke="var(--border-subtle)" stroke-dasharray="3 3"/>');
+            out.push('<text x="' + (ox0 - 8) + '" y="' + (py + 3.5).toFixed(1) + '" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="end">' + yv + '</text>');
+          });
+          [2.5, 3.0, 3.5, 4.0].forEach(function (xv) {
+            var px = xCno(xv);
+            out.push('<line x1="' + px.toFixed(1) + '" y1="' + oy1 + '" x2="' + px.toFixed(1) + '" y2="' + oy0 + '" stroke="var(--border-subtle)" stroke-dasharray="3 3"/>');
+            out.push('<text x="' + px.toFixed(1) + '" y="' + (oy0 + 14) + '" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">' + xv.toFixed(1) + '</text>');
+          });
+          out.push('<text x="' + ((ox0 + ox1) / 2) + '" y="212" fill="var(--text-secondary)" font-size="10.2" font-weight="800" text-anchor="middle">' + (en ? "Average Oxygen Coordination CN_O" : "氧平均配位數 CN_O") + '</text>');
+          out.push('<text x="18" y="' + ((oy0 + oy1) / 2) + '" fill="var(--text-secondary)" font-size="10.2" font-weight="800" text-anchor="middle" transform="rotate(-90 18 ' + ((oy0 + oy1) / 2) + ')">CN_M</text>');
+
+          // Iso-stoichiometry line 1: O/M = 2.0 (HfO2 / ZrO2) from CN_O=2.8 -> 4.15
+          out.push('<line x1="' + xCno(2.8).toFixed(1) + '" y1="' + yCnm(5.6).toFixed(1) + '" x2="' + xCno(4.15).toFixed(1) + '" y2="' + yCnm(8.3).toFixed(1) + '" stroke="var(--emerald)" stroke-width="' + (isHk ? "2.6" : "1.5") + '" stroke-dasharray="6 3"/>');
+          out.push('<text x="' + xCno(3.05).toFixed(1) + '" y="' + (yCnm(6.1) - 10).toFixed(1) + '" fill="var(--emerald-strong)" font-size="9.6" font-weight="800">HfO₂/ZrO₂ (O/M = 2.0)</text>');
+
+          // Iso-stoichiometry line 2: O/M = 1.5 (Al2O3) from CN_O=2.55 -> 4.15
+          out.push('<line x1="' + xCno(2.55).toFixed(1) + '" y1="' + yCnm(3.825).toFixed(1) + '" x2="' + xCno(4.15).toFixed(1) + '" y2="' + yCnm(6.225).toFixed(1) + '" stroke="var(--cyan)" stroke-width="' + (!isHk ? "2.6" : "1.5") + '" stroke-dasharray="6 3"/>');
+          out.push('<text x="' + xCno(2.62).toFixed(1) + '" y="' + (yCnm(3.93) - 8).toFixed(1) + '" fill="var(--cyan-strong)" font-size="9.6" font-weight="800">Al₂O₃ (O/M = 1.5)</text>');
+
+          // Reference points
+          var pts = [
+            { x: 4.0, y: 8.0, col: "var(--emerald)", lbl: "c-/t-MO₈" },
+            { x: 3.5, y: 7.0, col: "var(--emerald)", lbl: "m-MO₇" },
+            { x: 3.25, y: 6.5, col: "var(--emerald)", lbl: "a-MO₆.₅" },
+            { x: 4.0, y: 6.0, col: "var(--cyan)", lbl: "α-AlO₆" },
+            { x: 3.0, y: 4.5, col: "var(--cyan)", lbl: "a-AlO₄.₅" }
+          ];
+          pts.forEach(function (pt) {
+            out.push('<circle cx="' + xCno(pt.x).toFixed(1) + '" cy="' + yCnm(pt.y).toFixed(1) + '" r="4.8" fill="' + pt.col + '" stroke="var(--bg-card)" stroke-width="1.5"/>');
+            out.push('<text x="' + (xCno(pt.x) + 7).toFixed(1) + '" y="' + (yCnm(pt.y) + 3.5).toFixed(1) + '" fill="var(--text-primary)" font-size="9.2" font-weight="800">' + pt.lbl + '</text>');
+          });
+
+          // Highlight active trajectory arrow!
+          if (isTopo) {
+            var sx = isHk ? xCno(4.0) : xCno(4.0), sy = isHk ? yCnm(8.0) : yCnm(6.0);
+            var ex = isHk ? xCno(3.25) : xCno(3.0), ey = isHk ? yCnm(6.5) : yCnm(4.5);
+            out.push('<line x1="' + sx.toFixed(1) + '" y1="' + sy.toFixed(1) + '" x2="' + ex.toFixed(1) + '" y2="' + ey.toFixed(1) + '" stroke="var(--emerald-strong)" stroke-width="3.2"/>');
+            out.push('<text x="' + ((sx + ex) / 2 - 22).toFixed(1) + '" y="' + ((sy + ey) / 2 - 12).toFixed(1) + '" fill="var(--emerald-strong)" font-size="9.8" font-weight="900">' + (en ? "Along Line = 0 V_O" : "沿線降配位 = 零 V_O") + '</text>');
+          } else {
+            var vsx = isHk ? xCno(3.5) : xCno(3.0), vsy = isHk ? yCnm(7.0) : yCnm(4.5);
+            var vex = isHk ? xCno(3.5) : xCno(3.0), vey = isHk ? yCnm(6.0) : yCnm(3.9);
+            out.push('<line x1="' + vsx.toFixed(1) + '" y1="' + vsy.toFixed(1) + '" x2="' + vex.toFixed(1) + '" y2="' + vey.toFixed(1) + '" stroke="var(--coral-strong)" stroke-width="3.4"/>');
+            out.push('<circle cx="' + vex.toFixed(1) + '" cy="' + vey.toFixed(1) + '" r="6" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2.2"/>');
+            out.push('<text x="' + (vex + 9).toFixed(1) + '" y="' + (vey + 4).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="900">' + (en ? "Off Line → True V_O!" : "偏離等計量線 → 真實 V_O！") + '</text>');
+          }
+
+          // Right diagnostic table card
+          out.push('<rect x="580" y="22" width="304" height="160" rx="10" fill="var(--bg-card)" stroke="' + (isTopo ? "var(--emerald)" : "var(--coral)") + '" stroke-opacity="0.55" stroke-width="1.5"/>');
+          out.push('<text x="594" y="44" fill="var(--text-primary)" font-size="11" font-weight="800">' + (en ? "How to Tell Them Apart Experimentally" : "實務量測如何區分「拓撲」vs.「真實 V_O」") + '</text>');
+          out.push('<text x="594" y="68" fill="var(--text-secondary)" font-size="9.8" font-weight="700">' + (en ? "1. O/M Ratio (RBS / XPS):" : "1. 化學計量比 O/M（RBS / XPS）：") + '</text>');
+          out.push('<text x="604" y="84" fill="' + (isTopo ? "var(--emerald-strong)" : "var(--coral-strong)") + '" font-size="9.6" font-weight="800">' + (isTopo ? (en ? "→ Intact (2.0 or 1.5), zero oxygen loss" : "→ 維持計量（2.0 或 1.5），無氧流失") : (en ? "→ Drops below 2.0 or 1.5 (O depleted)" : "→ 明確低於 2.0 或 1.5（實質缺氧）")) + '</text>');
+          out.push('<text x="594" y="108" fill="var(--text-secondary)" font-size="9.8" font-weight="700">' + (en ? "2. Film Density (XRR):" : "2. 薄膜密度（XRR）：") + '</text>');
+          out.push('<text x="604" y="124" fill="var(--text-primary)" font-size="9.6" font-weight="700">' + (isTopo ? (en ? "→ Lower density (more corner-sharing)" : "→ 密度偏低（自由體積大、共頂網路多）") : (en ? "→ Not necessarily low (lattice intact)" : "→ 不一定偏低（可在高密度下缺氧）")) + '</text>');
+          out.push('<text x="594" y="148" fill="var(--text-secondary)" font-size="9.8" font-weight="700">' + (en ? "3. Valence / Gap States (XPS / EELS / C-V):" : "3. 價態與能隙態（XPS / EELS / C-V）：") + '</text>');
+          out.push('<text x="604" y="164" fill="' + (isTopo ? "var(--emerald-strong)" : "var(--coral-strong)") + '" font-size="9.6" font-weight="800">' + (isTopo ? (en ? "→ Clean band gap, no sub-oxide peaks" : "→ 無 sub-oxide、無缺氧 gap states") : (en ? "→ Sub-oxide (Hf³⁺/Al^δ+), gap states, V_th shift" : "→ 出現 sub-oxide、gap states 與漏電漂移")) + '</text>');
         }
 
         /* --- CHART 4B: Merged a-SiO2 Comparison (Löper 2018 vs. Frischat 1969) --- */
@@ -2449,6 +2621,166 @@
             narr = en
               ? "<strong>Why Al³⁺ Prefers AlO₄/AlO₅ Over AlO₆ in Wide MO₇₋₈ Cages [Inference]:</strong> Staying centered stretches Al–O bonds too long (>2.1 Å, under-bonded); collapsing 0.3–0.5 Å toward one wall restores optimal covalent Al–O length (1.75–1.85 Å) and opens an opposite free-volume pocket."
               : "<strong>為何 Al³⁺ 在寬大 MO₇₋₈ 籠內偏愛 AlO₄/AlO₅ 而非 AlO₆ [推論]</strong>：若待在籠正中央會把 Al–O 鍵拉太長（>2.1 Å、鍵價不足）；向單側偏心塌縮 0.3–0.5 Å 就能抓回最舒服的 4–5 根共價鍵（1.75–1.85 Å），對側則空出自由體積口袋。";
+          }
+        }
+
+        /* --- 8C. Why CN Change != V_O Change (Bond-Counting Identity) --- */
+        else if (id === "hk_cn_vs_vo") {
+          var isTopo = prm.mode === "topo";
+          var isHk = prm.oxide === "hk";
+          var breathe = Math.sin(pRaw * Math.PI * 2) * 3.5;
+          var sym = isHk ? "Hf/Zr" : "Al";
+          var charge = isHk ? "⁴⁺" : "³⁺";
+          var stoichStr = isHk ? "2.00" : "1.50";
+
+          if (isTopo) {
+            out.push('<text x="460" y="64" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "Topological CN Reduction (Zero Extra V_O): CN_M & CN_O Drop Together → [O]/[M] = " + stoichStr + " Strictly Conserved"
+              : "純拓撲降配位（零額外 V_O）：CN_M 與 CN_O 同步下降 → 鍵數守恆 [O]/[M] = " + stoichStr + " 完全不缺氧") + '</text>');
+
+            // Left box: High-density, High-CN (Edge-sharing)
+            out.push('<rect x="74" y="88" width="322" height="272" rx="14" fill="var(--bg-card)" stroke="var(--border-strong)" stroke-width="1.4"/>');
+            out.push('<text x="235" y="110" fill="var(--text-primary)" font-size="10.8" font-weight="800" text-anchor="middle">' + (isHk
+              ? (en ? "Dense High-CN State (Edge-Sharing)" : "高密度高配位態（共邊緊密排列）")
+              : (en ? "Dense α-Al₂O₃-like State (Edge/Face)" : "高密度 α-Al₂O₃ 態（共邊／共面）")) + '</text>');
+            out.push('<text x="235" y="126" fill="var(--text-muted)" font-size="9.6" font-weight="700" text-anchor="middle">' + (isHk
+              ? "CN_M = 8.0 · CN_O = 4.0 → O/M = 8 / 4 = 2.00"
+              : "CN_Al = 6.0 · CN_O = 4.0 → O/M = 6 / 4 = 1.50") + '</text>');
+
+            // Two edge-sharing polyhedra (compact)
+            var lx1 = 180, lx2 = 290, ly = 228;
+            out.push('<polygon points="180,162 235,196 235,260 180,294 128,256 128,200" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.12" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-opacity="0.55" stroke-width="1.5"/>');
+            out.push('<polygon points="290,162 342,200 342,256 290,294 235,260 235,196" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.12" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-opacity="0.55" stroke-width="1.5"/>');
+            // Shared edge (2 shared oxygens at x=235)
+            out.push('<line x1="235" y1="196" x2="235" y2="260" stroke="var(--amber)" stroke-width="3" stroke-dasharray="4 2"/>');
+            [[lx1, ly, 235, 196], [lx1, ly, 235, 260], [lx2, ly, 235, 196], [lx2, ly, 235, 260], [lx1, ly, 180, 162], [lx1, ly, 128, 200], [lx1, ly, 128, 256], [lx1, ly, 180, 294], [lx2, ly, 290, 162], [lx2, ly, 342, 200], [lx2, ly, 342, 256], [lx2, ly, 290, 294]].forEach(function (b) {
+              out.push('<line x1="' + b[0] + '" y1="' + b[1] + '" x2="' + b[2] + '" y2="' + b[3] + '" stroke="var(--svg-bond)" stroke-width="1.5"/>');
+            });
+            [[180, 162], [128, 200], [128, 256], [180, 294], [290, 162], [342, 200], [342, 256], [290, 294]].forEach(function (o) {
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="7" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.3"/>');
+            });
+            [[235, 196], [235, 260]].forEach(function (o) {
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="9.5" fill="var(--amber-bg)" stroke="var(--amber)" stroke-width="2"/>');
+              out.push('<text x="' + o[0] + '" y="' + (o[1] + 3.5) + '" fill="var(--amber-strong)" font-size="8.5" font-weight="900" text-anchor="middle">O₄</text>');
+            });
+            [lx1, lx2].forEach(function (cx) {
+              out.push('<circle cx="' + cx + '" cy="' + ly + '" r="16" fill="var(--svg-host-fill)" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-width="2.2"/>');
+              out.push('<text x="' + cx + '" y="' + (ly + 4) + '" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + sym + charge + '</text>');
+            });
+            out.push('<text x="235" y="330" fill="var(--text-secondary)" font-size="9.8" font-weight="700" text-anchor="middle">' + (en ? "High O coordination (OM₄ / OAl₄) · High Density" : "高氧配位（OM₄ / OAl₄）· 結構緊密、高密度") + '</text>');
+            out.push('<text x="235" y="347" fill="var(--emerald-strong)" font-size="9.8" font-weight="800" text-anchor="middle">V_O = 0 (' + (en ? "Stoichiometric" : "完全計量") + ')</text>');
+
+            // Center transformation arrow
+            out.push('<line x1="406" y1="226" x2="508" y2="226" stroke="var(--emerald)" stroke-width="2.6" marker-end="url(#arrEmerald)"/>');
+            out.push('<text x="458" y="206" fill="var(--emerald-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Topology Relax" : "拓撲鬆弛") + '</text>');
+            out.push('<text x="458" y="246" fill="var(--text-muted)" font-size="9.2" font-weight="700" text-anchor="middle">' + (en ? "Edge → Corner" : "共邊 → 共頂") + '</text>');
+            out.push('<text x="458" y="261" fill="var(--emerald-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Zero O Loss!" : "無氧流失！") + '</text>');
+
+            // Right box: Lower-density, Lower-CN (Corner-sharing) — STILL ZERO V_O!
+            out.push('<rect x="520" y="88" width="326" height="272" rx="14" fill="var(--emerald)" fill-opacity="0.055" stroke="var(--emerald)" stroke-opacity="0.55" stroke-width="1.6"/>');
+            out.push('<text x="683" y="110" fill="var(--emerald-strong)" font-size="10.8" font-weight="800" text-anchor="middle">' + (isHk
+              ? (en ? "Amorphous Lower-CN State (Corner-Sharing)" : "非晶低配位態（共頂增多、密度較低）")
+              : (en ? "Amorphous a-Al₂O₃ (AlO₄/₅ + OAl₃)" : "非晶 a-Al₂O₃（AlO₄/₅ ＋ 三配位氧）")) + '</text>');
+            out.push('<text x="683" y="126" fill="var(--emerald-strong)" font-size="9.6" font-weight="800" text-anchor="middle">' + (isHk
+              ? "CN_M ≈ 6.5 · CN_O ≈ 3.25 → O/M = 6.5 / 3.25 = 2.00"
+              : "CN_Al ≈ 4.5 · CN_O ≈ 3.0 → O/M = 4.5 / 3.0 = 1.50") + '</text>');
+
+            var rx1 = 610 - breathe * 0.7, rx2 = 756 + breathe * 0.7, ry = 228;
+            // Two corner-sharing polyhedra meeting at single shared vertex (683, 228)
+            out.push('<polygon points="' + (rx1 - 44).toFixed(1) + ',194 ' + (rx1 + 12).toFixed(1) + ',172 683,228 ' + (rx1 + 12).toFixed(1) + ',284 ' + (rx1 - 44).toFixed(1) + ',262" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.14" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-opacity="0.62" stroke-width="1.6"/>');
+            out.push('<polygon points="683,228 ' + (rx2 - 12).toFixed(1) + ',172 ' + (rx2 + 44).toFixed(1) + ',194 ' + (rx2 + 44).toFixed(1) + ',262 ' + (rx2 - 12).toFixed(1) + ',284" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.14" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-opacity="0.62" stroke-width="1.6"/>');
+            // Bonds
+            [[rx1, ry, 683, 228], [rx1, ry, rx1 + 12, 172], [rx1, ry, rx1 - 44, 194], [rx1, ry, rx1 - 44, 262], [rx1, ry, rx1 + 12, 284],
+             [rx2, ry, 683, 228], [rx2, ry, rx2 - 12, 172], [rx2, ry, rx2 + 44, 194], [rx2, ry, rx2 + 44, 262], [rx2, ry, rx2 - 12, 284]].forEach(function (b) {
+              out.push('<line x1="' + b[0].toFixed(1) + '" y1="' + b[1].toFixed(1) + '" x2="' + b[2].toFixed(1) + '" y2="' + b[3].toFixed(1) + '" stroke="var(--svg-bond)" stroke-width="1.5"/>');
+            });
+            [[rx1 + 12, 172], [rx1 - 44, 194], [rx1 - 44, 262], [rx1 + 12, 284], [rx2 - 12, 172], [rx2 + 44, 194], [rx2 + 44, 262], [rx2 - 12, 284]].forEach(function (o) {
+              out.push('<circle cx="' + o[0].toFixed(1) + '" cy="' + o[1].toFixed(1) + '" r="7" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.3"/>');
+            });
+            // Single shared corner oxygen (lower CN_O!)
+            out.push('<circle cx="683" cy="228" r="10.5" fill="var(--emerald-bg)" stroke="var(--emerald)" stroke-width="2.2"/>');
+            out.push('<text x="683" y="232" fill="var(--emerald-strong)" font-size="8.8" font-weight="900" text-anchor="middle">O₃</text>');
+            [rx1, rx2].forEach(function (cx) {
+              out.push('<circle cx="' + cx.toFixed(1) + '" cy="' + ry + '" r="16" fill="var(--svg-host-fill)" stroke="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" stroke-width="2.2"/>');
+              out.push('<text x="' + cx.toFixed(1) + '" y="' + (ry + 4) + '" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + sym + charge + '</text>');
+            });
+            out.push('<text x="683" y="330" fill="var(--text-secondary)" font-size="9.8" font-weight="700" text-anchor="middle">' + (en ? "Lower CN_O + Free Volume · Fully Oxidized" : "氧配位同步降低 ＋ 自由體積增大 · 全正價") + '</text>');
+            out.push('<text x="683" y="347" fill="var(--emerald-strong)" font-size="10" font-weight="900" text-anchor="middle">✓ V_O = 0 (' + (en ? "No Sub-Oxide / No Gap States" : "無 sub-oxide、無缺氧能隙態") + ')</text>');
+
+            hudLeft = '<div class="hud-chip is-emerald"><span class="k">O/M</span> ' + stoichStr + ' (' + (en ? "Intact" : "守恆") + ')</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Cause" : "原因") + '</span> ' + (en ? "CN_M ↓ & CN_O ↓ Together" : "CN_M 與 CN_O 同步下降") + '</div><div class="hud-chip is-emerald"><span class="k">V_O</span> 0 (' + (en ? "None" : "無額外缺氧") + ')</div>';
+            hudRight = '<span class="k">' + (en ? "Conclusion" : "結論") + '</span> ' + (en ? "Lower CN ≠ More V_O" : "配位變小 ≠ V_O 變多");
+            alertAmber = false;
+            alertHtml = "";
+            narr = en
+              ? "<strong>Why Lower CN Does NOT Imply V_O:</strong> Because [O]/[M] = CN_M / CN_O, shifting from compact edge-sharing to lower-density corner-sharing lowers both CN_M and CN_O simultaneously — keeping O/M = " + stoichStr + " with zero oxygen vacancies and zero sub-oxide."
+              : "<strong>為何配位數變小不代表 V_O 變多</strong>：由鍵數守恆 [O]/[M] = CN_M / CN_O，只要多面體從緊密共邊轉為較鬆散的共頂網路，CN_M 與 CN_O 會同步下降，化學計量比依然精準守恆於 " + stoichStr + "，完全沒有缺氧！";
+          } else {
+            out.push('<text x="460" y="64" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "True Oxygen Deficiency (V_O Formed): Chemical O Removal Drops [O]/[M] Below " + stoichStr + " & Leaves Electronic Defect States"
+              : "真實缺氧抽氧（產生 V_O）：氧原子實質流失使 [O]/[M] < " + stoichStr + "，且必伴隨次氧化態／能隙態指紋") + '</text>');
+
+            // Left/Center: Two adjacent polyhedra with an oxygen chemically extracted -> V_O site
+            var p1x = 270, p2x = 450, py = 232;
+            var vx = 360, vy = 232;
+            var lift = smoothstep(Math.sin(pRaw * Math.PI)) * 68; // O atom lifted out as scavenged O
+
+            out.push('<rect x="86" y="88" width="490" height="272" rx="14" fill="var(--coral)" fill-opacity="0.045" stroke="var(--coral-border)" stroke-width="1.5"/>');
+            // Polyhedra around p1 and p2
+            out.push('<polygon points="214,196 270,162 326,196 326,268 270,302 214,268" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.11" stroke="var(--coral)" stroke-opacity="0.55" stroke-width="1.5"/>');
+            out.push('<polygon points="394,196 450,162 506,196 506,268 450,302 394,268" fill="' + (isHk ? "var(--emerald)" : "var(--cyan)") + '" fill-opacity="0.11" stroke="var(--coral)" stroke-opacity="0.55" stroke-width="1.5"/>');
+
+            [[p1x, py, 214, 196], [p1x, py, 270, 162], [p1x, py, 270, 302], [p1x, py, 214, 268], [p2x, py, 506, 196], [p2x, py, 450, 162], [p2x, py, 450, 302], [p2x, py, 506, 268]].forEach(function (b) {
+              out.push('<line x1="' + b[0] + '" y1="' + b[1] + '" x2="' + b[2] + '" y2="' + b[3] + '" stroke="var(--svg-bond)" stroke-width="1.5"/>');
+            });
+            // Broken bonds to V_O
+            out.push('<line x1="' + p1x + '" y1="' + py + '" x2="' + vx + '" y2="' + vy + '" stroke="var(--coral)" stroke-width="2" stroke-dasharray="4 4"/>');
+            out.push('<line x1="' + p2x + '" y1="' + py + '" x2="' + vx + '" y2="' + vy + '" stroke="var(--coral)" stroke-width="2" stroke-dasharray="4 4"/>');
+
+            [[214, 196], [270, 162], [270, 302], [214, 268], [506, 196], [450, 162], [450, 302], [506, 268]].forEach(function (o) {
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="7" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.3"/>');
+            });
+
+            // Extracted O atom moving upward
+            out.push('<line x1="' + vx + '" y1="' + (vy - 18) + '" x2="' + vx + '" y2="' + (vy - 36 - lift * 0.7).toFixed(1) + '" stroke="var(--coral)" stroke-width="2" marker-end="url(#arrCoral)"/>');
+            out.push('<circle cx="' + vx + '" cy="' + (vy - 52 - lift * 0.7).toFixed(1) + '" r="10.5" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2"/>');
+            out.push('<text x="' + vx + '" y="' + (vy - 48.5 - lift * 0.7).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.2" font-weight="900" text-anchor="middle">−O</text>');
+            out.push('<text x="' + (vx + 18) + '" y="' + (vy - 52 - lift * 0.7).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.4" font-weight="800">' + (en ? "Scavenged / O-poor" : "化學抽氧／缺氧退火") + '</text>');
+
+            // V_O site with 2e-
+            out.push('<circle cx="' + vx + '" cy="' + vy + '" r="18" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2.4" stroke-dasharray="4 3"/>');
+            out.push('<text x="' + vx + '" y="' + (vy + 4) + '" fill="var(--coral-strong)" font-size="10.5" font-weight="900" text-anchor="middle">V_O</text>');
+            out.push('<text x="' + vx + '" y="' + (vy + 34) + '" fill="var(--amber-strong)" font-size="9.6" font-weight="800" text-anchor="middle">' + (en ? "2e⁻ Gap State / V_O²⁺" : "2e⁻ 能隙態 或 V_O²⁺") + '</text>');
+
+            // Reduced/sub-oxide cations
+            [p1x, p2x].forEach(function (cx) {
+              out.push('<circle cx="' + cx + '" cy="' + py + '" r="17.5" fill="var(--svg-host-fill)" stroke="var(--coral)" stroke-width="2.2"/>');
+              out.push('<text x="' + cx + '" y="' + (py + 4) + '" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + (isHk ? "Hf³⁺/⁴⁺" : "Al^δ+") + '</text>');
+            });
+            out.push('<text x="331" y="340" fill="var(--coral-strong)" font-size="10" font-weight="800" text-anchor="middle">' + (isHk
+              ? (en ? "Local MO₇ → MO₆ AND [O]/[M] < 2.00 (True V_O!)" : "局部 MO₇ → MO₆ 且 [O]/[M] < 2.00（真實缺氧！）")
+              : (en ? "Local AlO₅ → AlO₄ AND [O]/[Al] < 1.50 (True V_O!)" : "局部 AlO₅ → AlO₄ 且 [O]/[Al] < 1.50（真實缺氧！）")) + '</text>');
+
+            // Right card: Electronic Fingerprints of True V_O
+            out.push('<rect x="594" y="88" width="248" height="272" rx="14" fill="var(--bg-card)" stroke="var(--coral)" stroke-opacity="0.55" stroke-width="1.5"/>');
+            out.push('<text x="718" y="114" fill="var(--coral-strong)" font-size="10.8" font-weight="800" text-anchor="middle">' + (en ? "True V_O Electronic Signatures" : "真實 V_O 必伴隨的電子指紋") + '</text>');
+            out.push('<line x1="610" y1="126" x2="826" y2="126" stroke="var(--border-subtle)"/>');
+            out.push('<text x="610" y="152" fill="var(--text-primary)" font-size="10" font-weight="800">• ' + (en ? "Neutral V_O⁰:" : "中性 V_O⁰：") + '</text>');
+            out.push('<text x="620" y="170" fill="var(--text-secondary)" font-size="9.5">' + (en ? "2 unbonded e⁻ → mid-gap states" : "留下 2 顆未成鍵電子 → 能隙缺陷態") + '</text>');
+            out.push('<text x="620" y="186" fill="var(--text-secondary)" font-size="9.5">' + (en ? "XPS sub-oxide shoulder (Hf³⁺/Al^δ+)" : "XPS 出現低束縛能次氧化態肩峰") + '</text>');
+            out.push('<text x="610" y="218" fill="var(--text-primary)" font-size="10" font-weight="800">• ' + (en ? "Charged V_O²⁺:" : "帶電 V_O²⁺：") + '</text>');
+            out.push('<text x="620" y="236" fill="var(--text-secondary)" font-size="9.5">' + (en ? "e⁻ transfer to metal gate / acceptors" : "電子轉移至金屬閘極或受體缺陷") + '</text>');
+            out.push('<text x="620" y="252" fill="var(--text-secondary)" font-size="9.5">' + (en ? "Fixed (+) charge & V_th / leakage shift" : "產生固定正電荷、V_th 漂移與漏電") + '</text>');
+            out.push('<line x1="610" y1="276" x2="826" y2="276" stroke="var(--border-subtle)"/>');
+            out.push('<text x="718" y="302" fill="var(--amber-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "V_O ↑  ⇒  Local CN ↓  (True)" : "V_O 變多 ⇒ 局部 CN 變小（成立）") + '</text>');
+            out.push('<text x="718" y="324" fill="var(--coral-strong)" font-size="9.8" font-weight="900" text-anchor="middle">' + (en ? "CN ↓  ⇏  V_O ↑  (Not Always!)" : "CN 變小 ⇏ V_O 變多（不必然！）") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-coral"><span class="k">O/M</span> &lt; ' + stoichStr + ' (' + (en ? "Deficient" : "缺氧") + ')</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Signature" : "指紋") + '</span> ' + (en ? "Sub-Oxide + Gap States" : "次氧化態 ＋ 能隙態") + '</div><div class="hud-chip is-amber"><span class="k">Logic</span> V_O ↑ ⇒ CN ↓ (CN ↓ ⇏ V_O ↑)</div>';
+            hudRight = '<span class="k">' + (en ? "Regime" : "狀態") + '</span> ' + (en ? "True Oxygen Vacancy" : "真實氧空缺 V_O");
+            alertAmber = true;
+            alertHtml = en ? "⚠ True V_O requires actual O/M depletion + electronic signatures (XPS sub-oxide / gap states), not just lower CN." : "⚠ 唯有實質缺氧（O/M 下降）並伴隨 XPS 次氧化態或能隙缺陷態時，CN 降低才代表 V_O 增加。";
+            narr = en
+              ? "<strong>When Lower CN Really Means V_O:</strong> Chemical oxygen extraction drops [O]/[M] below " + stoichStr + ", breaking bonds on adjacent cations (local CN ↓) AND leaving unmistakable electronic fingerprints (V_O⁰ gap states / sub-oxide or V_O²⁺ fixed charge)."
+              : "<strong>何時配位數變小才真的代表 V_O 變多</strong>：唯有透過化學抽氧使 [O]/[M] 實質低於 " + stoichStr + "，緊鄰陽離子斷鍵降配位，並同時產生 XPS 次氧化態、能隙態或固定正電荷，才屬於真實 V_O。";
           }
         }
 
