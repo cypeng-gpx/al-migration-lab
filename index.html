@@ -543,7 +543,7 @@
           sec1: "1. 文獻／實驗方法模型選單",
           sec2: "2. 此文獻專屬實驗／模擬參數",
           sec3: "3. 遷移機制動畫與進度",
-          allFilter: "全部 (9)",
+          allFilter: "全部 (11)",
           playPause: "⏸ 暫停動畫",
           playResume: "▶ 播放動畫",
           stage0: "1. 初始狀態",
@@ -578,7 +578,7 @@
           sec1: "1. Literature & Method Models",
           sec2: "2. Study-Specific Parameters",
           sec3: "3. Mechanism Playback & Progress",
-          allFilter: "All (9)",
+          allFilter: "All (11)",
           playPause: "⏸ Pause",
           playResume: "▶ Play",
           stage0: "1. Initial",
@@ -621,6 +621,83 @@
             - a-La2O3 (1): Cheng & Navrotsky + GIXRD + VASP FPMD (3 Composition Regimes!)
          ==================================================================== */
       var STUDIES = [
+        /* ---------- 0. OVERVIEW: Universal Bulk Cation Migration Mechanisms in Oxides ---------- */
+        {
+          id: "overview_bulk_migration",
+          mat: "OVERVIEW",
+          matLabel: "Overview",
+          tone: "cyan",
+          evidence: "hybrid",
+          hasChart: true,
+          shortCite: "0. Oxide Cation Bulk Diffusion (Overview)",
+          fullCite: {
+            zh: "通用固態缺陷物理與非晶網路拓撲總論（Kröger–Vink 缺陷熱力學 · Pauling 配位／鍵價規則 · Adam–Gibbs CRR 協同重排 · 無序系統能障分布模型）",
+            en: "Universal Solid-State Defect Physics & Amorphous Network Topology Overview (Kröger–Vink Thermodynamics · Pauling Coordination/BVS · Adam–Gibbs CRR · Disordered Energy Landscape)"
+          },
+          methodTag: {
+            zh: "體擴散總論 · 配位硬邊界 · CRR · 無序度 · 熱力學 / Fermi Level",
+            en: "Bulk Diffusion Overview · Coordination · CRR · Disorder · Thermodynamics / E_F"
+          },
+          title: {
+            zh: "總論：氧化物中金屬離子體擴散機制（配位、CRR、無序度與熱力學）",
+            en: "Overview: Bulk Cation Migration in Oxides (Coordination, CRR, Disorder & Thermodynamics)"
+          },
+          brief: {
+            zh: "先建立通用物理框架：為何不能直接走 V_O、離子/共價 CRR 差異、無序度與 V_O 輔助機制、μ_O 與 E_F 調控",
+            en: "Universal framework: why cations cannot occupy V_O, ionic vs. covalent CRR, structural disorder & V_O assistance, μ_O & E_F control"
+          },
+          scopeBadge: {
+            zh: "全站基礎物理總論 · 適用非晶與結晶氧化物",
+            en: "Universal Physics Overview · Amorphous & Crystalline Oxides",
+            cls: "hybrid"
+          },
+          contrastMetric: {
+            zh: "硬邊界：走 V_M / M_i（禁入 V_O）· 彈性關鍵：CRR ＋ 無序度 ＋ V_O 輔助",
+            en: "Hard Rule: V_M / M_i Only (No V_O Site) · Flexibility: CRR + Disorder + V_O Assist"
+          },
+          contrastWhy: {
+            zh: "不綁定單一材料，先釐清所有氧化物共用的體擴散物理規則，作為後續解讀 Al₂O₃、HfO₂/ZrO₂、SiO₂、La₂O₃ 各篇文獻的基礎。",
+            en: "Material-agnostic foundation establishing universal bulk cation transport rules before diving into Al₂O₃, HfO₂/ZrO₂, SiO₂, and La₂O₃ studies."
+          },
+          defaults: { mech: "vm", muO: 55, ef: 50 },
+          method: {
+            zh: [
+              "<strong>1. 配位與靜電硬邊界（Coordination &amp; Electrostatic Compatibility）</strong>：檢驗金屬陽離子 Mⁿ⁺ 在金屬空缺（V_M）、間隙位（M_i）與氧空缺（V_O）三種位點上的陰離子配位殼層（O²⁻ coordination shell）與庫侖靜電平衡。",
+              "<strong>2. 協同重排（CRR）與鍵結光譜</strong>：以鍵結方向性（bond directionality）與鍵角剛性（bond-angle stiffness）比較離子性與共價性網路，並串聯 <strong>SiO₂ → Al₂O₃ → HfO₂/ZrO₂ → La₂O₃</strong> 的共價／離子性光譜。",
+              "<strong>3. 結構無序度（Order–Disorder）與熱力學調控</strong>：將結晶視為高度有序的極端邊界，分析非晶多配位、鍵長／鍵角分布與 V_O 輔助機制（saddle-point opening / cage relaxation），並以缺陷生成能公式 E_f(D^q) = E_0 + q(E_F − E_V) − Σ n_i μ_i 統整氧化學勢 μ_O 與 Fermi level 的影響。"
+            ],
+            en: [
+              "<strong>1. Coordination &amp; Electrostatic Hard Boundary:</strong> Evaluates the O²⁻ coordination shell and Coulomb stability of Mⁿ⁺ at metal vacancies (V_M), interstitials (M_i), and oxygen vacancies (V_O).",
+              "<strong>2. CRR &amp; Bonding Spectrum:</strong> Compares ionic vs. covalent networks via bond directionality and bond-angle stiffness across the <strong>SiO₂ → Al₂O₃ → HfO₂/ZrO₂ → La₂O₃</strong> spectrum.",
+              "<strong>3. Structural Disorder &amp; Thermodynamics:</strong> Treats crystals as the ordered boundary condition, analyzing multi-CN flexibility, bond-length/angle distributions, V_O-assisted migration (saddle-point opening / cage relaxation), and E_f(D^q) = E_0 + q(E_F − E_V) − Σ n_i μ_i."
+            ]
+          },
+          findings: {
+            zh: [
+              "<strong>[配位與靜電硬邊界] 陽離子走 V_M 或 M_i，絕不直接佔據 V_O</strong>：在 V_M 與 M_i 路徑中，Mⁿ⁺ 始終被負電 O²⁻ 包圍，維持配位與電性匹配；反之 V_O 周圍皆為正電陽離子，直接進駐將引發強烈<strong>靜電互斥（electrostatic repulsion）</strong>與配位崩潰，因此 V_O 無法作為平衡落腳點。",
+              "<strong>[CRR 與鍵結光譜] 離子性網路較易發生 CRR，強共價網路極難</strong>：非方向性離子鍵（HfO₂, ZrO₂, La₂O₃）鍵角柔軟、配位切換代價低，容易透過<strong>協同重排（CRR）</strong>集體讓路；強方向性共價鍵（SiO₂）鍵角剛硬、鎖死四配位，CRR 能障極高；Al₂O₃ 則居於兩者之間。",
+              "<strong>[無序度與 V_O 輔助] 結構無序度與彈性路徑決定遷移自由度</strong>：結晶僅是有序極限；非晶中的<strong>多配位共存、鍵長／鍵角寬分布與自由體積</strong>使能障展寬為連續能譜。此外，V_O 雖不能直接入住，但位於路徑側面時可輔助金屬遷移——藉由移除阻礙氧壁產生 <strong>saddle-point opening（鞍點破口）</strong> 與 <strong>cage relaxation（配位籠鬆弛）</strong>，或形成 V_M–V_O 複合體降低能障。",
+              "<strong>[熱力學與 Fermi Level] μ_O 與 E_F 共同主導缺陷濃度、價態與漂移方向</strong>：<strong>O-rich</strong> 降低 V_M 生成能（促進空缺遷移）；<strong>O-poor</strong> 降低 M_i 與 V_O 生成能（促進間隙與 V_O 輔助遷移）。<strong>Fermi level（E_F）</strong> 決定缺陷穩定價態 q 與濃度（高 E_F 利於受體 V_Mⁿ⁻；低 E_F 利於施體 M_iⁿ⁺ / V_O²⁺），搭配內建或外加電場即決定定向漂移方向。"
+            ],
+            en: [
+              "<strong>[Hard Boundary] Cations migrate via V_M or M_i — never occupying V_O:</strong> Along V_M and M_i paths, Mⁿ⁺ remains coordinated by negative O²⁻ shells. In contrast, V_O is surrounded by positive cations, causing severe <strong>electrostatic repulsion</strong> and coordination loss if occupied directly.",
+              "<strong>[CRR &amp; Bonding Spectrum] Ionic networks enable CRR; rigid covalent networks suppress it:</strong> Non-directional ionic oxides (HfO₂, ZrO₂, La₂O₃) have angularly soft cages that allow low-barrier <strong>Cooperatively Rearranging Regions (CRR)</strong>, whereas directional covalent SiO₂ locks into stiff tetrahedra; Al₂O₃ sits in between.",
+              "<strong>[Disorder &amp; V_O Assistance] Structural disorder unlocks flexible pathways:</strong> Crystalline lattices are merely the ordered boundary. Multi-CN coexistence, bond-length/angle distributions, and free volume broaden the energy landscape. Crucially, lateral V_O assists cation hopping by creating a <strong>saddle-point opening</strong> and <strong>cage relaxation</strong> (or V_M–V_O complexes) without serving as the equilibrium site.",
+              "<strong>[Thermodynamics &amp; E_F] μ_O and E_F govern defect population, charge state, and drift:</strong> <strong>O-rich</strong> favors V_M; <strong>O-poor</strong> favors M_i and V_O. <strong>Fermi level (E_F)</strong> controls defect charge state q and formation energy (high E_F → acceptor V_Mⁿ⁻; low E_F → donor M_iⁿ⁺ / V_O²⁺), which together with electric fields sets the drift direction."
+            ]
+          },
+          limits: {
+            zh: [
+              "<strong>[結晶語言 vs. 非晶拓撲對應]</strong>：非晶中無週期性晶格點，V_M 與 M_i 實質對應「自由體積口袋跳躍」與「多面體間隙擠出／配位切換（CRR）」，但「必須由 O²⁻ 配位、禁入 V_O 落腳」的物理規則完全一致。",
+              "<strong>[體擴散範圍]</strong>：本總論聚焦 <strong>bulk diffusion（體擴散）</strong>；若存在多晶晶界（grain boundary）、自由表面或高濃度 –OH 氫鍵剪斷，表／界面擴散速率常遠高於體相（詳見後續各專屬章節）。"
+            ],
+            en: [
+              "<strong>[Crystal vs. Amorphous Terminology]:</strong> Amorphous oxides lack periodic lattice sites; V_M and M_i map onto free-volume pocket hopping and interstitialcy / coordination-switching CRR, while the O²⁻-coordination rule remains universal.",
+              "<strong>[Bulk Diffusion Scope]:</strong> Focuses on <strong>bulk diffusion</strong>; grain boundaries, free surfaces, or high –OH concentrations can create faster short-circuit pathways (covered in individual material chapters)."
+            ]
+          }
+        },
+
         /* ---------- a-Al2O3 #1: Sarou-Kanian (2013) + Gutiérrez/Davis ---------- */
         {
           id: "sarou2013",
@@ -1379,7 +1456,7 @@
       var state = {
         lang: detectInitialLang(),
         matFilter: "ALL",
-        studyId: "sarou2013",
+        studyId: "overview_bulk_migration",
         params: {},
         playing: true,
         speed: 1,
@@ -1473,8 +1550,9 @@
         var ui = UI[state.lang];
         var mats = [
           { id: "ALL", lbl: ui.allFilter },
+          { id: "OVERVIEW", lbl: state.lang === "en" ? "Overview (1)" : "總論 (1)" },
           { id: "a-Al2O3", lbl: "a-Al₂O₃ (4)" },
-          { id: "a-HK", lbl: "a-HfO₂/ZrO₂ (3)" },
+          { id: "a-HK", lbl: "a-HfO₂/ZrO₂ (4)" },
           { id: "a-SiO2", lbl: "a-SiO₂ (1)" },
           { id: "a-La2O3", lbl: "a-La₂O₃ (1)" }
         ];
@@ -1513,7 +1591,35 @@
         document.getElementById("paramScopeTag").textContent = STUDY_MAP[id].matLabel;
         var html = "";
 
-        if (id === "sarou2013") {
+        if (id === "overview_bulk_migration") {
+          var mk = p.mech;
+          var muLabel = p.muO >= 60 ? (en ? "O-rich (High μ_O → V_M ↑)" : "富氧 O-rich（高 μ_O → V_M ↑）")
+            : (p.muO <= 40 ? (en ? "O-poor (Low μ_O → M_i, V_O ↑)" : "缺氧 O-poor（低 μ_O → M_i, V_O ↑）")
+            : (en ? "Intermediate μ_O (Balanced)" : "中間氧壓（平衡態）"));
+          var efLabel = p.ef >= 62 ? (en ? "Near CBM (n-type → V_Mⁿ⁻ ↑)" : "接近 CBM（高 E_F → 受體 V_Mⁿ⁻ ↑）")
+            : (p.ef <= 38 ? (en ? "Near VBM (p-type → M_iⁿ⁺/V_O²⁺ ↑)" : "接近 VBM（低 E_F → 施體 M_iⁿ⁺/V_O²⁺ ↑）")
+            : (en ? "Mid-Gap E_F" : "能隙中段 E_F"));
+          html +=
+            '<div class="param-box">' +
+              '<div class="param-head"><span>' + (en ? "Select Bulk Migration Mechanism View" : "切換體擴散基礎機制視角（1 → 5）") + '</span></div>' +
+              '<div class="seg-group" style="display:grid;grid-template-columns:1fr;gap:6px;">' +
+                '<button type="button" class="seg-btn tone-emerald' + (mk === "vm" ? " is-active" : "") + '" data-param-str="mech" data-val="vm">' + (en ? "1. Metal Vacancy V_M (Coordinated ✓)" : "1. 金屬空缺 V_M（配位與電性匹配 ✓）") + '</button>' +
+                '<button type="button" class="seg-btn tone-cyan' + (mk === "mi" ? " is-active" : "") + '" data-param-str="mech" data-val="mi">' + (en ? "2. Interstitial / Kick-Out M_i (Coordinated ✓)" : "2. 間隙 / 擠出 M_i（配位與電性匹配 ✓）") + '</button>' +
+                '<button type="button" class="seg-btn tone-coral' + (mk === "vo_ban" ? " is-active" : "") + '" data-param-str="mech" data-val="vo_ban">' + (en ? "3. Direct V_O Site (Electrostatic Repulsion ✗)" : "3. 直接走氧空缺 V_O（靜電與配位互斥 ✗）") + '</button>' +
+                '<button type="button" class="seg-btn tone-violet' + (mk === "crr" ? " is-active" : "") + '" data-param-str="mech" data-val="crr">' + (en ? "4. CRR: Ionic vs. Covalent Spectrum" : "4. 協同重排 CRR（離子 vs. 共價光譜）") + '</button>' +
+                '<button type="button" class="seg-btn tone-amber' + (mk === "disorder" ? " is-active" : "") + '" data-param-str="mech" data-val="disorder">' + (en ? "5. Structural Disorder (Order–Disorder & V_O Assist)" : "5. 無序度（Order–Disorder 與 V_O 輔助）") + '</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="param-box">' +
+              '<div class="param-head"><span>' + (en ? "Oxygen Chemical Potential (μ_O)" : "氧化學勢 μ_O（退火氣氛）") + '</span><span class="param-val">' + muLabel + '</span></div>' +
+              '<input type="range" min="0" max="100" step="5" value="' + p.muO + '" data-param-num="muO" />' +
+              '<div class="param-head" style="margin-top:8px;"><span>' + (en ? "Fermi Level Position (E_F)" : "費米能階位置 E_F") + '</span><span class="param-val">' + efLabel + '</span></div>' +
+              '<input type="range" min="0" max="100" step="5" value="' + p.ef + '" data-param-num="ef" />' +
+              '<div class="param-note">' + (en
+                ? "Sliders update the live μ_O × E_F defect matrix below (dominant defect, charge state q, and E-field drift)."
+                : "拖曳滑桿可即時連動下方 μ_O × E_F 熱力學矩陣，觀察主導缺陷、帶電態 q 與電場漂移方向。") + '</div>' +
+            '</div>';
+        } else if (id === "sarou2013") {
           var nf = getNmrFractions(p.depTemp);
           html +=
             '<div class="param-box">' +
@@ -1826,8 +1932,85 @@
           return yBase - (e / 3.8) * yScale;
         }
 
+        /* --- CHART 0: Overview — Order->Disorder Energy Distribution + Live μ_O × E_F Matrix --- */
+        if (id === "overview_bulk_migration") {
+          var muO = prm.muO;
+          var ef = prm.ef;
+          var mk = prm.mech;
+          titleEl.textContent = en
+            ? "Structural Disorder Energy Landscape & Live Thermodynamics Matrix (μ_O × E_F)"
+            : "結構無序度能障分布（Order → Disorder）＋ 熱力學缺陷矩陣（μ_O × E_F）";
+          tagEl.textContent = en
+            ? ("μ_O=" + muO + "% · E_F=" + ef + "%")
+            : ("氧化學勢 " + muO + "% · E_F " + ef + "%");
+
+          // LEFT PLOT: Order -> Disorder Activation Energy Distribution P(E_m)
+          var x0 = 42, x1 = 420, y0 = 182, y1 = 26;
+          out.push('<rect x="' + x0 + '" y="' + y1 + '" width="' + (x1 - x0) + '" height="' + (y0 - y1) + '" rx="8" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
+          out.push('<text x="' + ((x0 + x1) / 2) + '" y="44" fill="var(--text-primary)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Order → Disorder Migration Barrier Distribution P(E_m)" : "有序 → 無序度演變：遷移能障分布 P(E_m)") + '</text>');
+          out.push('<line x1="' + (x0 + 18) + '" y1="' + (y0 - 16) + '" x2="' + (x1 - 14) + '" y2="' + (y0 - 16) + '" stroke="var(--border-strong)" stroke-width="1.2"/>');
+          out.push('<text x="' + (x0 + 22) + '" y="' + (y0 - 3) + '" fill="var(--emerald-strong)" font-size="9" font-weight="800">' + (en ? "Low E_m (Easy)" : "低能障（易遷移）") + '</text>');
+          out.push('<text x="' + (x1 - 18) + '" y="' + (y0 - 3) + '" fill="var(--coral-strong)" font-size="9" font-weight="800" text-anchor="end">' + (en ? "High E_m (Hard)" : "高能障（受阻）") + '</text>');
+
+          // 1) Ordered Crystal Boundary: sharp spike at high E_m (x ≈ 372)
+          out.push('<path d="M 350,166 L 366,166 L 374,64 L 382,166 L 398,166" fill="var(--coral)" fill-opacity="0.16" stroke="var(--coral)" stroke-width="2"/>');
+          out.push('<text x="366" y="60" fill="var(--coral-strong)" font-size="8.8" font-weight="800" text-anchor="end">' + (en ? "Ordered Crystal (Boundary)" : "有序結晶（邊界條件）") + '</text>');
+
+          // 2) Single-CN Rigid Covalent Amorphous (e.g., SiO2): shifted high, narrow
+          out.push('<path d="M 244,166 Q 286,164 310,94 Q 334,164 374,166" fill="var(--violet)" fill-opacity="0.14" stroke="var(--violet)" stroke-width="2" stroke-dasharray="4 3"/>');
+          out.push('<text x="308" y="88" fill="var(--violet-strong)" font-size="8.8" font-weight="800" text-anchor="middle">' + (en ? "Single-CN Covalent" : "單配位共價非晶") + '</text>');
+
+          // 3) Multi-CN Disordered Amorphous + CRR + V_O Saddle-Point Assist: broad distribution with low-E_m tail!
+          out.push('<path d="M 68,166 Q 112,162 152,118 Q 198,74 248,136 Q 282,164 328,166" fill="var(--emerald)" fill-opacity="' + (mk === "disorder" || mk === "crr" ? "0.26" : "0.14") + '" stroke="var(--emerald)" stroke-width="' + (mk === "disorder" || mk === "crr" ? "2.8" : "2") + '"/>');
+          out.push('<text x="152" y="102" fill="var(--emerald-strong)" font-size="9" font-weight="800" text-anchor="middle">' + (en ? "Multi-CN Disorder + CRR" : "多配位無序 ＋ CRR") + '</text>');
+          out.push('<text x="132" y="116" fill="var(--amber-strong)" font-size="8.6" font-weight="800" text-anchor="middle">' + (en ? "+ V_O Saddle Assist" : "＋ V_O 輔助低能障尾端") + '</text>');
+
+          // RIGHT PLOT: Live μ_O × E_F Defect Thermodynamics Matrix
+          var mx0 = 456, mx1 = 884, my0 = 182, my1 = 26;
+          var mxc = (mx0 + mx1) / 2, myc = (my0 + my1) / 2;
+          out.push('<rect x="' + mx0 + '" y="' + my1 + '" width="' + (mx1 - mx0) + '" height="' + (my0 - my1) + '" rx="8" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
+          // 4 quadrant fills
+          out.push('<rect x="' + mx0 + '" y="' + my1 + '" width="' + (mxc - mx0) + '" height="' + (myc - my1) + '" fill="var(--amber)" fill-opacity="0.06"/>');
+          out.push('<rect x="' + mxc + '" y="' + my1 + '" width="' + (mx1 - mxc) + '" height="' + (myc - my1) + '" fill="var(--emerald)" fill-opacity="0.10"/>');
+          out.push('<rect x="' + mx0 + '" y="' + myc + '" width="' + (mxc - mx0) + '" height="' + (my0 - myc) + '" fill="var(--cyan)" fill-opacity="0.10"/>');
+          out.push('<rect x="' + mxc + '" y="' + myc + '" width="' + (mx1 - mxc) + '" height="' + (my0 - myc) + '" fill="var(--violet)" fill-opacity="0.05"/>');
+          out.push('<line x1="' + mxc + '" y1="' + my1 + '" x2="' + mxc + '" y2="' + my0 + '" stroke="var(--border-strong)" stroke-dasharray="4 3"/>');
+          out.push('<line x1="' + mx0 + '" y1="' + myc + '" x2="' + mx1 + '" y2="' + myc + '" stroke="var(--border-strong)" stroke-dasharray="4 3"/>');
+
+          // Quadrant labels
+          out.push('<text x="' + (mx0 + 10) + '" y="' + (my1 + 18) + '" fill="var(--amber-strong)" font-size="9.2" font-weight="800">' + (en ? "O-poor + High E_F" : "O-poor ＋ 高 E_F") + '</text>');
+          out.push('<text x="' + (mx0 + 10) + '" y="' + (my1 + 32) + '" fill="var(--text-secondary)" font-size="8.6">' + (en ? "V_O⁰ / Competing V_Mⁿ⁻" : "中性 V_O⁰ ／ 與 V_Mⁿ⁻ 競爭") + '</text>');
+
+          out.push('<text x="' + (mxc + 10) + '" y="' + (my1 + 18) + '" fill="var(--emerald-strong)" font-size="9.2" font-weight="800">' + (en ? "O-rich + High E_F" : "O-rich ＋ 高 E_F (近 CBM)") + '</text>');
+          out.push('<text x="' + (mxc + 10) + '" y="' + (my1 + 32) + '" fill="var(--emerald-strong)" font-size="8.8" font-weight="800">' + (en ? "★ V_Mⁿ⁻ Strongly Favored" : "★ 受體 V_Mⁿ⁻ 主導（空缺遷移）") + '</text>');
+
+          out.push('<text x="' + (mx0 + 10) + '" y="' + (myc + 18) + '" fill="var(--cyan-strong)" font-size="9.2" font-weight="800">' + (en ? "O-poor + Low E_F" : "O-poor ＋ 低 E_F (近 VBM)") + '</text>');
+          out.push('<text x="' + (mx0 + 10) + '" y="' + (myc + 32) + '" fill="var(--cyan-strong)" font-size="8.8" font-weight="800">' + (en ? "★ M_iⁿ⁺ & V_O²⁺ Favored" : "★ 施體 M_iⁿ⁺ / V_O²⁺ 主導") + '</text>');
+
+          out.push('<text x="' + (mxc + 10) + '" y="' + (myc + 18) + '" fill="var(--violet-strong)" font-size="9.2" font-weight="800">' + (en ? "O-rich + Low E_F" : "O-rich ＋ 低 E_F") + '</text>');
+          out.push('<text x="' + (mxc + 10) + '" y="' + (myc + 32) + '" fill="var(--text-secondary)" font-size="8.6">' + (en ? "Compensated / Moderate V_M" : "電荷補償／低缺陷密度區") + '</text>');
+
+          // Live crosshair dot
+          var dotX = mx0 + 14 + (muO / 100) * (mx1 - mx0 - 28);
+          var dotY = my0 - 14 - (ef / 100) * (my0 - my1 - 28);
+          out.push('<circle cx="' + dotX.toFixed(1) + '" cy="' + dotY.toFixed(1) + '" r="10" fill="var(--amber)" fill-opacity="0.24"/>');
+          out.push('<circle cx="' + dotX.toFixed(1) + '" cy="' + dotY.toFixed(1) + '" r="5.5" fill="var(--amber-strong)" stroke="var(--bg-card)" stroke-width="2"/>');
+
+          // Axis labels & live E-field drift note
+          out.push('<text x="' + (mx0 + 8) + '" y="198" fill="var(--text-muted)" font-size="8.8" font-weight="700">← O-poor</text>');
+          out.push('<text x="' + mxc + '" y="198" fill="var(--text-secondary)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Oxygen Chemical Potential μ_O" : "氧化學勢 μ_O") + '</text>');
+          out.push('<text x="' + (mx1 - 8) + '" y="198" fill="var(--text-muted)" font-size="8.8" font-weight="700" text-anchor="end">O-rich →</text>');
+
+          var driftTxt = (muO >= 50 && ef >= 50)
+            ? (en ? "Dominant: V_Mⁿ⁻ (q < 0; vacancy drifts opposite E-field)" : "目前主導：受體 V_Mⁿ⁻（q < 0；電場下空缺逆場漂移）")
+            : ((muO < 50 && ef < 50)
+              ? (en ? "Dominant: M_iⁿ⁺ / V_O²⁺ (q > 0; drifts along E-field)" : "目前主導：施體 M_iⁿ⁺ / V_O²⁺（q > 0；電場下順場漂移）")
+              : (en ? "Mixed Regime: V_M / M_i / V_O compete by E_f(D^q)" : "混合競爭區：V_M / M_i / V_O 依生成能與價態競爭"));
+          out.push('<text x="' + mxc + '" y="213" fill="var(--amber-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + driftTxt + '</text>');
+        }
+
         /* --- CHART 1: Sarou-Kanian (2013) Polyhedra + MOCVD Temp Chart --- */
-        if (id === "sarou2013") {
+        else if (id === "sarou2013") {
           var nf = getNmrFractions(prm.depTemp);
           titleEl.textContent = en
             ? "AlO₄ / AlO₅ / AlO₆ Polyhedral Motifs & MOCVD Temperature Dependence (20 T ²⁷Al NMR)"
@@ -2251,8 +2434,276 @@
         var phaseCls = pRaw < 0.28 ? "" : (pRaw <= 0.72 ? " is-mid" : " is-final");
         var narr = "";
 
+        /* --- 0. OVERVIEW: Universal Bulk Cation Migration (5 Modes) --- */
+        if (id === "overview_bulk_migration") {
+          var mk = prm.mech;
+          var hop = smoothstep(pRaw);
+          var breathe = Math.sin(pRaw * Math.PI * 2) * 3.5;
+
+          if (mk === "vm") {
+            // MODE 1: Metal Vacancy V_M — O2- coordinated & electrostatically compatible
+            var mx = 290 + hop * 340, my = 224 - Math.sin(hop * Math.PI) * 26;
+            out.push('<text x="460" y="64" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "1. Metal Vacancy Path (V_M): Cation Hops into Adjacent O²⁻-Coordinated Shell — Coordination & Electrostatics Matched ✓"
+              : "1. 金屬空缺路徑（V_M）：陽離子躍遷至相鄰 O²⁻ 配位殼層 — 配位與靜電高度匹配 ✓") + '</text>');
+
+            // Left O2- cage (origin) and Right O2- cage (target V_M)
+            var leftOx = [[230,174],[290,148],[350,174],[350,274],[290,300],[230,274]];
+            var rightOx = [[570,174],[630,148],[690,174],[690,274],[630,300],[570,274]];
+            out.push('<polygon points="230,174 290,148 350,174 350,274 290,300 230,274" fill="var(--emerald)" fill-opacity="0.08" stroke="var(--emerald)" stroke-opacity="0.48" stroke-width="1.5"/>');
+            out.push('<polygon points="570,174 630,148 690,174 690,274 630,300 570,274" fill="var(--emerald)" fill-opacity="0.11" stroke="var(--emerald)" stroke-opacity="0.62" stroke-width="1.7" stroke-dasharray="5 3"/>');
+            // Bridging oxygens between cages
+            var midOx = [[460,164],[460,284]];
+
+            // Target V_M dashed marker (fades as M arrives)
+            if (hop < 0.85) {
+              out.push('<circle cx="630" cy="224" r="20" fill="var(--emerald-bg)" fill-opacity="' + (1 - hop).toFixed(2) + '" stroke="var(--emerald)" stroke-width="2.2" stroke-dasharray="4 3"/>');
+              out.push('<text x="630" y="228" fill="var(--emerald-strong)" font-size="10.5" font-weight="900" text-anchor="middle" opacity="' + (1 - hop).toFixed(2) + '">V_M</text>');
+            }
+            // Origin becomes new V_M after departure
+            if (hop > 0.25) {
+              out.push('<circle cx="290" cy="224" r="19" fill="var(--emerald-bg)" fill-opacity="' + (hop * 0.85).toFixed(2) + '" stroke="var(--emerald)" stroke-width="2" stroke-dasharray="4 3"/>');
+              out.push('<text x="290" y="228" fill="var(--emerald-strong)" font-size="10" font-weight="900" text-anchor="middle" opacity="' + hop.toFixed(2) + '">V_M</text>');
+            }
+
+            // Dynamic coordination bonds from moving M^n+ to nearest O2- ions
+            var allOx = leftOx.concat(rightOx).concat(midOx);
+            allOx.forEach(function (o) {
+              var d = Math.hypot(mx - o[0], my - o[1]);
+              if (d < 138) {
+                var op = Math.max(0.18, 1 - (d - 65) / 80);
+                out.push('<line x1="' + mx.toFixed(1) + '" y1="' + my.toFixed(1) + '" x2="' + o[0] + '" y2="' + o[1] + '" stroke="var(--emerald)" stroke-width="2.2" stroke-opacity="' + op.toFixed(2) + '"/>');
+              }
+            });
+            allOx.forEach(function (o) {
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="11" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.5"/>');
+              out.push('<text x="' + o[0] + '" y="' + (o[1] + 3.5) + '" fill="var(--text-primary)" font-size="8.6" font-weight="800" text-anchor="middle">O²⁻</text>');
+            });
+
+            // Trajectory arc
+            out.push('<path d="M 312,216 Q 460,178 608,216" fill="none" stroke="var(--emerald)" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrEmerald)"/>');
+            out.push('<circle cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="23" fill="var(--emerald)" fill-opacity="0.22"/>');
+            out.push('<circle cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="17.5" fill="var(--emerald)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + mx.toFixed(1) + '" y="' + (my + 4.5).toFixed(1) + '" fill="#022c22" font-size="11.5" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
+
+            out.push('<text x="290" y="330" fill="var(--text-secondary)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Initial O²⁻ Coordination Shell" : "初始負電 O²⁻ 配位殼層") + '</text>');
+            out.push('<text x="630" y="330" fill="var(--emerald-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Target V_M Surrounded by O²⁻ (−)" : "目標 V_M 周圍仍由負電 O²⁻ 包覆") + '</text>');
+            out.push('<text x="460" y="358" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">' + (en ? "In amorphous oxides, V_M maps to a free-volume pocket bounded by O²⁻ anions." : "註：在非晶氧化物中，V_M 對應由 O²⁻ 圍成的局部自由體積口袋，靜電匹配規則完全一致。") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Path</span> V_M ✓</div><div class="hud-chip is-emerald"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> O²⁻ (−) ' + (en ? "Matched" : "匹配") + '</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-rich / High E_F</div>';
+            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Allowed Equilibrium Site" : "合法平衡路徑 ✓");
+            narr = en
+              ? "<strong>Metal Vacancy (V_M) Path:</strong> Mⁿ⁺ hops into a neighboring cation vacancy surrounded by O²⁻ anions, preserving local coordination and electrostatic balance throughout the transition."
+              : "<strong>金屬空缺路徑（V_M）</strong>：陽離子 Mⁿ⁺ 躍遷至相鄰由負電 O²⁻ 圍成的金屬空缺，全程維持陰離子配位殼層與靜電平衡（O-rich 條件可增加 V_M 濃度）。";
+          } else if (mk === "mi") {
+            // MODE 2: Interstitial / Interstitialcy M_i
+            var ix = 260 + hop * 400, iy = 224 + Math.sin(hop * Math.PI * 2) * 18;
+            out.push('<text x="460" y="64" fill="var(--cyan-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "2. Interstitial / Interstitialcy Path (M_i): Cation Shares Surrounding O²⁻ Polyhedral Vertices — Coordinated & Stable ✓"
+              : "2. 間隙／擠出路徑（M_i / Interstitialcy）：陽離子進入多面體間隙並共享周圍 O²⁻ — 配位與電性匹配 ✓") + '</text>');
+
+            // Two host M sites above/below + O2- polyhedral vertices framing an interstitial corridor
+            var oxNodes = [[240,164],[360,152],[460,160],[560,152],[680,164],[240,284],[360,296],[460,288],[560,296],[680,284]];
+            out.push('<rect x="196" y="132" width="528" height="184" rx="16" fill="var(--cyan)" fill-opacity="0.055" stroke="var(--cyan-border)" stroke-width="1.4" stroke-dasharray="6 4"/>');
+            // Host cations outside corridor
+            [[310,114],[610,114],[310,334],[610,334]].forEach(function (h) {
+              out.push('<circle cx="' + h[0] + '" cy="' + h[1] + '" r="13" fill="var(--svg-host-fill)" stroke="var(--border-strong)" stroke-width="1.6"/>');
+              out.push('<text x="' + h[0] + '" y="' + (h[1] + 3.5) + '" fill="var(--text-muted)" font-size="9" font-weight="800" text-anchor="middle">Mⁿ⁺</text>');
+            });
+            // Bonds from moving M_i to nearby O2-
+            oxNodes.forEach(function (o) {
+              var d = Math.hypot(ix - o[0], iy - o[1]);
+              if (d < 135) {
+                out.push('<line x1="' + ix.toFixed(1) + '" y1="' + iy.toFixed(1) + '" x2="' + o[0] + '" y2="' + o[1] + '" stroke="var(--cyan)" stroke-width="2.3" stroke-opacity="' + Math.max(0.2, 1 - (d - 60) / 80).toFixed(2) + '"/>');
+              }
+            });
+            oxNodes.forEach(function (o) {
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="11" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.5"/>');
+              out.push('<text x="' + o[0] + '" y="' + (o[1] + 3.5) + '" fill="var(--text-primary)" font-size="8.6" font-weight="800" text-anchor="middle">O²⁻</text>');
+            });
+            out.push('<line x1="276" y1="224" x2="646" y2="224" stroke="var(--cyan)" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrCyan)"/>');
+            out.push('<circle cx="' + ix.toFixed(1) + '" cy="' + iy.toFixed(1) + '" r="23" fill="var(--cyan)" fill-opacity="0.22"/>');
+            out.push('<circle cx="' + ix.toFixed(1) + '" cy="' + iy.toFixed(1) + '" r="17.5" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + ix.toFixed(1) + '" y="' + (iy + 4.5).toFixed(1) + '" fill="#082f49" font-size="11.5" font-weight="900" text-anchor="middle">M_i</text>');
+            out.push('<text x="460" y="362" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">' + (en ? "Shares surrounding O²⁻ vertices (maps to coordination-switching / kick-out in amorphous networks)." : "透過共享周圍 O²⁻ 頂點維持局域配位與電中性（在非晶中對應配位切換與擠出換手）。") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-cyan"><span class="k">Path</span> M_i ✓</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> ' + (en ? "Shared O²⁻ (−)" : "共享 O²⁻ 陰離子") + '</div><div class="hud-chip is-amber"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-poor / Low E_F</div>';
+            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Allowed Interstitial Path" : "合法間隙／擠出路徑 ✓");
+            narr = en
+              ? "<strong>Interstitial / Interstitialcy (M_i) Path:</strong> The migrating cation moves through open oxygen-lined interstices (or kicks out a neighbor), staying coordinated by O²⁻ throughout (favored under O-poor / low E_F)."
+              : "<strong>間隙／擠出路徑（M_i）</strong>：陽離子沿多面體間隙通道遷移或與鄰居協同擠出，過程中仍與周圍負電 O²⁻ 維持配位鍵結（O-poor 與低 E_F 條件下生成能較低）。";
+          } else if (mk === "vo_ban") {
+            // MODE 3: Direct V_O Site — Electrostatic Repulsion & Coordination Collapse (FORBIDDEN)
+            var bounce = Math.sin(pRaw * Math.PI) * 76; // approaches V_O then gets repelled back!
+            var bx = 264 + bounce, by = 224;
+            out.push('<text x="460" y="64" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "3. Hard Boundary — Why Cations CANNOT Occupy V_O: Positive Cation Ring Causes Strong Repulsion & Coordination Loss ✗"
+              : "3. 配位與靜電硬邊界 — 為何陽離子無法直接走 V_O：周圍皆為正電陽離子，靜電互斥且喪失氧配位 ✗") + '</text>');
+
+            // Left valid O2- cage
+            [[206,174],[264,148],[322,174],[322,274],[264,300],[206,274]].forEach(function (o) {
+              out.push('<line x1="264" y1="224" x2="' + o[0] + '" y2="' + o[1] + '" stroke="var(--svg-bond)" stroke-width="1.3" stroke-opacity="0.45"/>');
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="10.5" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.4"/>');
+              out.push('<text x="' + o[0] + '" y="' + (o[1] + 3.5) + '" fill="var(--text-primary)" font-size="8.4" font-weight="800" text-anchor="middle">O²⁻</text>');
+            });
+
+            // Right V_O site surrounded by POSITIVE cations M^n+!
+            out.push('<circle cx="592" cy="224" r="98" fill="var(--coral)" fill-opacity="0.06" stroke="var(--coral)" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="6 4"/>');
+            var posRing = [[592,138],[672,188],[672,262],[592,310],[514,188],[514,262]];
+            posRing.forEach(function (c) {
+              out.push('<line x1="592" y1="224" x2="' + c[0] + '" y2="' + c[1] + '" stroke="var(--coral)" stroke-width="1.8" stroke-dasharray="3 3"/>');
+              out.push('<circle cx="' + c[0] + '" cy="' + c[1] + '" r="15.5" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2"/>');
+              out.push('<text x="' + c[0] + '" y="' + (c[1] + 4) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
+            });
+            out.push('<circle cx="592" cy="224" r="22" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2.6" stroke-dasharray="4 3"/>');
+            out.push('<text x="592" y="228" fill="var(--coral-strong)" font-size="11" font-weight="900" text-anchor="middle">V_O</text>');
+
+            // Repulsion shield & red X
+            out.push('<line x1="454" y1="224" x2="368" y2="224" stroke="var(--coral)" stroke-width="3" marker-end="url(#arrCoral)"/>');
+            out.push('<text x="414" y="200" fill="var(--coral-strong)" font-size="10.2" font-weight="900" text-anchor="middle">' + (en ? "+ ↔ + Repelled!" : "正正靜電互斥！") + '</text>');
+            out.push('<text x="414" y="214" fill="var(--coral-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "No O²⁻ Shell ✗" : "無 O²⁻ 配位 ✗") + '</text>');
+
+            out.push('<circle cx="' + bx.toFixed(1) + '" cy="' + by + '" r="17.5" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + bx.toFixed(1) + '" y="' + (by + 4.5) + '" fill="#082f49" font-size="11.5" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
+
+            out.push('<text x="592" y="346" fill="var(--coral-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "V_O Is an Anion Site Surrounded by (+) Cations — Forbidden Equilibrium Site" : "V_O 原屬陰離子位點、周圍全是正電 Mⁿ⁺ — 禁止直接佔位") + '</text>');
+            out.push('<text x="460" y="366" fill="var(--amber-strong)" font-size="9.3" font-weight="800" text-anchor="middle">' + (en ? "→ See View 5 (Structural Disorder) for how lateral V_O assists migration indirectly!" : "→ V_O 如何從側面輔助金屬遷移（而非入住），請見視角 5「無序度」！") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-coral"><span class="k">Direct V_O</span> ' + (en ? "Forbidden ✗" : "禁止入住 ✗") + '</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Cause" : "主因") + '</span> + ↔ + ' + (en ? "Repulsion & 0 O-Shell" : "靜電互斥 ＋ 配位崩潰") + '</div>';
+            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Electrostatic Hard Boundary" : "靜電與配位硬邊界");
+            alertAmber = true;
+            alertHtml = en ? "✗ Cations NEVER occupy V_O as a site; V_O only assists laterally by relaxing the saddle-point cage (View 5)." : "✗ 金屬離子絕不會住進 V_O；V_O 的真實作用是從側面輔助鬆弛與開啟鞍點（見視角 5）。";
+            narr = en
+              ? "<strong>Why Cations Cannot Occupy V_O Directly:</strong> An oxygen vacancy sits inside a ring of positively charged cations. Entering V_O causes severe Coulomb repulsion and strips away the O²⁻ coordination shell."
+              : "<strong>為何無法直接走氧空缺（V_O）</strong>：V_O 原本是 O²⁻ 的位置，周圍緊鄰的全是正電陽離子 Mⁿ⁺；金屬離子若直接入住會遭受強烈正正靜電互斥且喪失氧配位，能量上完全禁止。";
+          } else if (mk === "crr") {
+            // MODE 4: CRR (Cooperatively Rearranging Region) — Covalent vs. Ionic + SiO2->Al2O3->HfO2/ZrO2->La2O3 spectrum
+            out.push('<text x="460" y="64" fill="var(--violet-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "4. Cooperatively Rearranging Region (CRR): Rigid Covalent Network (Hard) vs. Soft Ionic Network (Easy)"
+              : "4. 協同重排（CRR）：強方向性共價網路（極難）vs. 非方向性離子網路（較易）") + '</text>');
+
+            // Left box: Rigid Covalent (SiO2-like)
+            out.push('<rect x="74" y="84" width="366" height="206" rx="14" fill="var(--coral)" fill-opacity="0.045" stroke="var(--coral-border)" stroke-width="1.4"/>');
+            out.push('<text x="257" y="106" fill="var(--coral-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Strong Covalent Network (e.g., SiO₂) — CRR Hard" : "強共價網路（如 SiO₂）— CRR 極難發生") + '</text>');
+            out.push('<text x="257" y="121" fill="var(--text-muted)" font-size="9.2" font-weight="700" text-anchor="middle">' + (en ? "Directional sp³ Bonds · Stiff 109.5° Angles · Single CN=4" : "強方向性鍵結 · 剛硬 109.5° 鍵角 · 鎖死單一四配位") + '</text>');
+            // Rigid interlocking tetrahedra
+            [[168,188],[257,178],[346,188]].forEach(function (t, i) {
+              var jiggle = i === 1 ? Math.sin(pRaw * Math.PI * 4) * 3 : 0;
+              out.push('<polygon points="' + (t[0]+jiggle) + ',' + (t[1]-34) + ' ' + (t[0]-30+jiggle) + ',' + (t[1]+22) + ' ' + (t[0]+30+jiggle) + ',' + (t[1]+22) + '" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="1.6"/>');
+              out.push('<circle cx="' + (t[0]+jiggle) + '" cy="' + t[1] + '" r="11" fill="var(--svg-host-fill)" stroke="var(--coral)" stroke-width="1.8"/>');
+              out.push('<text x="' + (t[0]+jiggle) + '" y="' + (t[1]+3.5) + '" fill="var(--text-primary)" font-size="8.8" font-weight="800" text-anchor="middle">M</text>');
+            });
+            out.push('<text x="257" y="254" fill="var(--coral-strong)" font-size="9.6" font-weight="800" text-anchor="middle">' + (en ? "Locked Angles → High Bond-Breaking Barrier" : "鍵角鎖死 → 協同扭轉代價極高，難讓路") + '</text>');
+
+            // Right box: Soft Ionic Network (HfO2 / ZrO2 / La2O3)
+            var shiftCrr = Math.sin(pRaw * Math.PI) * 18;
+            out.push('<rect x="480" y="84" width="366" height="206" rx="14" fill="var(--emerald)" fill-opacity="0.055" stroke="var(--emerald-border)" stroke-width="1.5"/>');
+            out.push('<text x="663" y="106" fill="var(--emerald-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Ionic Soft Network (HfO₂/ZrO₂/La₂O₃) — CRR Easy" : "偏離子性網路（HfO₂/ZrO₂/La₂O₃）— CRR 較易") + '</text>');
+            out.push('<text x="663" y="121" fill="var(--text-muted)" font-size="9.2" font-weight="700" text-anchor="middle">' + (en ? "Non-Directional Coulomb · Soft Angles · Multi-CN (ΔCN=±1)" : "非方向性庫侖力 · 鍵角柔軟 · 允許多配位動態切換") + '</text>');
+            // Neighbor cages flexing outward cooperatively to let central cation slip through!
+            var lcx = 588 - shiftCrr, rcx = 738 + shiftCrr, ccy = 192;
+            out.push('<ellipse cx="' + lcx.toFixed(1) + '" cy="' + ccy + '" rx="38" ry="32" fill="var(--emerald)" fill-opacity="0.14" stroke="var(--emerald)" stroke-width="1.6"/>');
+            out.push('<ellipse cx="' + rcx.toFixed(1) + '" cy="' + ccy + '" rx="38" ry="32" fill="var(--emerald)" fill-opacity="0.14" stroke="var(--emerald)" stroke-width="1.6"/>');
+            out.push('<circle cx="' + lcx.toFixed(1) + '" cy="' + ccy + '" r="12" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="1.8"/>');
+            out.push('<circle cx="' + rcx.toFixed(1) + '" cy="' + ccy + '" r="12" fill="var(--svg-host-fill)" stroke="var(--emerald)" stroke-width="1.8"/>');
+            // Moving cation passing through cooperative gap
+            var cyMob = 232 - hop * 78;
+            out.push('<circle cx="663" cy="' + cyMob.toFixed(1) + '" r="15.5" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="663" y="' + (cyMob + 4).toFixed(1) + '" fill="#082f49" font-size="10.2" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
+            out.push('<text x="663" y="254" fill="var(--emerald-strong)" font-size="9.6" font-weight="800" text-anchor="middle">' + (en ? "Cooperative Polyhedral Breathing Opens Path" : "鄰近多面體同步微調鍵角與配位，集體讓出通道") + '</text>');
+
+            // Bottom Oxide Bonding Spectrum Bar: SiO2 -> Al2O3 -> HfO2/ZrO2 -> La2O3
+            out.push('<rect x="74" y="302" width="772" height="62" rx="12" fill="var(--bg-card)" stroke="var(--violet-border)" stroke-width="1.4"/>');
+            out.push('<text x="460" y="320" fill="var(--violet-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Oxide Covalent ↔ Ionic Spectrum (CRR Ease & Polyhedral Flexibility)" : "代表氧化物共價 ↔ 離子性光譜（鍵角柔軟度與 CRR 發生難易）") + '</text>');
+            out.push('<line x1="120" y1="342" x2="800" y2="342" stroke="var(--violet)" stroke-width="2.4" marker-end="url(#arrEmerald)"/>');
+            var spec = [
+              { x: 155, col: "var(--coral-strong)", lbl: "SiO₂", sub: en ? "Strong Covalent (CN=4)" : "強共價・單一 CN=4" },
+              { x: 360, col: "var(--cyan-strong)", lbl: "Al₂O₃", sub: en ? "Mixed (CN=4/5/6)" : "混成鍵・AlO₄/₅/₆" },
+              { x: 580, col: "var(--emerald-strong)", lbl: "HfO₂ / ZrO₂", sub: en ? "Ionic Soft (CN=6–8)" : "偏離子・MO₆₋₈ 軟籠" },
+              { x: 768, col: "var(--amber-strong)", lbl: "La₂O₃", sub: en ? "Highly Ionic (Softest)" : "強離子・最柔軟" }
+            ];
+            spec.forEach(function (sp) {
+              out.push('<circle cx="' + sp.x + '" cy="342" r="5.5" fill="' + sp.col + '" stroke="var(--bg-card)" stroke-width="1.5"/>');
+              out.push('<text x="' + sp.x + '" y="334" fill="' + sp.col + '" font-size="10" font-weight="900" text-anchor="middle">' + sp.lbl + '</text>');
+              out.push('<text x="' + sp.x + '" y="357" fill="var(--text-muted)" font-size="8.6" font-weight="700" text-anchor="middle">' + sp.sub + '</text>');
+            });
+
+            hudLeft = '<div class="hud-chip is-violet"><span class="k">CRR</span> ' + (en ? "Ionic (Easy) ≫ Covalent (Hard)" : "離子性（易）≫ 強共價（極難）") + '</div><div class="hud-chip is-cyan"><span class="k">Spectrum</span> SiO₂ → Al₂O₃ → HfO₂/ZrO₂ → La₂O₃</div>';
+            hudRight = '<span class="k">' + (en ? "Key Factor" : "核心變數") + '</span> ' + (en ? "Bond-Angle Stiffness & ΔCN Cost" : "鍵角剛性與配位切換代價");
+            narr = en
+              ? "<strong>CRR &amp; Bonding Spectrum:</strong> Non-directional ionic oxides (HfO₂, ZrO₂, La₂O₃) easily undergo Cooperatively Rearranging Regions (CRR), whereas stiff directional covalent networks (SiO₂) resist collective rearrangement; Al₂O₃ bridges the two."
+              : "<strong>協同重排（CRR）與鍵結光譜</strong>：離子性氧化物（HfO₂, ZrO₂, La₂O₃）鍵角柔軟、多配位切換代價低，較易觸發 CRR；強方向性共價網（SiO₂）鍵角鎖死、極難重排；Al₂O₃ 則居中。";
+          } else {
+            // MODE 5: Structural Disorder (Order–Disorder Continuum & V_O-Assisted Migration)
+            var h5 = smoothstep(pRaw);
+            var m5x = 492 + h5 * 246, m5y = 224 - Math.sin(h5 * Math.PI) * 18;
+            out.push('<text x="460" y="64" fill="var(--amber-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
+              ? "5. Structural Disorder (Order–Disorder): Multi-CN, Bond-Length/Angle Spread & V_O-Assisted Saddle-Point Opening"
+              : "5. 結構無序度（Order–Disorder）：多配位、鍵長鍵角分布與 V_O 輔助遷移機制") + '</text>');
+
+            // Left panel: Ordered Crystalline Boundary (Extreme Limit)
+            out.push('<rect x="74" y="88" width="248" height="272" rx="14" fill="var(--bg-card)" stroke="var(--border-strong)" stroke-width="1.4"/>');
+            out.push('<text x="198" y="110" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + (en ? "Ordered Crystal" : "高度有序結晶") + '</text>');
+            out.push('<text x="198" y="125" fill="var(--text-muted)" font-size="9" font-weight="700" text-anchor="middle">' + (en ? "(Ordered Boundary Condition)" : "（僅為有序極端邊界）") + '</text>');
+            // Regular 3x3 grid
+            for (var gx = 0; gx < 3; gx++) {
+              for (var gy = 0; gy < 3; gy++) {
+                var px = 136 + gx * 62, py = 166 + gy * 54;
+                if (gx < 2) out.push('<line x1="' + px + '" y1="' + py + '" x2="' + (px + 62) + '" y2="' + py + '" stroke="var(--svg-bond)" stroke-width="1.4"/>');
+                if (gy < 2) out.push('<line x1="' + px + '" y1="' + py + '" x2="' + px + '" y2="' + (py + 54) + '" stroke="var(--svg-bond)" stroke-width="1.4"/>');
+                var isM = (gx + gy) % 2 === 0;
+                out.push('<circle cx="' + px + '" cy="' + py + '" r="' + (isM ? 10 : 7.5) + '" fill="' + (isM ? "var(--svg-host-fill)" : "var(--svg-oxy-fill)") + '" stroke="' + (isM ? "var(--border-strong)" : "var(--svg-oxy-stroke)") + '" stroke-width="1.4"/>');
+              }
+            }
+            out.push('<text x="198" y="318" fill="var(--coral-strong)" font-size="9.4" font-weight="800" text-anchor="middle">' + (en ? "Fixed Bond Length & Angle" : "固定鍵長／鍵角 · 單一高能障") + '</text>');
+            out.push('<text x="198" y="336" fill="var(--text-muted)" font-size="8.8" font-weight="700" text-anchor="middle">' + (en ? "No Multi-CN Flexibility" : "缺乏配位彈性與自由體積") + '</text>');
+
+            // Right panel: Disordered Amorphous Network + Lateral V_O Assist (Saddle-Point Opening & Cage Relaxation)
+            out.push('<rect x="342" y="88" width="504" height="272" rx="14" fill="var(--amber)" fill-opacity="0.055" stroke="var(--amber-border)" stroke-width="1.6"/>');
+            out.push('<text x="594" y="110" fill="var(--amber-strong)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Disordered Network + Lateral V_O Assistance (Flexible Pathways)" : "無序網路 ＋ 側面 V_O 輔助遷移（彈性低能障路徑）") + '</text>');
+            out.push('<text x="594" y="125" fill="var(--text-secondary)" font-size="9.1" font-weight="700" text-anchor="middle">' + (en ? "Multi-CN Coexistence · Broad Bond/Angle Distribution · Saddle-Point Opening" : "多配位共存 · 鍵長鍵角寬分布 · 產生 Saddle-Point Opening（鞍點破口）與 Cage Relaxation") + '</text>');
+
+            // Two irregular O-cages on left (x=492) and right (x=738), with a LATERAL V_O on top of the saddle (x=615, y=164)!
+            var dLeftOx = [[438,184],[488,150],[546,192],[542,272],[476,296],[428,254]];
+            var dRightOx = [[682,190],[744,154],[796,196],[788,274],[728,298],[678,266]];
+            out.push('<polygon points="438,184 488,150 546,192 542,272 476,296 428,254" fill="var(--cyan)" fill-opacity="0.09" stroke="var(--cyan)" stroke-opacity="0.5" stroke-width="1.4"/>');
+            out.push('<polygon points="682,190 744,154 796,196 788,274 728,298 678,266" fill="var(--emerald)" fill-opacity="0.10" stroke="var(--emerald)" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 3"/>');
+
+            // Bottom bridging O2- remains (keeps M coordinated at saddle!), TOP bridging O is removed -> lateral V_O!
+            var botO = [615, 282];
+            var allDOx = dLeftOx.concat(dRightOx).concat([botO]);
+            allDOx.forEach(function (o) {
+              var d = Math.hypot(m5x - o[0], m5y - o[1]);
+              if (d < 130) {
+                out.push('<line x1="' + m5x.toFixed(1) + '" y1="' + m5y.toFixed(1) + '" x2="' + o[0] + '" y2="' + o[1] + '" stroke="var(--cyan)" stroke-width="2.1" stroke-opacity="' + Math.max(0.2, 1 - (d - 60) / 80).toFixed(2) + '"/>');
+              }
+              out.push('<circle cx="' + o[0] + '" cy="' + o[1] + '" r="9.5" fill="var(--svg-oxy-fill)" stroke="var(--svg-oxy-stroke)" stroke-width="1.4"/>');
+              out.push('<text x="' + o[0] + '" y="' + (o[1] + 3.2) + '" fill="var(--text-primary)" font-size="8" font-weight="800" text-anchor="middle">O</text>');
+            });
+
+            // Lateral V_O creating Saddle-Point Opening!
+            out.push('<circle cx="615" cy="168" r="17" fill="var(--amber-bg)" stroke="var(--amber)" stroke-width="2.4" stroke-dasharray="4 3"/>');
+            out.push('<text x="615" y="172" fill="var(--amber-strong)" font-size="9.8" font-weight="900" text-anchor="middle">V_O</text>');
+            out.push('<text x="615" y="145" fill="var(--amber-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Saddle-Point Opening" : "鞍點破口 (V_O 側面開門)") + '</text>');
+
+            // Hop arrow passing BELOW V_O (NOT into V_O!), straight into the right O-coordinated cage!
+            out.push('<path d="M 512,224 Q 615,200 718,224" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arrAmber)"/>');
+            out.push('<circle cx="' + m5x.toFixed(1) + '" cy="' + m5y.toFixed(1) + '" r="17" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
+            out.push('<text x="' + m5x.toFixed(1) + '" y="' + (m5y + 4.5).toFixed(1) + '" fill="#082f49" font-size="11" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
+
+            out.push('<text x="594" y="328" fill="var(--amber-strong)" font-size="9.4" font-weight="800" text-anchor="middle">' + (en ? "V_O removes the blocking O wall (cage relaxation) while Mⁿ⁺ still lands in an O²⁻-coordinated site!" : "V_O 移除側面阻礙氧壁（cage relaxation）降能障，但 Mⁿ⁺ 仍落腳於 O²⁻ 配位籠中！") + '</text>');
+            out.push('<text x="594" y="346" fill="var(--text-muted)" font-size="8.9" font-weight="700" text-anchor="middle">' + (en ? "Also enables V_M–V_O defect-complex co-migration in disordered matrices." : "亦可與金屬空缺組成 V_M–V_O defect complex 協同遷移。") + '</text>');
+
+            hudLeft = '<div class="hud-chip is-amber"><span class="k">' + (en ? "Disorder" : "無序度") + '</span> ' + (en ? "Multi-CN + Broad Bond/Angle" : "多配位 ＋ 鍵長鍵角寬分布") + '</div><div class="hud-chip is-emerald"><span class="k">V_O Assist</span> Saddle-Point Opening</div>';
+            hudRight = '<span class="k">' + (en ? "Boundary" : "邊界") + '</span> ' + (en ? "Crystal = Ordered Limit" : "結晶僅為有序邊界");
+            narr = en
+              ? "<strong>Structural Disorder &amp; V_O Assistance:</strong> Multi-CN flexibility, broad bond-length/angle distributions, and lateral V_O (creating saddle-point openings and cage relaxation without hosting Mⁿ⁺ directly) are the true keys to facile cation migration."
+              : "<strong>無序度與 V_O 輔助機制</strong>：結晶只是高度有序的邊界條件；真正賦予陽離子遷移彈性的，是多配位共存、鍵長鍵角寬分布，以及側面 V_O 所誘發的 <strong>saddle-point opening（鞍點破口）</strong>與 <strong>cage relaxation</strong>。";
+          }
+        }
+
         /* --- 1. Sarou-Kanian (2013) + Gutiérrez/Davis --- */
-        if (id === "sarou2013") {
+        else if (id === "sarou2013") {
           var nf = getNmrFractions(prm.depTemp);
           var rock = Math.sin(pRaw * Math.PI);
           var alX = 370 + rock * 76, alY = 232 - rock * 10;
