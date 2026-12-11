@@ -309,8 +309,9 @@
     .badge.warn   { background: var(--amber-bg);   border-color: var(--amber-border);   color: var(--amber-strong); }
     .badge.danger { background: var(--coral-bg);   border-color: var(--coral-border);   color: var(--coral-strong); }
 
+    #heroPanel { display: flex; flex-direction: column; }
     .hero-canvas-wrap {
-      position: relative; height: 280px;
+      position: relative; width: 100%; aspect-ratio: 920 / 410; height: auto; min-height: 220px; max-height: 380px; flex: 1 0 auto;
       background: radial-gradient(circle at 82% 16%, var(--cyan-bg), transparent 45%), radial-gradient(circle at 16% 84%, var(--violet-bg), transparent 45%), var(--bg-stage);
       overflow: hidden;
     }
@@ -364,7 +365,7 @@
     /* Study-Specific Quantitative Chart Panel (Energy Landscape / NMR / 3-Regime) */
     .chart-panel { display: none; }
     .chart-panel.is-visible { display: flex; flex-direction: column; }
-    .chart-body { flex: 1; display: flex; align-items: stretch; justify-content: center; padding: 6px 8px 8px 8px; background: var(--bg-stage); min-height: 250px; }
+    .chart-body { flex: 1; display: flex; align-items: stretch; justify-content: center; padding: 6px 8px 8px 8px; background: var(--bg-stage); min-height: 220px; }
     .chart-body svg { width: 100%; height: 100%; display: block; }
 
     /* 3-Column Study Breakdown below visuals (v1 layout) */
@@ -414,7 +415,7 @@
       .workspace { grid-template-columns: 1fr; }
       .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border-subtle); }
       .study-list { max-height: 290px; }
-      .hero-canvas-wrap { height: 310px; }
+      .hero-canvas-wrap { max-height: 360px; }
       .breakdown-grid { grid-template-columns: 1fr; }
     }
   </style>
