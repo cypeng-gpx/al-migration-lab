@@ -313,18 +313,21 @@
     .badge.danger { background: var(--coral-bg);   border-color: var(--coral-border);   color: var(--coral-strong); }
 
     #heroPanel { display: flex; flex-direction: column; }
+    .hero-hud-bar {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+      padding: 7px 12px; background: var(--bg-card); border-bottom: 1px solid var(--border-subtle);
+    }
+    .hud-top-left { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .hud-top-right { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
     .hero-canvas-wrap {
-      position: relative; width: 100%; aspect-ratio: 920 / 410; height: auto;
+      position: relative; width: 100%; aspect-ratio: 920 / 356; height: auto;
       background: radial-gradient(circle at 82% 16%, var(--cyan-bg), transparent 45%), radial-gradient(circle at 16% 84%, var(--violet-bg), transparent 45%), var(--bg-stage);
       overflow: hidden;
     }
     .hero-canvas-wrap svg { width: 100%; height: 100%; display: block; }
-
-    .hud-top-left { position: absolute; top: 8px; left: 10px; display: flex; flex-wrap: wrap; gap: 5px; max-width: 68%; pointer-events: none; }
-    .hud-top-right { position: absolute; top: 8px; right: 10px; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; pointer-events: none; }
     .hud-chip {
       display: inline-flex; align-items: center; gap: 4px; padding: 3px 7px; border-radius: 7px;
-      background: var(--bg-hud); border: 1px solid var(--border-strong); backdrop-filter: blur(8px);
+      background: var(--bg-app); border: 1px solid var(--border-strong);
       font-size: 10.4px; font-weight: 700; color: var(--text-primary); font-variant-numeric: tabular-nums;
     }
     .hud-chip .k { color: var(--text-muted); font-weight: 600; }
@@ -335,11 +338,11 @@
     .hud-chip.is-violet  { border-color: var(--violet-border);  color: var(--violet-strong); }
 
     .alert-pill {
-      display: none; padding: 5px 10px; border-radius: 8px;
-      background: var(--coral-bg); border: 1px solid var(--coral-border); color: var(--coral-strong);
-      font-size: 11px; font-weight: 700; backdrop-filter: blur(8px); max-width: 320px; text-align: right;
+      display: none; padding: 6px 14px; border-top: 1px solid var(--coral-border);
+      background: var(--coral-bg); color: var(--coral-strong);
+      font-size: 11.2px; font-weight: 700; line-height: 1.4;
     }
-    .alert-pill.is-amber { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber-strong); }
+    .alert-pill.is-amber { background: var(--amber-bg); border-top-color: var(--amber-border); color: var(--amber-strong); }
     .alert-pill.is-visible { display: block; }
 
     .narration-bar {
@@ -505,14 +508,18 @@
       <div class="visuals-row has-chart" id="visualsRow">
         <!-- COMPACT INTERACTIVE MECHANISM SCHEMATIC -->
         <section class="panel" id="heroPanel" aria-label="文獻專屬遷移機制示意圖">
-          <div class="hero-canvas-wrap">
-            <svg id="mechSvg" viewBox="0 0 920 410" role="img" aria-label="Interactive literature-specific Al migration mechanism schematic"></svg>
+          <div class="hero-hud-bar">
             <div class="hud-top-left" id="hudLeft"></div>
             <div class="hud-top-right">
               <div class="hud-chip" id="hudRight"></div>
-              <div class="alert-pill" id="scopeAlert"></div>
             </div>
           </div>
+
+          <div class="hero-canvas-wrap">
+            <svg id="mechSvg" viewBox="0 42 920 356" role="img" aria-label="Interactive literature-specific Al migration mechanism schematic"></svg>
+          </div>
+
+          <div class="alert-pill" id="scopeAlert"></div>
 
           <div class="narration-bar">
             <span class="narration-badge" id="narrationPhase">STAGE 1</span>
