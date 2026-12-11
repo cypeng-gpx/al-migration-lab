@@ -659,7 +659,7 @@
             zh: "不綁定單一材料，先釐清所有氧化物共用的體擴散物理規則，作為後續解讀 Al₂O₃、HfO₂/ZrO₂、SiO₂、La₂O₃ 各篇文獻的基礎。",
             en: "Material-agnostic foundation establishing universal bulk cation transport rules before diving into Al₂O₃, HfO₂/ZrO₂, SiO₂, and La₂O₃ studies."
           },
-          defaults: { mech: "vm", muO: 55, ef: 50 },
+          defaults: { mech: "vm" },
           method: {
             zh: [
               "<strong>1. 配位與靜電硬邊界（Coordination &amp; Electrostatic Compatibility）</strong>：檢驗金屬陽離子 Mⁿ⁺ 在金屬空缺（V_M）、間隙位（M_i）與氧空缺（V_O）三種位點上的陰離子配位殼層（O²⁻ coordination shell）與庫侖靜電平衡。",
@@ -1593,12 +1593,6 @@
 
         if (id === "overview_bulk_migration") {
           var mk = p.mech;
-          var muLabel = p.muO >= 60 ? (en ? "O-rich (High μ_O → V_M ↑)" : "富氧 O-rich（高 μ_O → V_M ↑）")
-            : (p.muO <= 40 ? (en ? "O-poor (Low μ_O → M_i, V_O ↑)" : "缺氧 O-poor（低 μ_O → M_i, V_O ↑）")
-            : (en ? "Intermediate μ_O (Balanced)" : "中間氧壓（平衡態）"));
-          var efLabel = p.ef >= 62 ? (en ? "Near CBM (n-type → V_Mⁿ⁻ ↑)" : "接近 CBM（高 E_F → 受體 V_Mⁿ⁻ ↑）")
-            : (p.ef <= 38 ? (en ? "Near VBM (p-type → M_iⁿ⁺/V_O²⁺ ↑)" : "接近 VBM（低 E_F → 施體 M_iⁿ⁺/V_O²⁺ ↑）")
-            : (en ? "Mid-Gap E_F" : "能隙中段 E_F"));
           html +=
             '<div class="param-box">' +
               '<div class="param-head"><span>' + (en ? "Select Bulk Migration Mechanism View" : "切換體擴散基礎機制視角（1 → 5）") + '</span></div>' +
@@ -1609,15 +1603,6 @@
                 '<button type="button" class="seg-btn tone-violet' + (mk === "crr" ? " is-active" : "") + '" data-param-str="mech" data-val="crr">' + (en ? "4. CRR: Ionic vs. Covalent Spectrum" : "4. 協同重排 CRR（離子 vs. 共價光譜）") + '</button>' +
                 '<button type="button" class="seg-btn tone-amber' + (mk === "disorder" ? " is-active" : "") + '" data-param-str="mech" data-val="disorder">' + (en ? "5. Structural Disorder (Order–Disorder & V_O Assist)" : "5. 無序度（Order–Disorder 與 V_O 輔助）") + '</button>' +
               '</div>' +
-            '</div>' +
-            '<div class="param-box">' +
-              '<div class="param-head"><span>' + (en ? "Oxygen Chemical Potential (μ_O)" : "氧化學勢 μ_O（退火氣氛）") + '</span><span class="param-val">' + muLabel + '</span></div>' +
-              '<input type="range" min="0" max="100" step="5" value="' + p.muO + '" data-param-num="muO" />' +
-              '<div class="param-head" style="margin-top:8px;"><span>' + (en ? "Fermi Level Position (E_F)" : "費米能階位置 E_F") + '</span><span class="param-val">' + efLabel + '</span></div>' +
-              '<input type="range" min="0" max="100" step="5" value="' + p.ef + '" data-param-num="ef" />' +
-              '<div class="param-note">' + (en
-                ? "Sliders update the live μ_O × E_F defect matrix below (dominant defect, charge state q, and E-field drift)."
-                : "拖曳滑桿可即時連動下方 μ_O × E_F 熱力學矩陣，觀察主導缺陷、帶電態 q 與電場漂移方向。") + '</div>' +
             '</div>';
         } else if (id === "sarou2013") {
           var nf = getNmrFractions(p.depTemp);
@@ -1932,81 +1917,46 @@
           return yBase - (e / 3.8) * yScale;
         }
 
-        /* --- CHART 0: Overview — Order->Disorder Energy Distribution + Live μ_O × E_F Matrix --- */
+        /* --- CHART 0: Overview — Order->Disorder Energy Distribution + Thermodynamics Summary Card --- */
         if (id === "overview_bulk_migration") {
-          var muO = prm.muO;
-          var ef = prm.ef;
           var mk = prm.mech;
           titleEl.textContent = en
-            ? "Structural Disorder Energy Landscape & Live Thermodynamics Matrix (μ_O × E_F)"
-            : "結構無序度能障分布（Order → Disorder）＋ 熱力學缺陷矩陣（μ_O × E_F）";
-          tagEl.textContent = en
-            ? ("μ_O=" + muO + "% · E_F=" + ef + "%")
-            : ("氧化學勢 " + muO + "% · E_F " + ef + "%");
+            ? "Order → Disorder Migration Barrier Distribution P(E_m) & Thermodynamic Controls"
+            : "結構無序度遷移能障分布（Order → Disorder）＋ 熱力學與費米能階要點";
+          tagEl.textContent = en ? "Universal Bulk Diffusion" : "通用體擴散總論";
 
           // LEFT PLOT: Order -> Disorder Activation Energy Distribution P(E_m)
-          var x0 = 42, x1 = 420, y0 = 182, y1 = 26;
+          var x0 = 28, x1 = 528, y0 = 196, y1 = 22;
           out.push('<rect x="' + x0 + '" y="' + y1 + '" width="' + (x1 - x0) + '" height="' + (y0 - y1) + '" rx="8" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
-          out.push('<text x="' + ((x0 + x1) / 2) + '" y="44" fill="var(--text-primary)" font-size="10.4" font-weight="800" text-anchor="middle">' + (en ? "Order → Disorder Migration Barrier Distribution P(E_m)" : "有序 → 無序度演變：遷移能障分布 P(E_m)") + '</text>');
-          out.push('<line x1="' + (x0 + 18) + '" y1="' + (y0 - 16) + '" x2="' + (x1 - 14) + '" y2="' + (y0 - 16) + '" stroke="var(--border-strong)" stroke-width="1.2"/>');
-          out.push('<text x="' + (x0 + 22) + '" y="' + (y0 - 3) + '" fill="var(--emerald-strong)" font-size="9" font-weight="800">' + (en ? "Low E_m (Easy)" : "低能障（易遷移）") + '</text>');
-          out.push('<text x="' + (x1 - 18) + '" y="' + (y0 - 3) + '" fill="var(--coral-strong)" font-size="9" font-weight="800" text-anchor="end">' + (en ? "High E_m (Hard)" : "高能障（受阻）") + '</text>');
+          out.push('<text x="' + ((x0 + x1) / 2) + '" y="42" fill="var(--text-primary)" font-size="10.8" font-weight="800" text-anchor="middle">' + (en ? "Order → Disorder Migration Barrier Distribution P(E_m)" : "有序 → 無序度演變：遷移能障分布 P(E_m)") + '</text>');
+          out.push('<line x1="' + (x0 + 22) + '" y1="' + (y0 - 22) + '" x2="' + (x1 - 20) + '" y2="' + (y0 - 22) + '" stroke="var(--border-strong)" stroke-width="1.3"/>');
+          out.push('<text x="' + (x0 + 26) + '" y="' + (y0 - 7) + '" fill="var(--emerald-strong)" font-size="9.4" font-weight="800">' + (en ? "← Lower E_m (More Flexible)" : "← 低能障（具遷移彈性）") + '</text>');
+          out.push('<text x="' + (x1 - 22) + '" y="' + (y0 - 7) + '" fill="var(--coral-strong)" font-size="9.4" font-weight="800" text-anchor="end">' + (en ? "Higher E_m (Rigid / Blocked) →" : "高能障（剛性受阻）→") + '</text>');
 
-          // 1) Ordered Crystal Boundary: sharp spike at high E_m (x ≈ 372)
-          out.push('<path d="M 350,166 L 366,166 L 374,64 L 382,166 L 398,166" fill="var(--coral)" fill-opacity="0.16" stroke="var(--coral)" stroke-width="2"/>');
-          out.push('<text x="366" y="60" fill="var(--coral-strong)" font-size="8.8" font-weight="800" text-anchor="end">' + (en ? "Ordered Crystal (Boundary)" : "有序結晶（邊界條件）") + '</text>');
+          // 1) Ordered Crystal Boundary: sharp spike at high E_m (x ≈ 466)
+          out.push('<path d="M 436,174 L 456,174 L 466,64 L 476,174 L 496,174" fill="var(--coral)" fill-opacity="0.16" stroke="var(--coral)" stroke-width="2.2"/>');
+          out.push('<text x="456" y="60" fill="var(--coral-strong)" font-size="9.2" font-weight="800" text-anchor="end">' + (en ? "Ordered Crystal (Boundary)" : "有序結晶（邊界條件）") + '</text>');
 
           // 2) Single-CN Rigid Covalent Amorphous (e.g., SiO2): shifted high, narrow
-          out.push('<path d="M 244,166 Q 286,164 310,94 Q 334,164 374,166" fill="var(--violet)" fill-opacity="0.14" stroke="var(--violet)" stroke-width="2" stroke-dasharray="4 3"/>');
-          out.push('<text x="308" y="88" fill="var(--violet-strong)" font-size="8.8" font-weight="800" text-anchor="middle">' + (en ? "Single-CN Covalent" : "單配位共價非晶") + '</text>');
+          out.push('<path d="M 296,174 Q 348,172 378,94 Q 408,172 458,174" fill="var(--violet)" fill-opacity="0.14" stroke="var(--violet)" stroke-width="2" stroke-dasharray="4 3"/>');
+          out.push('<text x="378" y="86" fill="var(--violet-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Single-CN Covalent (e.g., SiO₂)" : "單配位共價非晶（如 SiO₂）") + '</text>');
 
-          // 3) Multi-CN Disordered Amorphous + CRR + V_O Saddle-Point Assist: broad distribution with low-E_m tail!
-          out.push('<path d="M 68,166 Q 112,162 152,118 Q 198,74 248,136 Q 282,164 328,166" fill="var(--emerald)" fill-opacity="' + (mk === "disorder" || mk === "crr" ? "0.26" : "0.14") + '" stroke="var(--emerald)" stroke-width="' + (mk === "disorder" || mk === "crr" ? "2.8" : "2") + '"/>');
-          out.push('<text x="152" y="102" fill="var(--emerald-strong)" font-size="9" font-weight="800" text-anchor="middle">' + (en ? "Multi-CN Disorder + CRR" : "多配位無序 ＋ CRR") + '</text>');
-          out.push('<text x="132" y="116" fill="var(--amber-strong)" font-size="8.6" font-weight="800" text-anchor="middle">' + (en ? "+ V_O Saddle Assist" : "＋ V_O 輔助低能障尾端") + '</text>');
+          // 3) Multi-CN Disordered Amorphous + CRR + V_O Saddle-Point Assist: broad distribution with low-E_m tail
+          out.push('<path d="M 64,174 Q 124,170 176,120 Q 236,72 302,140 Q 346,172 406,174" fill="var(--emerald)" fill-opacity="' + (mk === "disorder" || mk === "crr" ? "0.26" : "0.14") + '" stroke="var(--emerald)" stroke-width="' + (mk === "disorder" || mk === "crr" ? "2.8" : "2.1") + '"/>');
+          out.push('<text x="184" y="102" fill="var(--emerald-strong)" font-size="9.5" font-weight="800" text-anchor="middle">' + (en ? "Multi-CN Disorder + CRR" : "多配位無序 ＋ 協同重排 CRR") + '</text>');
+          out.push('<text x="160" y="118" fill="var(--amber-strong)" font-size="9" font-weight="800" text-anchor="middle">' + (en ? "+ V_O Saddle-Point Assist" : "＋ V_O 輔助低能障尾端") + '</text>');
 
-          // RIGHT PLOT: Live μ_O × E_F Defect Thermodynamics Matrix
-          var mx0 = 456, mx1 = 884, my0 = 182, my1 = 26;
-          var mxc = (mx0 + mx1) / 2, myc = (my0 + my1) / 2;
-          out.push('<rect x="' + mx0 + '" y="' + my1 + '" width="' + (mx1 - mx0) + '" height="' + (my0 - my1) + '" rx="8" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
-          // 4 quadrant fills
-          out.push('<rect x="' + mx0 + '" y="' + my1 + '" width="' + (mxc - mx0) + '" height="' + (myc - my1) + '" fill="var(--amber)" fill-opacity="0.06"/>');
-          out.push('<rect x="' + mxc + '" y="' + my1 + '" width="' + (mx1 - mxc) + '" height="' + (myc - my1) + '" fill="var(--emerald)" fill-opacity="0.10"/>');
-          out.push('<rect x="' + mx0 + '" y="' + myc + '" width="' + (mxc - mx0) + '" height="' + (my0 - myc) + '" fill="var(--cyan)" fill-opacity="0.10"/>');
-          out.push('<rect x="' + mxc + '" y="' + myc + '" width="' + (mx1 - mxc) + '" height="' + (my0 - myc) + '" fill="var(--violet)" fill-opacity="0.05"/>');
-          out.push('<line x1="' + mxc + '" y1="' + my1 + '" x2="' + mxc + '" y2="' + my0 + '" stroke="var(--border-strong)" stroke-dasharray="4 3"/>');
-          out.push('<line x1="' + mx0 + '" y1="' + myc + '" x2="' + mx1 + '" y2="' + myc + '" stroke="var(--border-strong)" stroke-dasharray="4 3"/>');
-
-          // Quadrant labels
-          out.push('<text x="' + (mx0 + 10) + '" y="' + (my1 + 18) + '" fill="var(--amber-strong)" font-size="9.2" font-weight="800">' + (en ? "O-poor + High E_F" : "O-poor ＋ 高 E_F") + '</text>');
-          out.push('<text x="' + (mx0 + 10) + '" y="' + (my1 + 32) + '" fill="var(--text-secondary)" font-size="8.6">' + (en ? "V_O⁰ / Competing V_Mⁿ⁻" : "中性 V_O⁰ ／ 與 V_Mⁿ⁻ 競爭") + '</text>');
-
-          out.push('<text x="' + (mxc + 10) + '" y="' + (my1 + 18) + '" fill="var(--emerald-strong)" font-size="9.2" font-weight="800">' + (en ? "O-rich + High E_F" : "O-rich ＋ 高 E_F (近 CBM)") + '</text>');
-          out.push('<text x="' + (mxc + 10) + '" y="' + (my1 + 32) + '" fill="var(--emerald-strong)" font-size="8.8" font-weight="800">' + (en ? "★ V_Mⁿ⁻ Strongly Favored" : "★ 受體 V_Mⁿ⁻ 主導（空缺遷移）") + '</text>');
-
-          out.push('<text x="' + (mx0 + 10) + '" y="' + (myc + 18) + '" fill="var(--cyan-strong)" font-size="9.2" font-weight="800">' + (en ? "O-poor + Low E_F" : "O-poor ＋ 低 E_F (近 VBM)") + '</text>');
-          out.push('<text x="' + (mx0 + 10) + '" y="' + (myc + 32) + '" fill="var(--cyan-strong)" font-size="8.8" font-weight="800">' + (en ? "★ M_iⁿ⁺ & V_O²⁺ Favored" : "★ 施體 M_iⁿ⁺ / V_O²⁺ 主導") + '</text>');
-
-          out.push('<text x="' + (mxc + 10) + '" y="' + (myc + 18) + '" fill="var(--violet-strong)" font-size="9.2" font-weight="800">' + (en ? "O-rich + Low E_F" : "O-rich ＋ 低 E_F") + '</text>');
-          out.push('<text x="' + (mxc + 10) + '" y="' + (myc + 32) + '" fill="var(--text-secondary)" font-size="8.6">' + (en ? "Compensated / Moderate V_M" : "電荷補償／低缺陷密度區") + '</text>');
-
-          // Live crosshair dot
-          var dotX = mx0 + 14 + (muO / 100) * (mx1 - mx0 - 28);
-          var dotY = my0 - 14 - (ef / 100) * (my0 - my1 - 28);
-          out.push('<circle cx="' + dotX.toFixed(1) + '" cy="' + dotY.toFixed(1) + '" r="10" fill="var(--amber)" fill-opacity="0.24"/>');
-          out.push('<circle cx="' + dotX.toFixed(1) + '" cy="' + dotY.toFixed(1) + '" r="5.5" fill="var(--amber-strong)" stroke="var(--bg-card)" stroke-width="2"/>');
-
-          // Axis labels & live E-field drift note
-          out.push('<text x="' + (mx0 + 8) + '" y="198" fill="var(--text-muted)" font-size="8.8" font-weight="700">← O-poor</text>');
-          out.push('<text x="' + mxc + '" y="198" fill="var(--text-secondary)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Oxygen Chemical Potential μ_O" : "氧化學勢 μ_O") + '</text>');
-          out.push('<text x="' + (mx1 - 8) + '" y="198" fill="var(--text-muted)" font-size="8.8" font-weight="700" text-anchor="end">O-rich →</text>');
-
-          var driftTxt = (muO >= 50 && ef >= 50)
-            ? (en ? "Dominant: V_Mⁿ⁻ (q < 0; vacancy drifts opposite E-field)" : "目前主導：受體 V_Mⁿ⁻（q < 0；電場下空缺逆場漂移）")
-            : ((muO < 50 && ef < 50)
-              ? (en ? "Dominant: M_iⁿ⁺ / V_O²⁺ (q > 0; drifts along E-field)" : "目前主導：施體 M_iⁿ⁺ / V_O²⁺（q > 0；電場下順場漂移）")
-              : (en ? "Mixed Regime: V_M / M_i / V_O compete by E_f(D^q)" : "混合競爭區：V_M / M_i / V_O 依生成能與價態競爭"));
-          out.push('<text x="' + mxc + '" y="213" fill="var(--amber-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + driftTxt + '</text>');
+          // RIGHT CARD: Concise Thermodynamics & Fermi Level Summary (no unnecessary matrix/sliders)
+          out.push('<rect x="548" y="22" width="336" height="174" rx="10" fill="var(--bg-card)" stroke="var(--cyan)" stroke-opacity="0.48" stroke-width="1.5"/>');
+          out.push('<text x="564" y="45" fill="var(--cyan-strong)" font-size="11" font-weight="800">' + (en ? "Thermodynamics (μ_O) & Fermi Level (E_F)" : "熱力學環境（μ_O）與費米能階（E_F）要點") + '</text>');
+          out.push('<line x1="564" y1="55" x2="868" y2="55" stroke="var(--border-subtle)"/>');
+          out.push('<text x="564" y="78" fill="var(--emerald-strong)" font-size="9.8" font-weight="800">• O-rich (' + (en ? "High μ_O" : "高氧化學勢") + '):</text>');
+          out.push('<text x="576" y="94" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers V_M formation energy → promotes vacancy diffusion." : "降低金屬空缺 V_M 生成能 → 增加 V_M，利於空缺遷移。") + '</text>');
+          out.push('<text x="564" y="116" fill="var(--amber-strong)" font-size="9.8" font-weight="800">• O-poor (' + (en ? "Low μ_O" : "低氧化學勢") + '):</text>');
+          out.push('<text x="576" y="132" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers M_i & V_O formation energy → interstitial / V_O-assisted." : "降低 M_i 與 V_O 生成能 → 增加金屬間隙與 V_O 輔助。") + '</text>');
+          out.push('<text x="564" y="154" fill="var(--violet-strong)" font-size="9.8" font-weight="800">• Fermi Level (E_F) &amp; ' + (en ? "Electric Field" : "電場方向") + ':</text>');
+          out.push('<text x="576" y="170" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Sets defect charge state q & density (high E_F → V_Mⁿ⁻; low → M_iⁿ⁺);" : "決定缺陷帶電態 q 與濃度（高 E_F 利 V_Mⁿ⁻；低 E_F 利 M_iⁿ⁺），") + '</text>');
+          out.push('<text x="576" y="185" fill="var(--text-secondary)" font-size="9.4">' + (en ? "combined with E-field, q determines the drift direction." : "搭配內建／外加電場依 q 正負決定定向漂移方向。") + '</text>');
         }
 
         /* --- CHART 1: Sarou-Kanian (2013) Polyhedra + MOCVD Temp Chart --- */
