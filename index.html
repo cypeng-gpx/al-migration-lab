@@ -2018,9 +2018,9 @@
             : "AlO₄ / AlO₅ / AlO₆ 多面體結構示意圖 ＋ MOCVD 沉積溫度對配位比例之影響（20 T ²⁷Al NMR）";
           tagEl.textContent = prm.depTemp + " °C · AlO₄ " + nf.f4 + "% / AlO₅ " + nf.f5 + "% / AlO₆ " + nf.f6 + "%";
 
-          if (isCompact) { vbW = 680; vbH = 380; }
+          if (isCompact) { vbW = 680; vbH = 424; }
           // Left / Top half: 3 Geometric Polyhedra (100% undistorted!)
-          out.push('<g' + (isCompact ? ' transform="translate(150, -4)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(150, -2)"' : '') + '>');
           out.push('<rect x="12" y="10" width="356" height="198" rx="10" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
           out.push('<text x="190" y="30" fill="var(--text-primary)" font-size="11.5" font-weight="800" text-anchor="middle">' + (en ? "3 Coexisting Polyhedra in a-Al₂O₃" : "非晶 a-Al₂O₃ 三種共存多面體結構") + '</text>');
           drawMiniAlUnit(out, 74, 102, 4, nf.f4 + "%", "var(--cyan)", en ? "Tetrahedron" : "四面體");
@@ -2030,7 +2030,7 @@
           out.push('</g>');
 
           // Right / Bottom half: MOCVD Temp vs Fraction Line Chart (360..720 °C)
-          out.push('<g' + (isCompact ? ' transform="translate(-296, 178)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(-296, 208)"' : '') + '>');
           out.push('<rect x="384" y="10" width="504" height="198" rx="10" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
           out.push('<text x="636" y="30" fill="var(--text-primary)" font-size="11.5" font-weight="800" text-anchor="middle">' + (en ? "MOCVD Deposition Temp vs. Coordination Fraction (%)" : "MOCVD 沉積溫度 vs. AlO₄ / AlO₅ / AlO₆ 比例（%）") + '</text>');
 
@@ -2255,8 +2255,8 @@
             ? (en ? "Mode: Topological Relaxation (0 V_O)" : "模式：純拓撲降配位（零 V_O）")
             : (en ? "Mode: True O Deficiency (V_O Formed)" : "模式：真實缺氧（偏離等計量線）");
 
-          if (isCompact) { vbW = 660; vbH = 382; }
-          out.push('<g' + (isCompact ? ' transform="translate(36, -8)"' : '') + '>');
+          if (isCompact) { vbW = 660; vbH = 388; }
+          out.push('<g' + (isCompact ? ' transform="translate(36, -10)"' : '') + '>');
           var ox0 = 62, ox1 = 560, oy0 = 182, oy1 = 22;
           function xCno(v) { return ox0 + ((v - 2.4) / 1.9) * (ox1 - ox0); }
           function yCnm(v) { return oy0 - ((v - 3.5) / 5.1) * (oy0 - oy1); }
@@ -2307,7 +2307,7 @@
           }
           out.push('</g>');
 
-          var dx0 = isCompact ? 20 : 580, dy0 = isCompact ? 214 : 22, dW = isCompact ? 620 : 304;
+          var dx0 = isCompact ? 20 : 580, dy0 = isCompact ? 216 : 22, dW = isCompact ? 620 : 304;
           out.push('<rect x="' + dx0 + '" y="' + dy0 + '" width="' + dW + '" height="160" rx="10" fill="var(--bg-card)" stroke="' + (isTopo ? "var(--emerald)" : "var(--coral)") + '" stroke-opacity="0.55" stroke-width="1.5"/>');
           out.push('<text x="' + (dx0 + 14) + '" y="' + (dy0 + 22) + '" fill="var(--text-primary)" font-size="11" font-weight="800">' + (en ? "How to Tell Them Apart Experimentally" : "實務量測如何區分「拓撲」vs.「真實 V_O」") + '</text>');
           out.push('<text x="' + (dx0 + 14) + '" y="' + (dy0 + 46) + '" fill="var(--text-secondary)" font-size="9.8" font-weight="700">' + (en ? "1. O/M Ratio (RBS / XPS):" : "1. 化學計量比 O/M（RBS / XPS）：") + '</text>');
@@ -2331,7 +2331,7 @@
             : ("a-SiO₂ 兩篇文獻直接對比（" + prm.temp + "°C, " + prm.secs + " s）：Löper (2018) vs. Frischat (1969)");
           tagEl.textContent = "Gap: 10⁴–10⁵× in D · ≤ " + lLA.toFixed(1) + " Å vs. " + lFNm.toFixed(1) + " nm";
 
-          if (isCompact) { vbW = 640; vbH = 368; }
+          if (isCompact) { vbW = 640; vbH = 412; }
           out.push('<g' + (isCompact ? ' transform="translate(92, -6)"' : '') + '>');
           out.push('<rect x="16" y="14" width="424" height="192" rx="10" fill="' + (isLoper ? "var(--coral-bg)" : "var(--bg-card)") + '" stroke="' + (isLoper ? "var(--coral)" : "var(--border-subtle)") + '" stroke-width="' + (isLoper ? "2" : "1.2") + '"/>');
           out.push('<text x="32" y="38" fill="var(--coral-strong)" font-size="12" font-weight="800">P. Löper et al. (ACS AMI, 2018) — ' + (en ? "Ultra-Pure Alkali-Free" : "超高純無鹼熱氧化 SiO₂") + '</text>');
@@ -2345,7 +2345,7 @@
           out.push('<text x="32" y="182" fill="var(--coral-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ≤ 2.2 Å" : "▸ 1000°C 退火 60 s 實測基準：移動不超過 2.2 Å") + '</text>');
           out.push('</g>');
 
-          out.push('<g' + (isCompact ? ' transform="translate(-352, 168)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(-352, 198)"' : '') + '>');
           out.push('<rect x="460" y="14" width="424" height="192" rx="10" fill="' + (!isLoper ? "var(--emerald-bg)" : "var(--bg-card)") + '" stroke="' + (!isLoper ? "var(--emerald)" : "var(--border-subtle)") + '" stroke-width="' + (!isLoper ? "2" : "1.2") + '"/>');
           out.push('<text x="476" y="38" fill="var(--emerald-strong)" font-size="12" font-weight="800">G. H. Frischat (1969) &amp; Fielitz — ' + (en ? "Infrasil (Trace Na⁺/OH)" : "商用石英玻璃 Infrasil") + '</text>');
           out.push('<text x="476" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≈ 1 × 10⁻¹³ cm²/s (²⁶Al Radiotracer)" : "擴散係數 D(1000°C)：≈ 1 × 10⁻¹³ cm²/s（²⁶Al radiotracer）") + '</text>');
