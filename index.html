@@ -172,8 +172,8 @@
     .lang-btn.is-active { background: var(--cyan-bg); border-color: var(--cyan-border); color: var(--cyan-strong); }
     .lang-kbd { margin: 0 4px 0 2px; }
 
-    /* Workspace Grid */
-    .workspace { display: grid; grid-template-columns: 332px minmax(0, 1fr); min-height: calc(100vh - 54px); }
+    /* Workspace Grid: Fluid sidebar + bounded centered desktop stage */
+    .workspace { display: grid; grid-template-columns: clamp(288px, 20.5vw, 332px) minmax(0, 1fr); min-height: calc(100vh - 54px); }
 
     /* ======================================================================
        3. LEFT SIDEBAR
@@ -287,7 +287,10 @@
     /* ======================================================================
        4. RIGHT MAIN STAGE
        ====================================================================== */
-    .main-stage { padding: 15px 18px 26px 18px; display: flex; flex-direction: column; gap: 13px; min-width: 0; }
+    .main-stage {
+      padding: 14px 20px 28px 20px; display: flex; flex-direction: column; gap: 13px; min-width: 0;
+      width: 100%; max-width: 1520px; margin: 0 auto;
+    }
     .panel { background: var(--bg-panel); border: 1px solid var(--border-subtle); border-radius: 14px; box-shadow: var(--shadow-soft); overflow: hidden; }
 
     .study-banner {
@@ -311,7 +314,7 @@
 
     #heroPanel { display: flex; flex-direction: column; }
     .hero-canvas-wrap {
-      position: relative; width: 100%; aspect-ratio: 920 / 410; height: auto; min-height: 220px; max-height: 380px; flex: 1 0 auto;
+      position: relative; width: 100%; aspect-ratio: 920 / 410; height: auto;
       background: radial-gradient(circle at 82% 16%, var(--cyan-bg), transparent 45%), radial-gradient(circle at 16% 84%, var(--violet-bg), transparent 45%), var(--bg-stage);
       overflow: hidden;
     }
@@ -351,21 +354,23 @@
     .narration-badge.is-final { background: var(--emerald-bg); border-color: var(--emerald-border); color: var(--emerald-strong); }
     .narration-bar strong { color: var(--text-primary); }
 
-    /* Horizontal Visuals Row: Animation Schematic | Quantitative Chart (side-by-side) */
+    /* Horizontal Visuals Row: Harmonized 1.28:1 split (~56% Left / ~44% Right) */
     .visuals-row {
       display: grid;
-      grid-template-columns: minmax(0, 820px);
-      gap: 12px;
+      grid-template-columns: minmax(0, 860px);
+      gap: 13px;
       align-items: stretch;
+      justify-content: center;
     }
     .visuals-row.has-chart {
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+      justify-content: stretch;
     }
 
     /* Study-Specific Quantitative Chart Panel (Energy Landscape / NMR / 3-Regime) */
     .chart-panel { display: none; }
     .chart-panel.is-visible { display: flex; flex-direction: column; }
-    .chart-body { flex: 1; display: flex; align-items: stretch; justify-content: center; padding: 6px 8px 8px 8px; background: var(--bg-stage); min-height: 220px; }
+    .chart-body { flex: 1; display: flex; align-items: stretch; justify-content: center; padding: 6px 8px 8px 8px; background: var(--bg-stage); min-height: 210px; }
     .chart-body svg { width: 100%; height: 100%; display: block; }
 
     /* 3-Column Study Breakdown below visuals (v1 layout) */
@@ -408,14 +413,14 @@
     .contrast-metric { font-family: var(--font-mono); font-size: 11px; font-weight: 800; color: var(--amber-strong); }
     .contrast-why { font-size: 11.4px; line-height: 1.44; color: var(--text-muted); }
 
-    @media (max-width: 1240px) {
-      .visuals-row.has-chart { grid-template-columns: 1fr; }
+    @media (max-width: 1320px) {
+      .visuals-row.has-chart { grid-template-columns: minmax(0, 920px); justify-content: center; }
+      .chart-body { min-height: 200px; }
     }
-    @media (max-width: 1120px) {
+    @media (max-width: 1060px) {
       .workspace { grid-template-columns: 1fr; }
       .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border-subtle); }
       .study-list { max-height: 290px; }
-      .hero-canvas-wrap { max-height: 360px; }
       .breakdown-grid { grid-template-columns: 1fr; }
     }
   </style>
@@ -1923,7 +1928,7 @@
         var cw = chartBody && chartBody.clientWidth ? chartBody.clientWidth : 640;
         var ch = chartBody && chartBody.clientHeight ? chartBody.clientHeight : 280;
         var ar = cw / Math.max(ch, 160);
-        var isCompact = ar < 2.55;
+        var isCompact = ar < 2.65;
         var prm = state.params[id];
         var en = state.lang === "en";
         var pRaw = state.progress;
@@ -1956,8 +1961,8 @@
             : "結構無序度遷移能障分布（Order → Disorder）＋ 熱力學與費米能階要點";
           tagEl.textContent = en ? "Universal Bulk Diffusion" : "通用體擴散總論";
 
-          if (isCompact) { vbW = 540; vbH = 382; }
-          out.push('<g' + (isCompact ? ' transform="translate(-8, -8)"' : '') + '>');
+          if (isCompact) { vbW = 660; vbH = 352; }
+          out.push('<g' + (isCompact ? ' transform="translate(52, -10)"' : '') + '>');
           // LEFT / TOP PLOT: Order -> Disorder Activation Energy Distribution P(E_m)
           var x0 = 28, x1 = 528, y0 = 196, y1 = 22;
           out.push('<rect x="' + x0 + '" y="' + y1 + '" width="' + (x1 - x0) + '" height="' + (y0 - y1) + '" rx="8" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
@@ -1978,17 +1983,24 @@
           out.push('</g>');
 
           // RIGHT / BOTTOM CARD: Concise Thermodynamics & Fermi Level Summary
-          var tcX = isCompact ? 20 : 548, tcY = isCompact ? 198 : 22, tcW = isCompact ? 500 : 336;
-          out.push('<rect x="' + tcX + '" y="' + tcY + '" width="' + tcW + '" height="174" rx="10" fill="var(--bg-card)" stroke="var(--cyan)" stroke-opacity="0.48" stroke-width="1.5"/>');
-          out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 23) + '" fill="var(--cyan-strong)" font-size="11" font-weight="800">' + (en ? "Thermodynamics (μ_O) & Fermi Level (E_F)" : "熱力學環境（μ_O）與費米能階（E_F）要點") + '</text>');
-          out.push('<line x1="' + (tcX + 16) + '" y1="' + (tcY + 33) + '" x2="' + (tcX + tcW - 16) + '" y2="' + (tcY + 33) + '" stroke="var(--border-subtle)"/>');
-          out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 56) + '" fill="var(--emerald-strong)" font-size="9.8" font-weight="800">• O-rich (' + (en ? "High μ_O" : "高氧化學勢") + '):</text>');
-          out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 72) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers V_M formation energy → promotes vacancy diffusion." : "降低金屬空缺 V_M 生成能 → 增加 V_M，利於空缺遷移。") + '</text>');
-          out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 94) + '" fill="var(--amber-strong)" font-size="9.8" font-weight="800">• O-poor (' + (en ? "Low μ_O" : "低氧化學勢") + '):</text>');
-          out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 110) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers M_i & V_O formation energy → interstitial / V_O-assisted." : "降低 M_i 與 V_O 生成能 → 增加金屬間隙與 V_O 輔助。") + '</text>');
-          out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 132) + '" fill="var(--violet-strong)" font-size="9.8" font-weight="800">• Fermi Level (E_F) &amp; ' + (en ? "Electric Field" : "電場方向") + ':</text>');
-          out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 148) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Sets defect charge state q & density (high E_F → V_Mⁿ⁻; low → M_iⁿ⁺);" : "決定缺陷帶電態 q 與濃度（高 E_F 利 V_Mⁿ⁻；低 E_F 利 M_iⁿ⁺），") + '</text>');
-          out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 163) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "combined with E-field, q determines the drift direction." : "搭配內建／外加電場依 q 正負決定定向漂移方向。") + '</text>');
+          var tcX = isCompact ? 20 : 548, tcY = isCompact ? 194 : 22, tcW = isCompact ? 620 : 336, tcH = isCompact ? 148 : 174;
+          out.push('<rect x="' + tcX + '" y="' + tcY + '" width="' + tcW + '" height="' + tcH + '" rx="10" fill="var(--bg-card)" stroke="var(--cyan)" stroke-opacity="0.48" stroke-width="1.5"/>');
+          out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 22) + '" fill="var(--cyan-strong)" font-size="11" font-weight="800">' + (en ? "Thermodynamics (μ_O) & Fermi Level (E_F)" : "熱力學環境（μ_O）與費米能階（E_F）要點") + '</text>');
+          out.push('<line x1="' + (tcX + 16) + '" y1="' + (tcY + 31) + '" x2="' + (tcX + tcW - 16) + '" y2="' + (tcY + 31) + '" stroke="var(--border-subtle)"/>');
+          if (isCompact) {
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 54) + '" fill="var(--emerald-strong)" font-size="10" font-weight="800">• O-rich (' + (en ? "High μ_O" : "高氧化學勢") + '): <tspan fill="var(--text-secondary)" font-weight="600">' + (en ? "Lowers V_M formation energy → vacancy diffusion." : "降低 V_M 生成能 → 增加金屬空缺，利於空缺遷移。") + '</tspan></text>');
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 82) + '" fill="var(--amber-strong)" font-size="10" font-weight="800">• O-poor (' + (en ? "Low μ_O" : "低氧化學勢") + '): <tspan fill="var(--text-secondary)" font-weight="600">' + (en ? "Lowers M_i & V_O energy → interstitial / V_O-assisted." : "降低 M_i 與 V_O 生成能 → 增加間隙與 V_O 輔助。") + '</tspan></text>');
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 110) + '" fill="var(--violet-strong)" font-size="10" font-weight="800">• Fermi Level (E_F): <tspan fill="var(--text-secondary)" font-weight="600">' + (en ? "Sets defect charge state q & density (high E_F → V_Mⁿ⁻; low → M_iⁿ⁺);" : "決定缺陷價態 q 與濃度（高 E_F 利 V_Mⁿ⁻；低 E_F 利 M_iⁿ⁺），") + '</tspan></text>');
+            out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 130) + '" fill="var(--text-secondary)" font-size="9.8">' + (en ? "combined with built-in / applied electric field, q sets the drift direction." : "搭配內建／外加電場，由 q 正負決定定向漂移方向。") + '</text>');
+          } else {
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 56) + '" fill="var(--emerald-strong)" font-size="9.8" font-weight="800">• O-rich (' + (en ? "High μ_O" : "高氧化學勢") + '):</text>');
+            out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 72) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers V_M formation energy → promotes vacancy diffusion." : "降低金屬空缺 V_M 生成能 → 增加 V_M，利於空缺遷移。") + '</text>');
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 94) + '" fill="var(--amber-strong)" font-size="9.8" font-weight="800">• O-poor (' + (en ? "Low μ_O" : "低氧化學勢") + '):</text>');
+            out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 110) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Lowers M_i & V_O formation energy → interstitial / V_O-assisted." : "降低 M_i 與 V_O 生成能 → 增加金屬間隙與 V_O 輔助。") + '</text>');
+            out.push('<text x="' + (tcX + 16) + '" y="' + (tcY + 132) + '" fill="var(--violet-strong)" font-size="9.8" font-weight="800">• Fermi Level (E_F) &amp; ' + (en ? "Electric Field" : "電場方向") + ':</text>');
+            out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 148) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "Sets defect charge state q & density (high E_F → V_Mⁿ⁻; low → M_iⁿ⁺);" : "決定缺陷帶電態 q 與濃度（高 E_F 利 V_Mⁿ⁻；低 E_F 利 M_iⁿ⁺），") + '</text>');
+            out.push('<text x="' + (tcX + 28) + '" y="' + (tcY + 163) + '" fill="var(--text-secondary)" font-size="9.4">' + (en ? "combined with E-field, q determines the drift direction." : "搭配內建／外加電場依 q 正負決定定向漂移方向。") + '</text>');
+          }
         }
 
         /* --- CHART 1: Sarou-Kanian (2013) Polyhedra + MOCVD Temp Chart --- */
@@ -1999,9 +2011,9 @@
             : "AlO₄ / AlO₅ / AlO₆ 多面體結構示意圖 ＋ MOCVD 沉積溫度對配位比例之影響（20 T ²⁷Al NMR）";
           tagEl.textContent = prm.depTemp + " °C · AlO₄ " + nf.f4 + "% / AlO₅ " + nf.f5 + "% / AlO₆ " + nf.f6 + "%";
 
-          if (isCompact) { vbW = 530; vbH = 418; }
+          if (isCompact) { vbW = 680; vbH = 380; }
           // Left / Top half: 3 Geometric Polyhedra (100% undistorted!)
-          out.push('<g' + (isCompact ? ' transform="translate(75, -2)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(150, -4)"' : '') + '>');
           out.push('<rect x="12" y="10" width="356" height="198" rx="10" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
           out.push('<text x="190" y="30" fill="var(--text-primary)" font-size="11.5" font-weight="800" text-anchor="middle">' + (en ? "3 Coexisting Polyhedra in a-Al₂O₃" : "非晶 a-Al₂O₃ 三種共存多面體結構") + '</text>');
           drawMiniAlUnit(out, 74, 102, 4, nf.f4 + "%", "var(--cyan)", en ? "Tetrahedron" : "四面體");
@@ -2011,7 +2023,7 @@
           out.push('</g>');
 
           // Right / Bottom half: MOCVD Temp vs Fraction Line Chart (360..720 °C)
-          out.push('<g' + (isCompact ? ' transform="translate(-371, 204)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(-296, 178)"' : '') + '>');
           out.push('<rect x="384" y="10" width="504" height="198" rx="10" fill="var(--bg-card)" stroke="var(--border-subtle)"/>');
           out.push('<text x="636" y="30" fill="var(--text-primary)" font-size="11.5" font-weight="800" text-anchor="middle">' + (en ? "MOCVD Deposition Temp vs. Coordination Fraction (%)" : "MOCVD 沉積溫度 vs. AlO₄ / AlO₅ / AlO₆ 比例（%）") + '</text>');
 
@@ -2186,10 +2198,10 @@
             : "AlOₓ / High-k 非晶混成多面體配位總覽（明確區分 [文獻] 與 [推論]）";
           tagEl.textContent = isNet ? (en ? "View: Interwoven Network" : "視角：整體多面體交織網") : (en ? "View: Local Off-Center Cage [Inf.]" : "視角：單籠偏心與混合氧 [推論]");
 
-          if (isCompact) { vbW = 584; vbH = 416; }
+          if (isCompact) { vbW = 680; vbH = 368; }
           var cards = [
             {
-              x: isCompact ? 12 : 16, y: isCompact ? 12 : 14, col: "var(--cyan)", colStr: "var(--cyan-strong)",
+              x: isCompact ? 12 : 16, y: isCompact ? 10 : 14, w: isCompact ? 322 : 276, h: isCompact ? 174 : 192, col: "var(--cyan)", colStr: "var(--cyan-strong)",
               head: en ? "1. AlOₓ Polyhedra [Lit + Inference]" : "1. AlOₓ 多面體 [文獻＋推論]",
               line1: en ? "• [Lit] Possible CN 4–6 (AlO₄ / AlO₅ / AlO₆)" : "• [文獻] 具有配位 4–6 可能性（AlO₄ / AlO₅ / AlO₆）",
               line2: en ? "• [Lit] Amorphous phase mostly CN 4–5 (AlO₄/₅)" : "• [文獻] 非晶態最常見為配位 4–5（AlO₄ / AlO₅）",
@@ -2197,7 +2209,7 @@
               foot: en ? "→ Flexible covalent sub-network in High-k" : "→ 形成彈性共價子網路，穿插於 High-k 基質中"
             },
             {
-              x: isCompact ? 296 : 312, y: isCompact ? 12 : 14, col: "var(--emerald)", colStr: "var(--emerald-strong)",
+              x: isCompact ? 346 : 312, y: isCompact ? 10 : 14, w: isCompact ? 322 : 276, h: isCompact ? 174 : 192, col: "var(--emerald)", colStr: "var(--emerald-strong)",
               head: en ? "2. MOₓ (HfOₓ / ZrOₓ) [Literature]" : "2. MOₓ（HfOₓ / ZrOₓ）[文獻]",
               line1: en ? "• [Lit] Spans CN 6–8 (MO₆ / MO₇ / MO₈)" : "• [文獻] 涵蓋配位 6–8 各種情形（MO₆ / MO₇ / MO₈）",
               line2: en ? "• [Lit] Stable at CN 7–8 (distorted MO₇ / MO₈)" : "• [文獻] 以配位 7–8 最穩定（歪斜 MO₇ / MO₈）",
@@ -2205,7 +2217,7 @@
               foot: en ? "→ High-CN ionic matrix hosting Al polyhedra" : "→ 高配位離子骨架，容納低配位 Al 多面體"
             },
             {
-              x: isCompact ? 154 : 608, y: isCompact ? 214 : 14, col: "var(--violet)", colStr: "var(--violet-strong)",
+              x: isCompact ? 12 : 608, y: isCompact ? 194 : 14, w: isCompact ? 656 : 276, h: isCompact ? 164 : 192, col: "var(--violet)", colStr: "var(--violet-strong)",
               head: en ? "3. Shared 3-Coord Vertex O₃ [Inference]" : "3. 共頂三配位氧 O₃ [第一性原理推論]",
               line1: en ? "• [Inference] Shared vertex of 2 MOₓ + 1 AlOₓ" : "• [推論] 兩個 MOₓ 與一個 AlOₓ 共用同一頂點 O₃",
               line2: en ? "• [Inference] O(AlO₄)(MO₇)₂ → BVS = 1.89" : "• [推論] O(AlO₄)(MO₇)₂ → BVS = 1.89（極平衡）",
@@ -2215,13 +2227,13 @@
           ];
 
           cards.forEach(function (c, idx) {
-            out.push('<rect x="' + c.x + '" y="' + c.y + '" width="276" height="192" rx="10" fill="var(--bg-card)" stroke="' + c.col + '" stroke-opacity="0.48" stroke-width="1.5"/>');
-            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 24) + '" fill="' + c.colStr + '" font-size="11.2" font-weight="800">' + c.head + '</text>');
-            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 54) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line1 + '</text>');
-            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 80) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line2 + '</text>');
-            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 106) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line3 + '</text>');
-            out.push('<line x1="' + (c.x + 12) + '" y1="' + (c.y + 132) + '" x2="' + (c.x + 264) + '" y2="' + (c.y + 132) + '" stroke="var(--border-subtle)" stroke-width="1"/>');
-            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 158) + '" fill="' + (idx === 2 ? "var(--amber-strong)" : "var(--text-primary)") + '" font-size="10.1" font-weight="800">' + c.foot + '</text>');
+            out.push('<rect x="' + c.x + '" y="' + c.y + '" width="' + c.w + '" height="' + c.h + '" rx="10" fill="var(--bg-card)" stroke="' + c.col + '" stroke-opacity="0.48" stroke-width="1.5"/>');
+            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 23) + '" fill="' + c.colStr + '" font-size="11.2" font-weight="800">' + c.head + '</text>');
+            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 50) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line1 + '</text>');
+            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 74) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line2 + '</text>');
+            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + 98) + '" fill="var(--text-secondary)" font-size="10.2">' + c.line3 + '</text>');
+            out.push('<line x1="' + (c.x + 12) + '" y1="' + (c.y + c.h - 46) + '" x2="' + (c.x + c.w - 12) + '" y2="' + (c.y + c.h - 46) + '" stroke="var(--border-subtle)" stroke-width="1"/>');
+            out.push('<text x="' + (c.x + 12) + '" y="' + (c.y + c.h - 20) + '" fill="' + (idx === 2 ? "var(--amber-strong)" : "var(--text-primary)") + '" font-size="10.1" font-weight="800">' + c.foot + '</text>');
           });
         }
 
@@ -2236,8 +2248,8 @@
             ? (en ? "Mode: Topological Relaxation (0 V_O)" : "模式：純拓撲降配位（零 V_O）")
             : (en ? "Mode: True O Deficiency (V_O Formed)" : "模式：真實缺氧（偏離等計量線）");
 
-          if (isCompact) { vbW = 560; vbH = 398; }
-          out.push('<g' + (isCompact ? ' transform="translate(-14, -6)"' : '') + '>');
+          if (isCompact) { vbW = 660; vbH = 382; }
+          out.push('<g' + (isCompact ? ' transform="translate(36, -8)"' : '') + '>');
           var ox0 = 62, ox1 = 560, oy0 = 182, oy1 = 22;
           function xCno(v) { return ox0 + ((v - 2.4) / 1.9) * (ox1 - ox0); }
           function yCnm(v) { return oy0 - ((v - 3.5) / 5.1) * (oy0 - oy1); }
@@ -2288,7 +2300,7 @@
           }
           out.push('</g>');
 
-          var dx0 = isCompact ? 32 : 580, dy0 = isCompact ? 222 : 22, dW = isCompact ? 496 : 304;
+          var dx0 = isCompact ? 20 : 580, dy0 = isCompact ? 214 : 22, dW = isCompact ? 620 : 304;
           out.push('<rect x="' + dx0 + '" y="' + dy0 + '" width="' + dW + '" height="160" rx="10" fill="var(--bg-card)" stroke="' + (isTopo ? "var(--emerald)" : "var(--coral)") + '" stroke-opacity="0.55" stroke-width="1.5"/>');
           out.push('<text x="' + (dx0 + 14) + '" y="' + (dy0 + 22) + '" fill="var(--text-primary)" font-size="11" font-weight="800">' + (en ? "How to Tell Them Apart Experimentally" : "實務量測如何區分「拓撲」vs.「真實 V_O」") + '</text>');
           out.push('<text x="' + (dx0 + 14) + '" y="' + (dy0 + 46) + '" fill="var(--text-secondary)" font-size="9.8" font-weight="700">' + (en ? "1. O/M Ratio (RBS / XPS):" : "1. 化學計量比 O/M（RBS / XPS）：") + '</text>');
@@ -2312,8 +2324,8 @@
             : ("a-SiO₂ 兩篇文獻直接對比（" + prm.temp + "°C, " + prm.secs + " s）：Löper (2018) vs. Frischat (1969)");
           tagEl.textContent = "Gap: 10⁴–10⁵× in D · ≤ " + lLA.toFixed(1) + " Å vs. " + lFNm.toFixed(1) + " nm";
 
-          if (isCompact) { vbW = 456; vbH = 416; }
-          out.push('<g' + (isCompact ? ' transform="translate(0, -2)"' : '') + '>');
+          if (isCompact) { vbW = 640; vbH = 368; }
+          out.push('<g' + (isCompact ? ' transform="translate(92, -6)"' : '') + '>');
           out.push('<rect x="16" y="14" width="424" height="192" rx="10" fill="' + (isLoper ? "var(--coral-bg)" : "var(--bg-card)") + '" stroke="' + (isLoper ? "var(--coral)" : "var(--border-subtle)") + '" stroke-width="' + (isLoper ? "2" : "1.2") + '"/>');
           out.push('<text x="32" y="38" fill="var(--coral-strong)" font-size="12" font-weight="800">P. Löper et al. (ACS AMI, 2018) — ' + (en ? "Ultra-Pure Alkali-Free" : "超高純無鹼熱氧化 SiO₂") + '</text>');
           out.push('<text x="32" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≤ 4 × 10⁻¹⁸ cm²/s (ToF-SIMS Upper Bound)" : "擴散係數 D(1000°C)：≤ 4 × 10⁻¹⁸ cm²/s（ToF-SIMS 解析上限）") + '</text>');
@@ -2326,7 +2338,7 @@
           out.push('<text x="32" y="182" fill="var(--coral-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ≤ 2.2 Å" : "▸ 1000°C 退火 60 s 實測基準：移動不超過 2.2 Å") + '</text>');
           out.push('</g>');
 
-          out.push('<g' + (isCompact ? ' transform="translate(-444, 200)"' : '') + '>');
+          out.push('<g' + (isCompact ? ' transform="translate(-352, 168)"' : '') + '>');
           out.push('<rect x="460" y="14" width="424" height="192" rx="10" fill="' + (!isLoper ? "var(--emerald-bg)" : "var(--bg-card)") + '" stroke="' + (!isLoper ? "var(--emerald)" : "var(--border-subtle)") + '" stroke-width="' + (!isLoper ? "2" : "1.2") + '"/>');
           out.push('<text x="476" y="38" fill="var(--emerald-strong)" font-size="12" font-weight="800">G. H. Frischat (1969) &amp; Fielitz — ' + (en ? "Infrasil (Trace Na⁺/OH)" : "商用石英玻璃 Infrasil") + '</text>');
           out.push('<text x="476" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≈ 1 × 10⁻¹³ cm²/s (²⁶Al Radiotracer)" : "擴散係數 D(1000°C)：≈ 1 × 10⁻¹³ cm²/s（²⁶Al radiotracer）") + '</text>');
@@ -2347,10 +2359,10 @@
             : "三種組成區間比較：La-rich / 1:1 / Al-rich 中 Al³⁺ 與 La³⁺ 各自遷移難易對比";
           tagEl.textContent = en ? "VASP FPMD + Navrotsky Thermodynamics" : "VASP FPMD ＋ Navrotsky 熱力學";
 
-          if (isCompact) { vbW = 584; vbH = 416; }
+          if (isCompact) { vbW = 680; vbH = 368; }
           var zones = [
             {
-              key: "la_rich", x: isCompact ? 12 : 18, y: isCompact ? 12 : 14,
+              key: "la_rich", x: isCompact ? 12 : 18, y: isCompact ? 10 : 14, w: isCompact ? 322 : 276, h: isCompact ? 174 : 192,
               title: en ? "1. La-rich / Al-poor" : "1. La-rich / Al-poor（稀 Al 區）",
               alPct: 92, laPct: 48,
               alLbl: en ? "Al³⁺: Very Fast (Isolated AlO₄/₅)" : "Al³⁺：極快（孤立 AlO₄/₅ 軟海）",
@@ -2358,7 +2370,7 @@
               note: en ? "OAl₃ annihilated → D*_Al ≫ D*_La" : "OAl₃ 徹底殲滅 → D*_Al 遠快於 D*_La"
             },
             {
-              key: "stoich", x: isCompact ? 296 : 312, y: isCompact ? 12 : 14,
+              key: "stoich", x: isCompact ? 346 : 312, y: isCompact ? 10 : 14, w: isCompact ? 322 : 276, h: isCompact ? 174 : 192,
               title: en ? "2. Near 1:1 a-LaAlO₃" : "2. 1:1 a-LaAlO₃（等比例混層）",
               alPct: 46, laPct: 26,
               alLbl: en ? "Al³⁺: Slowing (Local AlO₆)" : "Al³⁺：減速自限（局部 AlO₆）",
@@ -2366,7 +2378,7 @@
               note: en ? "Cross-linked network self-limits both" : "網路重新交聯，雙雙自限變慢"
             },
             {
-              key: "al_rich", x: isCompact ? 154 : 606, y: isCompact ? 214 : 14,
+              key: "al_rich", x: isCompact ? 12 : 606, y: isCompact ? 194 : 14, w: isCompact ? 656 : 276, h: isCompact ? 164 : 192,
               title: en ? "3. La-poor / Al-rich" : "3. La-poor / Al-rich（富 Al 側）",
               alPct: 28, laPct: 16,
               alLbl: en ? "Al³⁺: Locked in OAl₃ cage" : "Al³⁺：受剛性 OAl₃ 網格鎖住",
@@ -2377,18 +2389,19 @@
 
           zones.forEach(function (z) {
             var act = prm.regime === z.key;
-            out.push('<rect x="' + z.x + '" y="' + z.y + '" width="276" height="192" rx="10" fill="' + (act ? "var(--violet-bg)" : "var(--bg-card)") + '" stroke="' + (act ? "var(--violet)" : "var(--border-subtle)") + '" stroke-width="' + (act ? "2" : "1.2") + '"/>');
-            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 24) + '" fill="' + (act ? "var(--violet-strong)" : "var(--text-primary)") + '" font-size="11.5" font-weight="800">' + z.title + '</text>');
+            var barW = z.w - 28;
+            out.push('<rect x="' + z.x + '" y="' + z.y + '" width="' + z.w + '" height="' + z.h + '" rx="10" fill="' + (act ? "var(--violet-bg)" : "var(--bg-card)") + '" stroke="' + (act ? "var(--violet)" : "var(--border-subtle)") + '" stroke-width="' + (act ? "2" : "1.2") + '"/>');
+            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 23) + '" fill="' + (act ? "var(--violet-strong)" : "var(--text-primary)") + '" font-size="11.5" font-weight="800">' + z.title + '</text>');
 
-            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 52) + '" fill="var(--cyan-strong)" font-size="10.2" font-weight="800">' + z.alLbl + '</text>');
-            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 60) + '" width="248" height="14" rx="7" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
-            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 60) + '" width="' + (2.48 * z.alPct).toFixed(1) + '" height="14" rx="7" fill="var(--cyan)"/>');
+            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 49) + '" fill="var(--cyan-strong)" font-size="10.2" font-weight="800">' + z.alLbl + '</text>');
+            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 57) + '" width="' + barW + '" height="13" rx="6.5" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
+            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 57) + '" width="' + (barW * z.alPct / 100).toFixed(1) + '" height="13" rx="6.5" fill="var(--cyan)"/>');
 
-            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 104) + '" fill="var(--violet-strong)" font-size="10.2" font-weight="800">' + z.laLbl + '</text>');
-            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 112) + '" width="248" height="14" rx="7" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
-            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 112) + '" width="' + (2.48 * z.laPct).toFixed(1) + '" height="14" rx="7" fill="var(--violet)"/>');
+            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 96) + '" fill="var(--violet-strong)" font-size="10.2" font-weight="800">' + z.laLbl + '</text>');
+            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 104) + '" width="' + barW + '" height="13" rx="6.5" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
+            out.push('<rect x="' + (z.x + 14) + '" y="' + (z.y + 104) + '" width="' + (barW * z.laPct / 100).toFixed(1) + '" height="13" rx="6.5" fill="var(--violet)"/>');
 
-            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + 162) + '" fill="var(--text-secondary)" font-size="10.2" font-weight="700">▸ ' + z.note + '</text>');
+            out.push('<text x="' + (z.x + 14) + '" y="' + (z.y + z.h - 18) + '" fill="var(--text-secondary)" font-size="10.2" font-weight="700">▸ ' + z.note + '</text>');
           });
         }
 
