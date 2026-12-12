@@ -578,24 +578,24 @@
           sec2: "2. 此文獻專屬實驗／模擬參數",
           sec3: "3. 遷移機制動畫與進度",
           allFilter: "全部 (11)",
-          playPause: "⏸ 暫停動畫",
-          playResume: "▶ 播放動畫",
+          playPause: "暫停動畫",
+          playResume: "播放動畫",
           stage0: "1. 初始狀態",
-          stage50: "2. 關鍵過渡",
-          stage100: "3. 結果狀態",
-          colMethod: "實驗／模擬方法（How it was measured）",
+          stage50: "2. 過渡態",
+          stage100: "3. 終態",
+          colMethod: "實驗／模擬方法（Methodology）",
           colMethodTag: "METHODOLOGY",
-          colFinding: "核心發現與遷移模型（Key Findings）",
+          colFinding: "核心發現與遷移機制（Key Findings）",
           colFindingTag: "FINDINGS",
-          colLimit: "適用邊界與不可外推警語（Scope Limits）",
+          colLimit: "適用邊界與推論限制（Scope Limits）",
           colLimitTag: "CAVEATS",
-          contrastTitle: "同材料不同文獻對照 — 點擊切換比較為何方法不同，結論就差這麼多",
-          contrastSingle: "此材料目前列為單一核心研究（可點下方切換其他材料模型對照）",
+          contrastTitle: "同材料文獻對照 — 實驗方法差異對遷移結論之影響",
+          contrastSingle: "單一宿主基準模型（可切換對照其他氧化物體系）",
           currentTag: "目前檢視",
           evEmp: "實驗量測 Empirical",
           evSim: "原子模擬 Simulation",
           evHybrid: "實驗＋模擬 Hybrid",
-          countSuffix: " 篇獨立模型",
+          countSuffix: " 項獨立模型",
           phase1: "1. INITIAL",
           phase2: "2. TRANSITION",
           phase3: "3. OUTCOME"
@@ -613,8 +613,8 @@
           sec2: "2. Study-Specific Parameters",
           sec3: "3. Mechanism Playback & Progress",
           allFilter: "All (11)",
-          playPause: "⏸ Pause",
-          playResume: "▶ Play",
+          playPause: "Pause",
+          playResume: "Play",
           stage0: "1. Initial",
           stage50: "2. Transition",
           stage100: "3. Outcome",
@@ -677,17 +677,17 @@
             en: "Overview: Bulk Cation Migration in Oxides (Coordination, CRR, Disorder & Thermodynamics)"
           },
           brief: {
-            zh: "先建立通用物理框架：為何不能直接走 V_O、離子/共價 CRR 差異、無序度與 V_O 輔助機制、μ_O 與 E_F 調控",
-            en: "Universal framework: why cations cannot occupy V_O, ionic vs. covalent CRR, structural disorder & V_O assistance, μ_O & E_F control"
+            zh: "建立通用物理框架：配位與靜電硬邊界（禁入 V_O）、離子/共價 CRR 差異、無序度與 V_O 輔助機制、μ_O 與 E_F 調控",
+            en: "Universal framework: coordination & electrostatic boundary (no V_O site), ionic vs. covalent CRR, structural disorder & V_O assistance, μ_O & E_F control"
           },
           scopeBadge: {
-            zh: "全站基礎物理總論 · 適用非晶與結晶氧化物",
+            zh: "基礎物理總論 · 適用非晶與結晶氧化物",
             en: "Universal Physics Overview · Amorphous & Crystalline Oxides",
             cls: "hybrid"
           },
           contrastMetric: {
-            zh: "硬邊界：走 V_M / M_i（禁入 V_O）· 彈性關鍵：CRR ＋ 無序度 ＋ V_O 輔助",
-            en: "Hard Rule: V_M / M_i Only (No V_O Site) · Flexibility: CRR + Disorder + V_O Assist"
+            zh: "平衡路徑：V_M / M_i（禁入 V_O）· 彈性機制：CRR ＋ 無序度 ＋ V_O 輔助",
+            en: "Equilibrium Paths: V_M / M_i (No V_O Site) · Flexibility: CRR + Disorder + V_O Assist"
           },
           contrastWhy: {
             zh: "不綁定單一材料，先釐清所有氧化物共用的體擴散物理規則，作為後續解讀 Al₂O₃、HfO₂/ZrO₂、SiO₂、La₂O₃ 各篇文獻的基礎。",
@@ -708,9 +708,9 @@
           },
           findings: {
             zh: [
-              "<strong>[配位與靜電硬邊界] 陽離子走 V_M 或 M_i，絕不直接佔據 V_O</strong>：在 V_M 與 M_i 路徑中，Mⁿ⁺ 始終被負電 O²⁻ 包圍，維持配位與電性匹配；反之 V_O 周圍皆為正電陽離子，直接進駐將引發強烈<strong>靜電互斥（electrostatic repulsion）</strong>與配位崩潰，因此 V_O 無法作為平衡落腳點。",
-              "<strong>[CRR 與鍵結光譜] 離子性網路較易發生 CRR，強共價網路極難</strong>：非方向性離子鍵（HfO₂, ZrO₂, La₂O₃）鍵角柔軟、配位切換代價低，容易透過<strong>協同重排（CRR）</strong>集體讓路；強方向性共價鍵（SiO₂）鍵角剛硬、鎖死四配位，CRR 能障極高；Al₂O₃ 則居於兩者之間。",
-              "<strong>[無序度與 V_O 輔助] 結構無序度與彈性路徑決定遷移自由度</strong>：結晶僅是有序極限；非晶中的<strong>多配位共存、鍵長／鍵角寬分布與自由體積</strong>使能障展寬為連續能譜。此外，V_O 雖不能直接入住，但位於路徑側面時可輔助金屬遷移——藉由移除阻礙氧壁產生 <strong>saddle-point opening（鞍點破口）</strong> 與 <strong>cage relaxation（配位籠鬆弛）</strong>，或形成 V_M–V_O 複合體降低能障。",
+              "<strong>[配位與靜電硬邊界] 陽離子經由 V_M 或 M_i 遷移，不直接佔據 V_O</strong>：在 V_M 與 M_i 路徑中，Mⁿ⁺ 始終被負電 O²⁻ 包圍，維持局域配位與電性匹配；反之 V_O 周圍為正電陽離子，直接進駐將引發強烈<strong>靜電互斥（electrostatic repulsion）</strong>與配位崩潰，因此 V_O 無法作為平衡落腳點。",
+              "<strong>[CRR 與鍵結光譜] 離子性網路較易發生 CRR，強共價網路極難</strong>：非方向性離子鍵（HfO₂, ZrO₂, La₂O₃）鍵角柔軟、配位切換能量代價低，較容易透過<strong>協同重排（CRR）</strong>集體重組讓路；強方向性共價鍵（SiO₂）鍵角剛硬且受限於四配位，CRR 能障極高；Al₂O₃ 則介於兩者之間。",
+              "<strong>[無序度與 V_O 輔助] 結構無序度與彈性路徑決定遷移自由度</strong>：結晶僅是有序極限；非晶中的<strong>多配位共存、鍵長／鍵角寬分布與自由體積</strong>使能障展寬為連續能譜。此外，V_O 雖不能作為平衡佔位，但位於路徑側面時可輔助金屬遷移——藉由移除阻礙氧壁產生 <strong>saddle-point opening（鞍點破口）</strong> 與 <strong>cage relaxation（配位籠鬆弛）</strong>，或形成 V_M–V_O 複合體降低能障。",
               "<strong>[熱力學與 Fermi Level] μ_O 與 E_F 共同主導缺陷濃度、價態與漂移方向</strong>：<strong>O-rich</strong> 降低 V_M 生成能（促進空缺遷移）；<strong>O-poor</strong> 降低 M_i 與 V_O 生成能（促進間隙與 V_O 輔助遷移）。<strong>Fermi level（E_F）</strong> 決定缺陷穩定價態 q 與濃度（高 E_F 利於受體 V_Mⁿ⁻；低 E_F 利於施體 M_iⁿ⁺ / V_O²⁺），搭配內建或外加電場即決定定向漂移方向。"
             ],
             en: [
@@ -722,8 +722,8 @@
           },
           limits: {
             zh: [
-              "<strong>[結晶語言 vs. 非晶拓撲對應]</strong>：非晶中無週期性晶格點，V_M 與 M_i 實質對應「自由體積口袋跳躍」與「多面體間隙擠出／配位切換（CRR）」，但「必須由 O²⁻ 配位、禁入 V_O 落腳」的物理規則完全一致。",
-              "<strong>[體擴散範圍]</strong>：本總論聚焦 <strong>bulk diffusion（體擴散）</strong>；若存在多晶晶界（grain boundary）、自由表面或高濃度 –OH 氫鍵剪斷，表／界面擴散速率常遠高於體相（詳見後續各專屬章節）。"
+              "<strong>[結晶語言 vs. 非晶拓撲對應]</strong>：非晶中無週期性晶格點，V_M 與 M_i 實質對應「自由體積孔穴躍遷」與「多面體間隙置換／配位切換（CRR）」，但「必須由 O²⁻ 配位、禁入 V_O 落腳」之物理規則完全一致。",
+              "<strong>[體擴散範圍]</strong>：本總論聚焦 <strong>bulk diffusion（體擴散）</strong>；若存在多晶晶界（grain boundary）、自由表面或高濃度 –OH 終端基解聚，表／界面擴散速率常遠高於體相（詳見後續各專屬章節）。"
             ],
             en: [
               "<strong>[Crystal vs. Amorphous Terminology]:</strong> Amorphous oxides lack periodic lattice sites; V_M and M_i map onto free-volume pocket hopping and interstitialcy / coordination-switching CRR, while the O²⁻-coordination rule remains universal.",
@@ -750,12 +750,12 @@
             en: "20 T ²⁷Al NMR + Melt-Quench MD / AIMD Structure"
           },
           title: {
-            zh: "AlO₄ / AlO₅ / AlO₆ 三配位共存與籠內往返換手（只晃不走）",
-            en: "AlO₄ / AlO₅ / AlO₆ Coexistence & In-Cage Local Rocking (Rebound)"
+            zh: "AlO₄ / AlO₅ / AlO₆ 三配位共存與籠內局域配位切換（β-relaxation）",
+            en: "AlO₄ / AlO₅ / AlO₆ Coexistence & In-Cage Local Bond Switching (β-Relaxation)"
           },
           brief: {
-            zh: "實測 38–43% AlO₅ 為骨幹；OAl₃ 錨點未斷故換手後彈回原位（β-relaxation）",
-            en: "38–43% AlO₅ backbone; intact OAl₃ anchor causes elastic rebound (β-relaxation)"
+            zh: "實測 38–43% AlO₅ 為骨幹；OAl₃ 錨點未斷致局域切換後發生彈性回復（net Δx = 0）",
+            en: "38–43% AlO₅ backbone; intact OAl₃ anchor causes elastic rebound (net Δx = 0)"
           },
           scopeBadge: {
             zh: "結構配位與局域鬆弛 · 非長程擴散",
@@ -763,46 +763,46 @@
             cls: "hybrid"
           },
           contrastMetric: {
-            zh: "38–43% AlO₅ · 局域換手 0.5–1.5 eV (淨位移 = 0)",
+            zh: "38–43% AlO₅ · 局域切換 0.5–1.5 eV（淨位移 = 0）",
             en: "38–43% AlO₅ · Local switch 0.5–1.5 eV (Net Δx = 0)"
           },
           contrastWhy: {
-            zh: "看的是局域配位比例與籠內可逆換手（β-relaxation）；因為上方 OAl₃ 錨點沒斷、鄰居沒讓位，一鬆勁就被彈回原籠。",
+            zh: "量測目標為局域配位比例與籠內可逆換手（β-relaxation）；因上方 OAl₃ 錨點未斷且鄰近多面體未讓位，彈性回復力使其返回原籠。",
             en: "Captures local coordination fractions & reversible in-cage switching (β-relaxation); intact OAl₃ anchors pull Al back."
           },
           defaults: { depTemp: 515 },
           method: {
             zh: [
-              "<strong>20.0 T 超高場固態 NMR（Sarou-Kanian 2013）</strong>：針對 360–720°C 沉積的 MOCVD 純非晶 a-Al₂O₃，利用 <strong>²⁷Al MAS / 2D MQMAS NMR</strong> 消除訊號重疊，直接量出 AlO₄、AlO₅、AlO₆ 三種結構各佔幾 %。",
-              "<strong>melt-quench MD / AIMD（Gutiérrez 2002 / Davis 2011）</strong>：在電腦裡把液態 Al₂O₃ 快速冷卻成非晶，驗證三種多面體的幾何形狀、鍵長與振動行為。",
-              "<strong>重點釐清</strong>：2002/2011 原文主要建立「結構基準」，而 <strong>0.5–1.5 eV</strong> 是結合這個 AlO₅ 橋樑圖像與後續局域換手模擬整理出的能障範圍。"
+              "<strong>20.0 T 超高場固態 NMR（Sarou-Kanian 2013）</strong>：針對 360–720°C 沉積之 MOCVD 非晶 a-Al₂O₃，利用 <strong>²⁷Al MAS / 2D MQMAS NMR</strong> 消除四極矩展寬重疊，定量解析 AlO₄、AlO₅、AlO₆ 三種配位態比例。",
+              "<strong>melt-quench MD / AIMD（Gutiérrez 2002 / Davis 2011）</strong>：透過液態 Al₂O₃ 急速淬火模擬非晶結構，驗證各多面體幾何、鍵長分布與振動模態。",
+              "<strong>文獻歸屬釐清</strong>：2002/2011 原文主要建立非晶結構基準（含 AlO₅ 橋接比例）；<strong>0.5–1.5 eV</strong> 係結合該多面體圖像與後續局域鍵結切換模擬所得之能障區間。"
             ],
             en: [
-              "<strong>20.0 T Solid-State NMR (Sarou-Kanian 2013):</strong> Uses <strong>²⁷Al MAS &amp; 2D MQMAS NMR</strong> on MOCVD a-Al₂O₃ (360–720°C) to cleanly separate and quantify AlO₄, AlO₅, and AlO₆ fractions.",
+              "<strong>20.0 T Solid-State NMR (Sarou-Kanian 2013):</strong> Uses <strong>²⁷Al MAS &amp; 2D MQMAS NMR</strong> on MOCVD a-Al₂O₃ (360–720°C) to resolve quadrupolar overlap and quantify AlO₄, AlO₅, and AlO₆ fractions.",
               "<strong>Melt-Quench MD / AIMD (Gutiérrez 2002 / Davis 2011):</strong> Simulates rapid quenching of liquid Al₂O₃ to determine polyhedral geometry, bond lengths, and vibrational properties.",
-              "<strong>Key clarification:</strong> The 2002/2011 papers establish the structural AlO₅ bridge; the 0.5–1.5 eV range reflects subsequent local bond-switching barriers built on that structure."
+              "<strong>Scope clarification:</strong> The 2002/2011 papers establish the structural AlO₅ bridge; the 0.5–1.5 eV range reflects subsequent local bond-switching barriers built on that structure."
             ]
           },
           findings: {
             zh: [
-              "<strong>打破「氧化鋁都是 AlO₆」的迷思</strong>：晶態剛玉 α-Al₂O₃ 確實是 100% AlO₆，但純非晶 a-Al₂O₃ 其實是 <strong>AlO₄ (50–54%) ＋ AlO₅ (38–43%) ＋ AlO₆ (5–15%)</strong> 三種共存！",
-              "<strong>為什麼「局域往返換手」只晃不走？</strong>：Al 只要花 0.5–1.5 eV 就能順手多抓第 5、6 顆氧在 AlO₄ ↔ AlO₅ ↔ AlO₆ 間來回切換，但背後仍拴在剛性的 <strong>OAl₃ tricluster</strong> 上，且旁邊鄰居沒讓位，形成強烈 <strong>elastic back-stress（彈性回拉力）</strong>，熱振動一過就彈回原位。",
-              "<strong>實際貢獻</strong>：這組低能障對應的是低溫結構弛豫（β-relaxation）與介電損耗，不是長距離擴散。"
+              "<strong>修正「氧化鋁皆為 AlO₆」之傳統認知</strong>：晶態剛玉 α-Al₂O₃ 為 100% AlO₆，而純非晶 a-Al₂O₃ 為 <strong>AlO₄ (50–54%) ＋ AlO₅ (38–43%) ＋ AlO₆ (5–15%)</strong> 三配位態共存。",
+              "<strong>局域往返切換無淨遷移之機制</strong>：Al³⁺ 僅需 0.5–1.5 eV 即可在 AlO₄ ↔ AlO₅ ↔ AlO₆ 間進行配位切換，但因仍鍵結於剛性 <strong>OAl₃ tricluster</strong> 且鄰近多面體未協同重排，產生強烈 <strong>elastic back-stress（彈性回復應力）</strong>，使離子返回原位。",
+              "<strong>物理歸屬</strong>：此低能障過程對應低溫局域結構弛豫（β-relaxation）與介電損耗，不構成宏觀長程擴散。"
             ],
             en: [
-              "<strong>Overturns the 100% AlO₆ assumption:</strong> While crystalline α-Al₂O₃ is 100% AlO₆, pure amorphous a-Al₂O₃ consists of <strong>AlO₄ (50–54%) + AlO₅ (38–43%) + AlO₆ (5–15%)</strong>!",
-              "<strong>Why local switching rebounds instead of escaping:</strong> Al easily rocks across AlO₄ ↔ AlO₅ ↔ AlO₆ (0.5–1.5 eV), yet stays tethered to rigid <strong>OAl₃ triclusters</strong> while neighbors stay put — <strong>elastic back-stress</strong> pulls Al right back to its original well.",
+              "<strong>Revises the 100% AlO₆ assumption:</strong> While crystalline α-Al₂O₃ is 100% AlO₆, pure amorphous a-Al₂O₃ consists of <strong>AlO₄ (50–54%) + AlO₅ (38–43%) + AlO₆ (5–15%)</strong>.",
+              "<strong>Why local switching rebounds instead of escaping:</strong> Al rocks across AlO₄ ↔ AlO₅ ↔ AlO₆ (0.5–1.5 eV), yet remains tethered to rigid <strong>OAl₃ triclusters</strong> while neighbors remain static — <strong>elastic back-stress</strong> restores Al to its original well.",
               "<strong>Physical role:</strong> Drives β-relaxation and dielectric loss, not macroscopic long-range diffusion."
             ]
           },
           limits: {
             zh: [
-              "<strong>NMR 需要足夠樣品量</strong>：20 T ²⁷Al NMR 適合微米級薄膜或多層超晶格，無法直接量測單層 1 nm gate oxide。",
-              "<strong>別把 0.5–1.5 eV 代入擴散公式</strong>：若把「籠內晃動能障」誤當成「長程擴散活化能」，算出來的擴散深度會高估好幾個數量級！"
+              "<strong>NMR 樣品體積門檻</strong>：20 T ²⁷Al NMR 需微米級薄膜或多層超晶格以達足夠訊雜比，無法直接量測單層 1 nm gate oxide。",
+              "<strong>能障不可誤用於 Fick 擴散</strong>：若將籠內局域切換能障（0.5–1.5 eV）直接代入長程擴散活化能，將高估擴散深度數個數量級。"
             ],
             en: [
-              "<strong>NMR sample-volume limit:</strong> Requires thick films or superlattices; cannot directly measure a single 1 nm gate oxide.",
-              "<strong>Do NOT plug 0.5–1.5 eV into Fickian diffusion:</strong> Treating in-cage rocking as long-range E<sub>a</sub> overestimates diffusion length by orders of magnitude."
+              "<strong>NMR sample-volume limit:</strong> Requires thick films or superlattices for sufficient signal-to-noise; cannot directly measure a single 1 nm gate oxide.",
+              "<strong>Do not plug 0.5–1.5 eV into Fickian diffusion:</strong> Treating in-cage rocking as long-range E<sub>a</sub> overestimates diffusion length by orders of magnitude."
             ]
           }
         },
@@ -842,27 +842,27 @@
             en: "Bulk 1.8–3.0 eV vs. Surface 1.0–1.8 eV"
           },
           contrastWhy: {
-            zh: "必須同時拆斷 OAl₃ 並讓周圍多面體一起讓位（CRR）才算真正跨籠，因此能障比局域換手高出一大截。",
-            en: "True escape requires breaking OAl₃ plus collective neighbor rearrangement (CRR), raising the barrier far above local rocking."
+            zh: "不可逆跨籠必須同時解離 OAl₃ 並伴隨鄰近多面體協同重排（CRR），故有效能障遠高於局域配位切換。",
+            en: "Irreversible escape requires OAl₃ dissociation plus collective neighbor rearrangement (CRR), raising the barrier far above local switching."
           },
           defaults: { region: "bulk", temp: 650 },
           method: {
             zh: [
-              "<strong>Deep Potential MD（DPMD，Yu &amp; Car 團隊）</strong>：用 DFT 數據訓練深度學習勢場（MLIP），保有第一性原理精度，卻能跑數千顆原子、奈秒（ns）等級時間，同時對比 <strong>dense bulk（塊材）</strong> 與 <strong>free surface（自由表面）</strong>。",
-              "<strong>怎麼抓真正的長程遷移</strong>：濾掉短時間的籠內顫動，直接看長時間均方位移（MSD）線性成長區與結構弛豫，搭配 NEB 找最小能量路徑（energy landscape）。",
-              "<strong>模擬條件</strong>：純淨無水、無氫、零電場的化學計量非晶 Al₂O₃。"
+              "<strong>Deep Potential MD（DPMD，Yu &amp; Car 團隊）</strong>：以 DFT 訓練機器學習勢場（MLIP），維持第一性原理精度並將尺度擴展至數千原子與奈秒（ns）時間尺度，同步對比 <strong>dense bulk（緻密塊材）</strong> 與 <strong>free surface（自由表面）</strong>。",
+              "<strong>長程遷移判據</strong>：過濾短時間籠內熱振動，擷取長時間均方位移（MSD）線性擴散區與 α-relaxation，並搭配 NEB 計算最小能量路徑。",
+              "<strong>模擬邊界條件</strong>：無水、無氫、零電場之化學計量非晶 Al₂O₃。"
             ],
             en: [
               "<strong>Deep Potential MD (DPMD, Yu &amp; Car):</strong> DFT-trained ML interatomic potential scales to thousands of atoms and nanoseconds, directly comparing <strong>dense bulk</strong> vs. <strong>free surfaces</strong>.",
-              "<strong>Tracking true escape:</strong> Filters out short-time rattling to measure long-time linear MSD diffusion and structural relaxation, paired with NEB barrier mapping.",
+              "<strong>Tracking true escape:</strong> Filters out short-time rattling to measure long-time linear MSD diffusion and α-relaxation, paired with NEB barrier mapping.",
               "<strong>Conditions:</strong> Strictly dry, H-free, zero-field stoichiometric amorphous Al₂O₃."
             ]
           },
           findings: {
             zh: [
-              "<strong>要「逃出籠子不彈回」，需要兩件事同時發生</strong>：(1) 拆斷上方剛性 <strong>OAl₃ tricluster</strong>；(2) 周圍鄰居多面體同步側身讓位（<strong>CRR, Cooperatively Rearranging Region</strong>），在前方造出新坑並填掉舊坑，消除彈性記憶。",
-              "<strong>塊材 vs. 自由表面 barrier 差距明顯</strong>：緻密塊材網路卡很死，有效能障高達 <strong>1.8–3.0 eV</strong>；但在自由表面或低密度未緻密化區，多面體約束變少，能障明顯降到 <strong>~1.0–1.8 eV</strong>。",
-              "<strong>Physical aging（物理老化）</strong>：低密度薄膜退火變緻密後，free volume 縮小，遷移速率會隨時間越來越慢。"
+              "<strong>不可逆跨籠之雙重必要條件</strong>：(1) 解離上方剛性 <strong>OAl₃ tricluster</strong>；(2) 鄰近多面體協同重排（<strong>CRR, Cooperatively Rearranging Region</strong>），於前沿形成新配位孔穴並弛豫原位點，消除彈性記憶。",
+              "<strong>塊材 vs. 自由表面能障差異</strong>：緻密塊材網路受高度約束，有效能障達 <strong>1.8–3.0 eV</strong>；自由表面或低密度區因配位約束減少，能障降至 <strong>1.0–1.8 eV</strong>。",
+              "<strong>Physical aging（物理老化效應）</strong>：低密度薄膜隨退火緻密化，free volume 縮減使擴散係數呈現非指數型衰減。"
             ],
             en: [
               "<strong>Irreversible escape requires two coupled steps:</strong> (1) breaking the rigid <strong>OAl₃ tricluster</strong>, and (2) cooperative neighbor rearrangement (<strong>CRR</strong>) to open a new stable well and erase elastic memory.",
@@ -900,32 +900,32 @@
             en: "ERDA + RBS + HAXPES (H₂O vs O₃-ALD) + Hydrous AIMD"
           },
           title: {
-            zh: "含氫／羥基效應：Al–OH 剪斷網路 ＋ proton/hydroxyl drag",
-            en: "H / –OH Effect: Al–OH Network Scission + Proton/Hydroxyl Drag"
+            zh: "含氫／羥基效應：Al–OH 網格解聚與 proton/hydroxyl drag",
+            en: "H / –OH Effect: Al–OH Network Depolymerization + Proton/Hydroxyl Drag"
           },
           brief: {
-            zh: "[H] 升至 13 at.% 時密度降至 2.7 g/cm³、barrier 大降，遷移快 10–100×",
+            zh: "[H] 升至 13 at.% 時密度降至 2.7 g/cm³、能障顯著降低，遷移率提升 10–100×",
             en: "[H] up to 13 at.% drops ρ to 2.7 g/cm³ and lowers barrier, boosting mobility 10–100×"
           },
           scopeBadge: {
-            zh: "真實 H₂O-ALD 薄膜關鍵變數 (A3)",
+            zh: "H₂O-ALD 薄膜關鍵變數 (A3)",
             en: "Key Variable in Real H₂O-ALD Films (A3)",
             cls: "emp"
           },
           contrastMetric: {
-            zh: "[H] 0 → 13 at.% · barrier 驟降 · 快 10–100×",
+            zh: "[H] 0 → 13 at.% · 能障下降 · 遷移率提升 10–100×",
             en: "[H] 0 → 13 at.% · Barrier drops · 10–100× faster"
           },
           contrastWhy: {
-            zh: "ERDA/HAXPES 證實 H₂O-ALD 內殘留大量 Al–OH 剪斷剛性橋接，AIMD 顯示 proton/hydroxyl drag 讓遷移比無水乾膜快 1–2 個數量級。",
-            en: "ERDA/HAXPES confirms Al–OH cuts bridging bonds; hydrous AIMD shows proton/hydroxyl drag speeds transport 10–100× vs. dry."
+            zh: "ERDA/HAXPES 證實 H₂O-ALD 內殘留 Al–OH 終端基解聚剛性橋接，AIMD 顯示 proton/hydroxyl drag 使遷移率較無水乾膜提升 1–2 個數量級。",
+            en: "ERDA/HAXPES confirms Al–OH depolymerizes bridging bonds; hydrous AIMD shows proton/hydroxyl drag speeds transport 10–100× vs. dry."
           },
           defaults: { hPct: 8 },
           method: {
             zh: [
-              "<strong>RBS + ERDA 聯手抓氫（Cancellieri 2024 / Dingemans 2012）</strong>：RBS 測 Al/O 比例與密度，搭配 <strong>ERDA</strong> 精準定量傳統 RBS 看不見的殘留氫 [H]，直接對比 H₂O-ALD 與 O₃-ALD。",
-              "<strong>HAXPES 體相化學鍵分析</strong>：用高能硬 X 光看 Al 1s/2p、O 1s 與 Auger 參數位移，確認氫是以 <strong>Al–OH</strong> 形態鍵結在多面體近鄰氧上。",
-              "<strong>含水 AIMD（Belonoshko 2004 / 2024 含水陽極 AIMD）</strong>：在模擬盒中加入不同濃度 H⁺ / –OH，直接量測離子移動速率與 barrier 下降幅度。"
+              "<strong>RBS + ERDA 定量成分與氫含量（Cancellieri 2024 / Dingemans 2012）</strong>：RBS 量測 Al/O 化學計量與密度，結合 <strong>ERDA（彈性反衝偵測分析）</strong> 精準定量傳統 RBS 無法偵測之殘留氫 [H]，直接對比 H₂O-ALD 與 O₃-ALD。",
+              "<strong>HAXPES 體相化學鍵分析</strong>：利用硬 X 光光電子能譜追蹤 Al 1s/2p、O 1s 與 Auger 參數位移，確認氫主要以共價 <strong>Al–OH</strong> 形態鍵結於多面體配位氧。",
+              "<strong>含水 AIMD（Belonoshko 2004 / 2024 含水陽極 AIMD）</strong>：於超晶胞置入不同濃度 H⁺ / –OH，定量評估離子遷移率與能障變化。"
             ],
             en: [
               "<strong>Combined RBS + ERDA (Cancellieri 2024 / Dingemans 2012):</strong> RBS measures Al/O stoichiometry and density while <strong>ERDA</strong> quantifies residual [H] across H₂O-ALD vs. O₃-ALD.",
@@ -935,20 +935,20 @@
           },
           findings: {
             zh: [
-              "<strong>殘留氫越多、薄膜越鬆散</strong>：H₂O-ALD 沉積溫度從 400°C 降到 50°C 時，[H] 從 ~1% 飆升到 <strong>13 at.%</strong>，密度從 3.2 跌到 <strong>2.7 g/cm³</strong>；O₃-ALD 則極低氫且緻密。",
-              "<strong>Al–OH 像「分子剪刀」直接剪斷 OAl₃</strong>：原本緊密連在一起的 Al–O–Al / OAl₃ 橋接被切成獨立的 Al–OH 端點，大大降低網路剛性與跨籠 barrier。",
-              "<strong>Proton / hydroxyl drag 加速 10–100×</strong>：AIMD 指出 H 自身擴散 barrier 僅 ~0.91 eV，移動時連帶拉動鄰近配位重組，讓含水膜離子遷移較無水乾膜暴增 <strong>1–2 個數量級</strong>。"
+              "<strong>殘留氫濃度與薄膜密度呈負相關</strong>：H₂O-ALD 沉積溫度由 400°C 降至 50°C 時，[H] 由 ~1 at.% 升至 <strong>13 at.%</strong>，密度由 3.2 降至 <strong>2.7 g/cm³</strong>；O₃-ALD 則維持低氫高密度。",
+              "<strong>Al–OH 終端基解聚 OAl₃ 橋接網路</strong>：共價 Al–OH 將連續之 Al–O–Al / OAl₃ 橋接轉為終端基團，降低網路連通度（connectivity）與跨籠能障。",
+              "<strong>Proton / hydroxyl drag 效應（10–100×）</strong>：AIMD 計算顯示 H 自身遷移能障僅 ~0.91 eV，快速躍遷時協同誘發鄰近多面體重組，使含水膜離子遷移率較無水乾膜提升 <strong>1–2 個數量級</strong>。"
             ],
             en: [
-              "<strong>Higher [H] = looser network:</strong> Lowering H₂O-ALD temp (400°C → 50°C) raises [H] from ~1% to <strong>13 at.%</strong> and drops density from 3.2 to <strong>2.7 g/cm³</strong>; O₃-ALD stays dry and dense.",
-              "<strong>Al–OH acts as molecular scissors:</strong> Cuts rigid Al–O–Al / OAl₃ bridges into terminal Al–OH groups, lowering both rigidity and cage-escape barrier.",
-              "<strong>10–100× proton/hydroxyl drag boost:</strong> Fast H hopping (~0.91 eV) cooperatively drags local coordination rearrangements, boosting mobility by <strong>1–2 orders of magnitude</strong> over dry films."
+              "<strong>Higher [H] lowers network density:</strong> Lowering H₂O-ALD temp (400°C → 50°C) raises [H] from ~1% to <strong>13 at.%</strong> and drops density from 3.2 to <strong>2.7 g/cm³</strong>; O₃-ALD stays dry and dense.",
+              "<strong>Al–OH depolymerizes OAl₃ bridges:</strong> Terminal Al–OH groups cleave rigid Al–O–Al / OAl₃ connectivity, lowering both network rigidity and cage-escape barrier.",
+              "<strong>10–100× proton/hydroxyl drag boost:</strong> Fast H hopping (~0.91 eV) cooperatively triggers local coordination rearrangements, boosting mobility by <strong>1–2 orders of magnitude</strong> over dry films."
             ]
           },
           limits: {
             zh: [
-              "<strong>乾遷 vs. 質子催化的權重未完全釐清（缺口 A3）</strong>：許多早期文獻沒測 [H]，容易把含氫造成的快速遷移誤認成純無水本徵值。",
-              "<strong>退火失水起泡（blistering）</strong>：高 [H] 薄膜在 350–600°C 會劇烈去羥基化（2OH⁻ → H₂O↑ + O²⁻），屬非穩態鬆弛，不能直接套穩態 Fick 擴散。"
+              "<strong>乾式本徵遷移與質子催化權重尚未完全分離（缺口 A3）</strong>：早期文獻多未定量 [H]，易將含氫促遷效應誤歸因於純無水本徵擴散。",
+              "<strong>退火去羥基化（dehydroxylation blistering）</strong>：高 [H] 薄膜於 350–600°C 發生 2OH⁻ → H₂O↑ + O²⁻ 劇烈脫水鬆弛，屬非穩態暫態行為，不可直接套用穩態 Fick 擴散。"
             ],
             en: [
               "<strong>Dry vs. H-catalyzed weight remains open (Gap A3):</strong> Older papers often omitted [H] quantification, conflating H-assisted and dry intrinsic migration.",
@@ -980,11 +980,11 @@
           },
           brief: {
             zh: "實測 t_Al = 0.40–0.43、高場 E_a ≈ 1.0–1.5 eV（不可外推至零場乾膜）",
-            en: "Measured t_Al = 0.40–0.43, high-field E_a ≈ 1.0–1.5 eV (not zero-field dry!)"
+            en: "Measured t_Al = 0.40–0.43, high-field E_a ≈ 1.0–1.5 eV (not zero-field dry)"
           },
           scopeBadge: {
-            zh: "⚠ 僅限 ~10⁷ V/cm 強電場＋含水電解液",
-            en: "⚠ High-Field (~10⁷ V/cm) + Hydrous Electrolyte Only",
+            zh: "限 ~10⁷ V/cm 強電場＋含水電解液",
+            en: "High-Field (~10⁷ V/cm) + Hydrous Electrolyte Only",
             cls: "danger"
           },
           contrastMetric: {
@@ -992,15 +992,15 @@
             en: "t_Al = 0.40–0.43 · High-field E_a ≈ 1.0–1.5 eV"
           },
           contrastWhy: {
-            zh: "靠 10⁷ V/cm 強場指數降障＋電解液水氣才看到室溫雙向同遷，不能當作零場熱退火乾膜數據。",
+            zh: "在 10⁷ V/cm 強電場與含水電解液條件下測得室溫雙向遷移，物理機制不可等效外推至零場乾燥熱退火製程。",
             en: "Driven by 10⁷ V/cm field barrier lowering + aqueous electrolyte; cannot represent zero-field dry thermal annealing."
           },
           defaults: { field: 9, showXe: true },
           method: {
             zh: [
-              "<strong>強電場陽極氧化</strong>：室溫下在水溶液電解液中對純 Al 施加極高電場（<strong>E ≈ 7–10 MV/cm</strong>），長出 100% 純非晶阻障型陽極 a-Al₂O₃。",
-              "<strong>不動 Xe marker 追蹤法</strong>：先在表層植入極薄的惰性 <strong>Xe marker</strong>，繼續氧化後用 <strong>RBS ＋ 截面 TEM</strong> 量出 Xe 最後埋在氧化層的相對深度。",
-              "<strong>直接算出遷移比例</strong>：Xe 外側長出的新膜代表 Al³⁺ 向外走、內側長出的代表 O²⁻/OH⁻ 向內走，直接讀出傳輸數 t<sub>Al</sub>。"
+              "<strong>強電場陽極氧化</strong>：室溫下於水溶液電解液中對純 Al 施加高電場（<strong>E ≈ 7–10 MV/cm</strong>），生長 100% 非晶阻障型陽極 a-Al₂O₃。",
+              "<strong>惰性 Xe marker 深度追蹤法</strong>：於表層植入薄層惰性 <strong>Xe marker</strong>，持續氧化後以 <strong>RBS ＋ 截面 TEM</strong> 測定 Xe 於氧化層內之相對深度位置。",
+              "<strong>傳輸數計算</strong>：Xe 外側新生膜對應 Al³⁺ 向外遷移通量，內側新生膜對應 O²⁻/OH⁻ 向內遷移通量，藉此定量陽離子傳輸數 t<sub>Al</sub>。"
             ],
             en: [
               "<strong>High-field anodizing:</strong> Grows 100% amorphous barrier-type anodic a-Al₂O₃ on Al in aqueous electrolyte under extreme fields (<strong>E ≈ 7–10 MV/cm</strong>).",
@@ -1010,20 +1010,20 @@
           },
           findings: {
             zh: [
-              "<strong>Al³⁺ 與 O²⁻/OH⁻ 同步反向移動</strong>：實測 <strong>t<sub>Al</sub> = 0.40–0.43</strong>、<strong>t<sub>O/OH</sub> = 0.57–0.60</strong>，證實非晶氧化鋁裡不是只有單一離子在動。",
-              "<strong>Pringle cooperative place-exchange（協同位置交換）</strong>：不同於晶體靠孤立空缺跳躍，非晶膜是靠一整串 AlO<sub>x</sub> 多面體在強場下集體「手拉手換位」前進。",
-              "<strong>高場表觀活化能</strong>：被 10⁷ V/cm 強場大幅壓低後，有效 E<sub>a</sub> 約 <strong>1.0–1.5 eV</strong>（Cabrera–Mott 高場傳導律）。"
+              "<strong>Al³⁺ 與 O²⁻/OH⁻ 同步反向遷移</strong>：實測 <strong>t<sub>Al</sub> = 0.40–0.43</strong>、<strong>t<sub>O/OH</sub> = 0.57–0.60</strong>，證實非晶氧化鋁中陽離子與陰離子具有相近之可遷移性。",
+              "<strong>Pringle cooperative place-exchange（協同位置交換）</strong>：相異於晶體孤立空缺躍遷，高場非晶膜透過多面體集體位置交換與同步網路弛豫推進。",
+              "<strong>高場表觀活化能</strong>：在 ~10⁷ V/cm 電場偏壓（Cabrera–Mott 高場傳導律）下，表觀活化能 E<sub>a</sub> 降至 <strong>1.0–1.5 eV</strong>。"
             ],
             en: [
               "<strong>Simultaneous counter-migration:</strong> Measured <strong>t<sub>Al</sub> = 0.40–0.43</strong> and <strong>t<sub>O/OH</sub> = 0.57–0.60</strong> — both cations and anions move simultaneously.",
               "<strong>Pringle cooperative place-exchange:</strong> Transport proceeds via collective polyhedral place-exchange and synchronized network relaxation rather than isolated crystal vacancies.",
-              "<strong>High-field apparent barrier:</strong> Exponentially lowered by ~10⁷ V/cm to <strong>1.0–1.5 eV</strong> (Cabrera–Mott conduction)."
+              "<strong>High-field apparent barrier:</strong> Reduced by ~10⁷ V/cm field bias to <strong>1.0–1.5 eV</strong> (Cabrera–Mott conduction)."
             ]
           },
           limits: {
             zh: [
-              "<strong>【嚴禁直接外推至零場乾膜】</strong>10⁷ V/cm 強電場會對活化能與 t<sub>Al</sub>/t<sub>O</sub> 造成指數扭曲，加上膜內含電解液 OH⁻/H⁺，與半導體零場熱退火乾膜截然不同。",
-              "<strong>正確定位</strong>：它是目前唯一 100% 非晶 Al 自遷移直接實驗鐵證，但只能當「強場含水極限」的下限參考。"
+              "<strong>禁止直接外推至零場乾膜</strong>：10⁷ V/cm 強電場會對活化能與 t<sub>Al</sub>/t<sub>O</sub> 造成指數級偏壓調變，且膜內含電解液 OH⁻/H⁺，與半導體零場熱退火條件截然不同。",
+              "<strong>文獻定位</strong>：為 100% 非晶 Al 自遷移之直接實驗證據，但僅能作為「強場含水條件」之表觀下限參考。"
             ],
             en: [
               "<strong>[Do NOT extrapolate to zero-field dry anneals]</strong> A 10⁷ V/cm field exponentially distorts both E<sub>a</sub> and t<sub>Al</sub>/t<sub>O</sub>, compounded by electrolyte OH⁻/H⁺ incorporation.",
@@ -1067,25 +1067,25 @@
             en: "200–300°C · E_a = 0.4–0.9 eV · 0.2–0.4 nm"
           },
           contrastWhy: {
-            zh: "這是沉積瞬間 TMA 氣體在表面發生的化學換位；一旦被後續沉積埋進體相成 Al–O 鍵，這條低能障通道就會立刻關掉！",
-            en: "Occurs only during deposition via gaseous TMA ligand exchange; once buried into bulk Al–O bonds, this 0.4–0.9 eV path shuts off!"
+            zh: "屬沉積階段 TMA 氣相配基交換反應；一旦經後續沉積埋覆成體相 Al–O 鍵結，此低能障表面反應通道即終止。",
+            en: "Occurs only during deposition via gaseous TMA ligand exchange; once buried into bulk Al–O bonds, this 0.4–0.9 eV path shuts off."
           },
           defaults: { cycle: "active" },
           method: {
             zh: [
-              "<strong>表面反應 DFT 計算</strong>：在 High-k 表面羥基／氧端點上模擬三甲基鋁 <strong>TMA [Al(CH₃)₃]</strong> 吸附、脫甲基（CH₄↑）與金屬配基交換（CLE / PLE）的過渡態能障。",
-              "<strong>為什麼要獨立拆出來看？</strong>：很多實驗在 300°C 剛鍍完膜就看到介面混了 0.2–0.4 nm，如果不把它獨立標示，很容易誤以為「300°C 就會快速體擴散」！"
+              "<strong>表面反應 DFT 計算</strong>：於 High-k 表面羥基／氧端點模擬三甲基鋁 <strong>TMA [Al(CH₃)₃]</strong> 吸附、脫甲烷（CH₄↑）與陽離子／質子配基交換（CLE / PLE）之過渡態能障。",
+              "<strong>獨立拆解之必要性</strong>：在 300°C 沉積態即常觀測到 0.2–0.4 nm 介面混合層；將其與體相擴散分離，可避免將沉積期表面反應誤判為低溫快速體擴散。"
             ],
             en: [
               "<strong>Surface-reaction DFT:</strong> Computes transition states for trimethylaluminum (<strong>TMA, Al(CH₃)₃</strong>) adsorption, CH₄ elimination, and cation/proton ligand exchange (CLE/PLE) on High-k surfaces.",
-              "<strong>Why isolate this model:</strong> Prevents mistaking an as-deposited 0.2–0.4 nm chemical reaction layer at 300°C for ultra-fast low-T bulk diffusion!"
+              "<strong>Why isolate this model:</strong> Prevents mistaking an as-deposited 0.2–0.4 nm chemical reaction layer at 300°C for ultra-fast low-T bulk diffusion."
             ]
           },
           findings: {
             zh: [
-              "<strong>極低化學反應能障（0.4–0.9 eV）</strong>：TMA 強親氧性讓 Al 在 <strong>200–300°C</strong> 的前 1–5 個 ALD 循環就能直接把表層金屬換位。",
-              "<strong>自限 0.2–0.4 nm 初始混層</strong>：反應只發生在接觸氣體的最頂部 1–2 原子層，形成零熱擴散的化學基線。",
-              "<strong>埋覆後即刻關閉</strong>：一旦被上面新長的 a-Al₂O₃ 蓋住變成體相 Al–O 鍵，0.4–0.9 eV 通道就徹底關閉，後續退火請看另一頁 High-k 體相模型。"
+              "<strong>低反應能障（0.4–0.9 eV）</strong>：TMA 高親氧性使 Al³⁺ 在 <strong>200–300°C</strong> 之前 1–5 個 ALD 循環內即完成表層陽離子交換。",
+              "<strong>自限型 0.2–0.4 nm 初始混層</strong>：反應嚴格受限於暴露於氣相前驅物之最表層 1–2 原子層，不具熱擴散深度演化。",
+              "<strong>埋覆後即刻關閉</strong>：經後續成長之體相 a-Al₂O₃ 覆蓋並轉為飽和 Al–O 鍵結後，0.4–0.9 eV 表面交換通道即終止，後續熱退火改由體相多面體遷移機制主導。"
             ],
             en: [
               "<strong>Ultra-low reaction barrier (0.4–0.9 eV):</strong> Strong Al oxophilicity swaps Al into the top monolayer at <strong>200–300°C</strong> within cycles 1–5.",
@@ -1123,32 +1123,32 @@
             en: "MEIS+NRP+LEIS (HfO₂) + Amorphous/V_O DFT + MD/DFT (ZrO₂)"
           },
           title: {
-            zh: "High-k 軟籠比較 (a-HfO₂ vs. a-ZrO₂)：HfO₇/ZrO₇ 降配位成 MO₆ ＋ 鞍點 V_O 通道",
+            zh: "High-k 軟籠比較（a-HfO₂ vs. a-ZrO₂）：MO₇ → MO₆ 配位降階與鞍點 V_O 通道",
             en: "High-k Soft-Cage Comparison (a-HfO₂ vs. a-ZrO₂): MO₇ → MO₆ Reduction + Saddle V_O Channel"
           },
           brief: {
-            zh: "HfO₇/ZrO₇ 實缺 1 氧降成 MO₆（近 AlO₆ 尺度）並於鞍點開出 V_O 通道；Zr–O 略軟 ~0.1–0.3 eV",
-            en: "MO₇ drops to MO₆ (near AlO₆ scale) opening a saddle V_O channel; ZrO₂ ~0.1–0.3 eV lower barrier"
+            zh: "HfO₇/ZrO₇ 失氧降階為 MO₆ 減緩空間擁擠並於鞍點開啟 V_O 通道；Zr–O 鍵較弱，能障低 ~0.1–0.3 eV",
+            en: "MO₇ → MO₆ reduces steric crowding and opens a saddle V_O channel; ZrO₂ ~0.1–0.3 eV lower barrier"
           },
           scopeBadge: {
-            zh: "⚠ Miotti 未做 XRD/TEM 驗結晶 · 絕非晶態 3.28 eV",
-            en: "⚠ Miotti Lacked XRD/TEM Check · NOT Crystal 3.28 eV",
+            zh: "Miotti 未做 XRD/TEM 驗結晶 · 非晶態非 3.28 eV",
+            en: "Miotti Lacked XRD/TEM Check · NOT Crystal 3.28 eV",
             cls: "warn"
           },
           contrastMetric: {
-            zh: "a-HfO₂ 1.5–2.6 eV vs. a-ZrO₂ 1.3–2.4 eV (O-poor 更低)",
+            zh: "a-HfO₂ 1.5–2.6 eV vs. a-ZrO₂ 1.3–2.4 eV（O-poor 更低）",
             en: "a-HfO₂ 1.5–2.6 eV vs. a-ZrO₂ 1.3–2.4 eV (lower in O-poor)"
           },
           contrastWhy: {
-            zh: "與 Shong (2013) 表面反應不同，埋入體相後 400–600°C 介面銳利；Al 跨籠需把鄰近 HfO₇/ZrO₇ 降成 MO₆ 並靠 V_O 在鞍點開道。",
+            zh: "相異於 Shong (2013) 表面反應，埋入體相後 400–600°C 介面仍維持銳利；Al 跨籠遷移仰賴鄰近 MO₇ 降階為 MO₆ 並由 V_O 於鞍點開通空間。",
             en: "Unlike Shong's surface reaction, buried Al stays sharp at 400–600°C; bulk hops rely on MO₇→MO₆ coordination drop and a saddle V_O doorway."
           },
           defaults: { hk: "Hf", atm: "poor", temp: 550 },
           method: {
             zh: [
-              "<strong>三聯離子束法（Miotti 2007，a-HfO₂）</strong>：針對 Al₂O₃ (2.0 nm) / HfO₂ (2.5 nm) / Si 做 400–1025°C RTA，用 <strong>MEIS</strong> 看 Hf、<strong>²⁷Al(p,γ)²⁸Si NRP</strong> 精準看 Al 深度（避開 SIMS 假象）、<strong>LEIS</strong> 看最表層。",
-              "<strong>混合 MD / DFT-MD（Chagarov &amp; Kummel 2009，a-ZrO₂）</strong>：700–1100 K 模擬非晶 Al₂O₃ / ZrO₂ 介面，追蹤兩側多面體變形阻力與配位演化。",
-              "<strong>缺氧協同 DFT（Clima / Broqvist / Foster）</strong>：計算非晶寬能障分布，並檢驗氧空缺 V<sub>O</sub> 如何把高配位 <strong>HfO₇ / ZrO₇ 降為 HfO₆ / ZrO₆</strong> 以敞開鞍點通道。"
+              "<strong>三聯離子束深度剖析（Miotti 2007，a-HfO₂）</strong>：針對 Al₂O₃ (2.0 nm) / HfO₂ (2.5 nm) / Si 進行 400–1025°C RTA，結合 <strong>MEIS</strong>（解析 Hf）、<strong>²⁷Al(p,γ)²⁸Si NRP</strong>（無 SIMS 基體效應之 Al 深度剖面）與 <strong>LEIS</strong>（最表層成分）。",
+              "<strong>混合 MD / DFT-MD（Chagarov &amp; Kummel 2009，a-ZrO₂）</strong>：於 700–1100 K 模擬非晶 Al₂O₃ / ZrO₂ 介面，量化兩側多面體變形阻力與配位演化。",
+              "<strong>缺氧協同 DFT（Clima / Broqvist / Foster）</strong>：計算非晶能障寬分布，並解析氧空缺 V<sub>O</sub> 如何將高配位 <strong>HfO₇ / ZrO₇ 降階為 HfO₆ / ZrO₆</strong> 以開啟鞍點通道。"
             ],
             en: [
               "<strong>Triple ion-beam profiling (Miotti 2007, a-HfO₂):</strong> 400–1025°C RTA on Al₂O₃(2.0 nm)/HfO₂(2.5 nm)/Si using <strong>MEIS</strong> (Hf), <strong>²⁷Al(p,γ)²⁸Si NRP</strong> (artifact-free Al depth), and <strong>LEIS</strong> (top surface).",
@@ -1158,20 +1158,20 @@
           },
           findings: {
             zh: [
-              "<strong>為什麼需要把 HfO₇/ZrO₇ 降配位成 HfO₆/ZrO₆？</strong>：宿主非晶 High-k 原本是擁擠的 7–8 配位籠；在 O-poor 下拿掉 1 顆頂點氧，宿主降為 <strong>MO₆（配位尺度貼近 AlO₆！）</strong>，攔在 Al 正前方的鞍點氧 O₃ 順勢跳入缺口，直接於鞍點開出一條<strong>真實空心 V<sub>O</sub> 通道</strong>讓 Al 順暢滑過！",
-              "<strong>a-HfO₂ vs. a-ZrO₂ 能障直觀對比</strong>：兩者結構高度鏡像，但 <strong>Zr–O 鍵解離能比 Hf–O 低 5–10%</strong>，籠壁更軟，因此 a-ZrO₂ 的純非晶跨籠 barrier 整體比 a-HfO₂ 低約 <strong>0.1–0.3 eV</strong>（見下方 Energy Landscape）。",
-              "<strong>重要防呆：絕非 3.28 eV！</strong>：純非晶 High-k 能障寬分布於 <strong>1.3–2.6 eV</strong>（隨 O-poor / O-rich 與 H/OH 調變）；文獻常引用的 CI-NEB <strong>3.28 eV 是緻密「晶態」HfO₂</strong>，不可套用到非晶！"
+              "<strong>MO₇/ZrO₇ 降配位為 MO₆ 與鞍點 V_O 通道機制</strong>：非晶 High-k 原由擁擠之 7–8 配位籠構成；在 O-poor 條件下移除頂點氧使宿主降為配位未飽和之 <strong>MO₆</strong>，減緩局域空間位阻並促使鞍點氧 O₃ 躍遷補位，進而在 Al 前方開啟低阻礙 <strong>saddle V_O 通道</strong>。",
+              "<strong>a-HfO₂ vs. a-ZrO₂ 能障差異</strong>：兩者多面體結構高度相似，但 <strong>Zr–O 鍵解離能較 Hf–O 低 5–10%</strong>，籠壁剛性較低，使 a-ZrO₂ 非晶跨籠能障較 a-HfO₂ 低約 <strong>0.1–0.3 eV</strong>（見右方 Energy Landscape）。",
+              "<strong>晶態與非晶態能障界定</strong>：純非晶 High-k 能障分布於 <strong>1.3–2.6 eV</strong>（受氧化學勢與 H/OH 調變）；文獻常引用之 CI-NEB <strong>3.28 eV 係緻密「晶態」HfO₂ 數值</strong>，不可混用於非晶態模型。"
             ],
             en: [
               "<strong>Why HfO₇/ZrO₇ drops to HfO₆/ZrO₆ during migration:</strong> Amorphous High-k starts as crowded 7–8-coord cages; removing 1 vertex O drops the host to <strong>MO₆ (matching AlO₆ scale!)</strong>, allowing blocking saddle O₃ to hop in and open a <strong>hollow V<sub>O</sub> channel</strong> right ahead of Al!",
-              "<strong>a-HfO₂ vs. a-ZrO₂ barrier comparison:</strong> Structurally mirrored, but <strong>Zr–O bonds are 5–10% weaker than Hf–O</strong>, softening the cage wall and lowering amorphous barriers by <strong>~0.1–0.3 eV</strong> (see Energy Landscape below).",
-              "<strong>Critical guardrail — NOT 3.28 eV!</strong> Pure amorphous barriers span <strong>1.3–2.6 eV</strong>; the often-quoted CI-NEB <strong>3.28 eV is dense CRYSTALLINE HfO₂</strong>!"
+              "<strong>a-HfO₂ vs. a-ZrO₂ barrier comparison:</strong> Structurally mirrored, but <strong>Zr–O bonds are 5–10% weaker than Hf–O</strong>, softening the cage wall and lowering amorphous barriers by <strong>~0.1–0.3 eV</strong> (see Energy Landscape).",
+              "<strong>Amorphous vs. crystalline distinction:</strong> Pure amorphous barriers span <strong>1.3–2.6 eV</strong>; the often-quoted CI-NEB <strong>3.28 eV applies strictly to dense CRYSTALLINE HfO₂</strong>."
             ]
           },
           limits: {
             zh: [
-              "<strong>【結晶檢疫警語】Miotti (2007) 未驗結晶性</strong>：原文只做 MEIS+NRP+LEIS，<strong>沒做 XRD 或 TEM</strong>，850–1025°C 數據只能當熱預算參考，不能當 0% 結晶純非晶鐵證。",
-              "<strong>a-ZrO₂ 結晶視窗更窄</strong>：純塊材 T<sub>c</sub> 僅 <strong>300–400°C</strong>（HfO₂ 約 450–550°C），維持 0% 結晶須靠 &lt;1.5–2 nm 超薄限域或富 Al 混層（且獨立純非晶 ZrO₂ 實測 D*(T) 仍空白）。"
+              "<strong>結晶性檢疫限制（Miotti 2007）</strong>：原文僅執行 MEIS+NRP+LEIS，<strong>未進行 XRD 或 TEM 結晶性驗證</strong>；850–1025°C 數據僅可作為熱預算參考，不得作為 0% 結晶純非晶之實證。",
+              "<strong>a-ZrO₂ 非晶穩定視窗較窄</strong>：純塊材 T<sub>c</sub> 僅 <strong>300–400°C</strong>（HfO₂ 約 450–550°C）；維持 0% 結晶需仰賴 &lt;1.5–2 nm 超薄限域或富 Al 混層（純非晶 ZrO₂ 本徵 D*(T) 實測仍空白）。"
             ],
             en: [
               "<strong>[Crystallinity Quarantine] Miotti (2007) ran NO XRD/TEM:</strong> 850–1025°C data serve as thermal-budget reference only, not verified 0%-crystalline proof.",
@@ -1348,15 +1348,15 @@
             en: "ToF-SIMS (Alkali-Free Dry) vs. ²⁶Al Tracer (Trace Na⁺/OH) · 1000°C Contrast"
           },
           title: {
-            zh: "同溫 1000°C 差 4–5 個數量級：Löper (60 s ≤ 2.2 Å) vs. Frischat (明確觀察到移動)",
-            en: "4–5 Orders Gap at 1000°C: Löper (≤2.2 Å in 60 s) vs. Frischat (Clear Migration)"
+            zh: "同溫 1000°C 差 4–5 個數量級：Löper (60 s ≤ 2.2 Å) vs. Frischat (明確遷移動力學)",
+            en: "4–5 Orders Gap at 1000°C: Löper (≤2.2 Å in 60 s) vs. Frischat (Measurable Migration)"
           },
           brief: {
-            zh: "無鹼乾膜 1000°C 60 s 移動不超過 2.2 Å；微量 Na⁺/H⁺ 補償解鎖後移動達 ~34.6 nm！",
-            en: "Alkali-free moves ≤2.2 Å (1000°C, 60 s); trace Na⁺/H⁺ unlocks ~34.6 nm migration!"
+            zh: "無鹼乾膜 1000°C 60 s 位移 ≤ 2.2 Å；微量 Na⁺/H⁺ 電價補償解鎖後擴散達 ~34.6 nm",
+            en: "Alkali-free moves ≤2.2 Å (1000°C, 60 s); trace Na⁺/H⁺ compensation unlocks ~34.6 nm migration"
           },
           scopeBadge: {
-            zh: "100% 純非晶雙基準 · 4–5 數量級落差真相",
+            zh: "100% 純非晶雙基準 · 4–5 數量級落差解析",
             en: "100% Pure Amorphous Dual Benchmark · 4–5 Orders Contrast",
             cls: "emp"
           },
@@ -1365,8 +1365,8 @@
             en: "1000°C 60 s: Löper ≤ 2.2 Å vs. Frischat ~34.6 nm"
           },
           contrastWhy: {
-            zh: "兩篇皆為 100% 純非晶 a-SiO₂，卻因「有無微量 Na⁺/H⁺ 補償 [AlO₄]⁻」而決定是否撞上 BVS=2.50 tricluster 死鎖！",
-            en: "Both are 100% amorphous a-SiO₂, yet trace Na⁺/H⁺ compensation of [AlO₄]⁻ decides whether Al hits the BVS=2.50 tricluster deadlock!"
+            zh: "兩篇皆為 100% 純非晶 a-SiO₂，卻因是否具備微量 Na⁺/H⁺ 補償 [AlO₄]⁻，決定 Al³⁺ 是否遭遇 BVS = 2.50 tricluster 過鍵受阻。",
+            en: "Both are 100% amorphous a-SiO₂, yet trace Na⁺/H⁺ compensation of [AlO₄]⁻ decides whether Al hits the BVS=2.50 tricluster barrier."
           },
           defaults: { studyCase: "loper", comp: "h", temp: 1000, secs: 60 },
           method: {
@@ -1383,24 +1383,24 @@
           },
           findings: {
             zh: [
-              "<strong>驚人對比（1000°C, 60 s）</strong>：Löper 無鹼乾膜移動 <strong>≤ 2.2 Å（小於一個化學鍵長！）</strong>；Frischat 商用石英玻璃則明確移動約 <strong>34.6 nm（~346 Å）</strong>，擴散係數 D 相差高達 <strong>4–5 個數量級</strong>！",
-              "<strong>為何 Löper 幾乎凍死？</strong>：較大的 Al³⁺ 進入小籠 SiO₄（r_Al/r_Si = 1.50），沒有 Na⁺/H⁺ 幫忙中和 [AlO₄]⁻ 負電，被迫形成過鍵 <strong>tricluster O(AlO₄)₂(SiO₄)（BVS = 2.50!）</strong>，加上 4.5 eV 剛性 Si–O 鍵與 6 元環壁釘扎。",
-              "<strong>為何 Frischat 能觀察到移動？</strong>：Infrasil 內微量 <strong>Na⁺ 或 H⁺</strong> 緊鄰 [AlO₄]⁻ 完成電價補償（形成電中性 <strong>Si–O(H)–Al Brønsted acid site</strong>，BVS 回到 <strong>≈ 2.00</strong>），直接繞開 tricluster 死鎖！同時測得 <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong>、E<sub>a</sub> ≈ 3.1–4.7 eV。"
+              "<strong>實測對比（1000°C, 60 s）</strong>：Löper 無鹼乾膜位移 <strong>≤ 2.2 Å（小於單一化學鍵長）</strong>；Frischat 商用石英玻璃則明確擴散約 <strong>34.6 nm（~346 Å）</strong>，擴散係數 D 相差 <strong>4–5 個數量級</strong>。",
+              "<strong>無鹼乾膜受阻機制（Löper 2018）</strong>：較大離子半徑之 Al³⁺ 進入緊密 SiO₄ 網路（r_Al/r_Si = 1.50），缺乏 Na⁺/H⁺ 中和 [AlO₄]⁻ 負電，被迫形成過鍵 <strong>tricluster O(AlO₄)₂(SiO₄)（BVS = 2.50）</strong>，疊加 4.5 eV 剛性 Si–O 鍵結與 6 元環壁釘扎效應。",
+              "<strong>電價補償解鎖機制（Frischat 1969）</strong>：Infrasil 內微量 <strong>Na⁺ 或 H⁺</strong> 緊鄰 [AlO₄]⁻ 完成局域電價補償（形成電中性 <strong>Si–O(H)–Al Brønsted acid site</strong>，BVS 回復 <strong>≈ 2.00</strong>），免除過鍵 tricluster 受阻，實測測得 <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong>、E<sub>a</sub> ≈ 3.1–4.7 eV。"
             ],
             en: [
-              "<strong>Stark 1000°C, 60 s contrast:</strong> Löper's alkali-free dry SiO₂ moves <strong>≤ 2.2 Å (less than one bond length!)</strong>, whereas Frischat's Infrasil clearly moves <strong>~34.6 nm (~346 Å)</strong> — a <strong>4–5 order-of-magnitude gap in D</strong>!",
-              "<strong>Why Löper stays frozen:</strong> Large Al³⁺ in tight SiO₄ (r_Al/r_Si = 1.50) lacks Na⁺/H⁺ to balance [AlO₄]⁻, forcing over-bonded <strong>tricluster O(AlO₄)₂(SiO₄) (BVS = 2.50!)</strong> plus 4.5 eV Si–O wall pinning.",
-              "<strong>Why Frischat observes migration:</strong> Trace <strong>Na⁺ or H⁺</strong> neutralizes [AlO₄]⁻ (forming neutral <strong>Si–O(H)–Al Brønsted acid sites</strong>, BVS <strong>≈ 2.00</strong>), bypassing tricluster deadlock! Also confirms <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong> (E<sub>a</sub> ≈ 3.1–4.7 eV)."
+              "<strong>1000°C, 60 s contrast:</strong> Löper's alkali-free dry SiO₂ shifts <strong>≤ 2.2 Å (less than one bond length)</strong>, whereas Frischat's Infrasil diffuses <strong>~34.6 nm (~346 Å)</strong> — a <strong>4–5 order-of-magnitude gap in D</strong>.",
+              "<strong>Why Löper stays immobilized:</strong> Larger Al³⁺ in tight SiO₄ (r_Al/r_Si = 1.50) lacks Na⁺/H⁺ to balance [AlO₄]⁻, forcing over-bonded <strong>tricluster O(AlO₄)₂(SiO₄) (BVS = 2.50)</strong> plus 4.5 eV Si–O wall pinning.",
+              "<strong>Why Frischat observes migration:</strong> Trace <strong>Na⁺ or H⁺</strong> neutralizes [AlO₄]⁻ (forming neutral <strong>Si–O(H)–Al Brønsted acid sites</strong>, BVS <strong>≈ 2.00</strong>), bypassing tricluster over-bonding and confirming <strong>D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub></strong> (E<sub>a</sub> ≈ 3.1–4.7 eV)."
             ]
           },
           limits: {
             zh: [
-              "<strong>半導體製程啟示</strong>：超純無鹼熱氧化 IL SiO₂ 應參考 <strong>Löper (2018)</strong>；但若製程採用含氫 <strong>H₂O-ALD</strong> 或存在 ppm 級水氣／鹼污染，行為會瞬間滑向 <strong>Frischat (1969)</strong> 模式！",
-              "<strong>釐清文獻 0.73–0.9 eV 低值</strong>：那是局部空腔短跳、H 擴散（Simon 2014）或 250°C 表面 TMA ALE 化學反應，絕非乾燥巨觀體擴散。"
+              "<strong>半導體製程對應</strong>：超純無鹼熱氧化 IL SiO₂ 應依循 <strong>Löper (2018)</strong> 基準；若製程含氫 <strong>H₂O-ALD</strong> 或存在 ppm 級水氣／鹼金屬雜質，擴散動力學將轉向 <strong>Frischat (1969)</strong> 模式。",
+              "<strong>文獻 0.73–0.9 eV 低值釐清</strong>：該類低能障對應局域空腔短跳、H 擴散（Simon 2014）或 250°C 表面 TMA ALE 化學反應，非乾燥體相熱擴散。"
             ],
             en: [
-              "<strong>Semiconductor takeaway:</strong> Ultra-pure alkali-free thermal IL SiO₂ follows <strong>Löper (2018)</strong>, whereas H-bearing <strong>H₂O-ALD</strong> or trace alkali contamination flips rapidly toward the <strong>Frischat (1969)</strong> regime!",
-              "<strong>Clarifying 0.73–0.9 eV values:</strong> Those correspond to local cavity hops, H diffusion (Simon 2014), or surface TMA ALE chemistry — not dry macroscopic diffusion."
+              "<strong>Semiconductor relevance:</strong> Ultra-pure alkali-free thermal IL SiO₂ follows <strong>Löper (2018)</strong>, whereas H-bearing <strong>H₂O-ALD</strong> or trace alkali impurities shift transport toward the <strong>Frischat (1969)</strong> regime.",
+              "<strong>Clarifying 0.73–0.9 eV values:</strong> Those correspond to local cavity hops, H diffusion (Simon 2014), or surface TMA ALE chemistry — not dry macroscopic bulk diffusion."
             ]
           }
         },
@@ -1427,7 +1427,7 @@
             en: "3-Regime Strong Acid-Base Engine: Al vs. La Mobility Across La-rich / 1:1 / Al-rich"
           },
           brief: {
-            zh: "ΔH = -34.8 kJ/mol cat；La-rich 稀 Al 最快 → 1:1 自限 → Al-rich 受限於 OAl₃ 拆解",
+            zh: "ΔH = -34.8 kJ/mol cat；La-rich 稀 Al 遷移最快 → 1:1 自限 → Al-rich 受限於 OAl₃ 拆解",
             en: "ΔH = -34.8 kJ/mol cat; fastest in La-rich dilute Al → 1:1 self-limit → Al-rich OAl₃ bottleneck"
           },
           scopeBadge: {
@@ -1458,20 +1458,20 @@
           },
           findings: {
             zh: [
-              "<strong>區間 1：La-rich / Al-poor（富 La 稀 Al 區）— Al 極快！</strong>：強鹼 La³⁺（ΔH = -34.8 kJ/mol cat, Δz = 0）徹底殲滅 OAl₃，孤立的 <strong>AlO₄/AlO₅</strong> 在極柔軟 LaO₇₋₉ 離子海中高速躍遷，<strong>D*<sub>Al</sub> 顯著大於 D*<sub>La</sub></strong>。",
-              "<strong>區間 2：1:1 a-LaAlO₃（等比例混層）— 雙雙自限變慢</strong>：Al 與 La 開始形成交聯網路並出現局部 <strong>AlO₆</strong>，空間變緊湊，Al 與 La 遷移速率同步下降（FPMD 中 Al 仍略快於 9–12 配位 La）。",
-              "<strong>區間 3：La-poor / Al-rich（貧 La 富 Al 側）— OAl₃ 拆解瓶頸</strong>：仍由剛性 a-Al₂O₃ 的 OAl₃ 骨架主導，Al 被網格鎖住、大體積 La³⁺ 更難硬擠進去，必須靠強鹼 La³⁺ 在邊界逐層「化學解聚 OAl₃」才能推進！"
+              "<strong>區間 1：La-rich / Al-poor（富 La 稀 Al 區）— Al 遷移最快</strong>：強鹼性 La₂O₃ 驅動酸鹼中和放熱（ΔH = -34.8 kJ/mol cat, Δz = 0）有效解聚 OAl₃，孤立之 <strong>AlO₄/AlO₅</strong> 於柔軟 LaO₇₋₉ 離子基質中快速躍遷，<strong>D*<sub>Al</sub> 顯著大於 D*<sub>La</sub></strong>。",
+              "<strong>區間 2：1:1 a-LaAlO₃（等比例混層）— 網路交聯自限</strong>：Al 與 La 形成交聯網路並出現局部 <strong>AlO₆</strong>，自由體積縮減，雙陽離子遷移速率同步下降（FPMD 中 Al 仍略快於 9–12 配位 La）。",
+              "<strong>區間 3：La-poor / Al-rich（貧 La 富 Al 側）— OAl₃ 解聚瓶頸</strong>：仍由剛性 a-Al₂O₃ 之 OAl₃ 骨架主導，Al 受網路約束且大體積 La³⁺ 滲入阻力高，須由 La³⁺ 於介面逐層解聚 OAl₃ 方能推進。"
             ],
             en: [
-              "<strong>Regime 1 — La-rich / Al-poor (Fastest Al!):</strong> Strongly basic La³⁺ (ΔH = -34.8 kJ/mol cat, Δz = 0) annihilates OAl₃; isolated <strong>AlO₄/AlO₅</strong> units hop rapidly through the soft LaO₇₋₉ sea (<strong>D*<sub>Al</sub> ≫ D*<sub>La</sub></strong>).",
+              "<strong>Regime 1 — La-rich / Al-poor (Fastest Al):</strong> Strongly basic La₂O₃ drives exothermic acid-base reaction (ΔH = -34.8 kJ/mol cat, Δz = 0) to depolymerize OAl₃; isolated <strong>AlO₄/AlO₅</strong> units hop rapidly through the soft LaO₇₋₉ matrix (<strong>D*<sub>Al</sub> ≫ D*<sub>La</sub></strong>).",
               "<strong>Regime 2 — 1:1 a-LaAlO₃ (Self-Limiting):</strong> Cross-linking and rising local <strong>AlO₆</strong> tighten the network, slowing both Al and La (Al remains slightly faster than 9–12-coord La in FPMD).",
-              "<strong>Regime 3 — La-poor / Al-rich (OAl₃ Bottleneck):</strong> Rigid a-Al₂O₃ OAl₃ backbone locks Al and blocks bulky La³⁺; progress is gated by interfacial La³⁺ chemically depolymerizing OAl₃."
+              "<strong>Regime 3 — La-poor / Al-rich (OAl₃ Bottleneck):</strong> Rigid a-Al₂O₃ OAl₃ backbone locks Al and impedes bulky La³⁺; progress is gated by interfacial La³⁺ chemically depolymerizing OAl₃."
             ]
           },
           limits: {
             zh: [
-              "<strong>無水雙層 Kirkendall 方向仍缺直接實測（缺口 A5）</strong>：D*<sub>Al</sub> &gt; D*<sub>La</sub> 目前主要來自 VASP FPMD，尚無 UHV 無水 Xe 標記雙層實驗直接分離 Al 滲入 vs. La 湧入比值。",
-              "<strong>嚴防吸濕變質</strong>：La₂O₃ 極易吸水變成 La(OH)₃，實驗若暴露空氣會把「羥基化高速互混」誤當成無水本徵速率。"
+              "<strong>無水雙層 Kirkendall 通量尚缺直接實測（缺口 A5）</strong>：D*<sub>Al</sub> &gt; D*<sub>La</sub> 目前主要依據 VASP FPMD，尚無 UHV 無水 Xe 標記雙層實驗直接分離 Al 滲入與 La 湧入比值；且 ΔH = -34.8 kJ/mol cat 係晶態鈣鈦礦量熱基準。",
+              "<strong>吸濕水化風險</strong>：La₂O₃ 極易吸濕生成 La(OH)₃，實驗暴露於空氣將使羥基化互混干擾無水本徵速率量測。"
             ],
             en: [
               "<strong>Anhydrous Kirkendall gap (Gap A5):</strong> D*<sub>Al</sub> &gt; D*<sub>La</sub> comes from VASP FPMD; no UHV anhydrous Xe-marker bilayer test has yet separated Al-in vs. La-in fluxes.",
@@ -1631,9 +1631,9 @@
             '<div class="param-box">' +
               '<div class="param-head"><span>' + (en ? "Select Bulk Migration Mechanism View" : "切換體擴散基礎機制視角（1 → 5）") + '</span></div>' +
               '<div class="seg-group" style="display:grid;grid-template-columns:1fr;gap:6px;">' +
-                '<button type="button" class="seg-btn tone-emerald' + (mk === "vm" ? " is-active" : "") + '" data-param-str="mech" data-val="vm">' + (en ? "1. Metal Vacancy V_M (Coordinated ✓)" : "1. 金屬空缺 V_M（配位與電性匹配 ✓）") + '</button>' +
-                '<button type="button" class="seg-btn tone-cyan' + (mk === "mi" ? " is-active" : "") + '" data-param-str="mech" data-val="mi">' + (en ? "2. Interstitial / Kick-Out M_i (Coordinated ✓)" : "2. 間隙 / 擠出 M_i（配位與電性匹配 ✓）") + '</button>' +
-                '<button type="button" class="seg-btn tone-coral' + (mk === "vo_ban" ? " is-active" : "") + '" data-param-str="mech" data-val="vo_ban">' + (en ? "3. Direct V_O Site (Electrostatic Repulsion ✗)" : "3. 直接走氧空缺 V_O（靜電與配位互斥 ✗）") + '</button>' +
+                '<button type="button" class="seg-btn tone-emerald' + (mk === "vm" ? " is-active" : "") + '" data-param-str="mech" data-val="vm">' + (en ? "1. Metal Vacancy V_M (Coordinated)" : "1. 金屬空缺 V_M（配位與電性匹配）") + '</button>' +
+                '<button type="button" class="seg-btn tone-cyan' + (mk === "mi" ? " is-active" : "") + '" data-param-str="mech" data-val="mi">' + (en ? "2. Interstitial / Kick-Out M_i (Coordinated)" : "2. 間隙 / 擠出 M_i（配位與電性匹配）") + '</button>' +
+                '<button type="button" class="seg-btn tone-coral' + (mk === "vo_ban" ? " is-active" : "") + '" data-param-str="mech" data-val="vo_ban">' + (en ? "3. Direct V_O Site (Electrostatic Repulsion)" : "3. 直接走氧空缺 V_O（靜電與配位互斥）") + '</button>' +
                 '<button type="button" class="seg-btn tone-violet' + (mk === "crr" ? " is-active" : "") + '" data-param-str="mech" data-val="crr">' + (en ? "4. CRR: Ionic vs. Covalent Spectrum" : "4. 協同重排 CRR（離子 vs. 共價光譜）") + '</button>' +
                 '<button type="button" class="seg-btn tone-amber' + (mk === "disorder" ? " is-active" : "") + '" data-param-str="mech" data-val="disorder">' + (en ? "5. Structural Disorder (Order–Disorder & V_O Assist)" : "5. 無序度（Order–Disorder 與 V_O 輔助）") + '</button>' +
               '</div>' +
@@ -1760,7 +1760,7 @@
               '<div class="param-head"><span>' + (en ? "ALD Deposition Stage (250°C)" : "TMA ALD 沉積階段（250°C）") + '</span></div>' +
               '<div class="seg-group">' +
                 '<button type="button" class="seg-btn tone-emerald' + (p.cycle === "active" ? " is-active" : "") + '" data-param-str="cycle" data-val="active">' + (en ? "Cycles 1–5<br><span style='font-size:9.8px;opacity:0.8'>CLE/PLE 0.4–0.9 eV</span>" : "第 1–5 循環<br><span style='font-size:9.8px;opacity:0.8'>CLE/PLE 0.4–0.9 eV</span>") + '</button>' +
-                '<button type="button" class="seg-btn tone-amber' + (p.cycle === "buried" ? " is-active" : "") + '" data-param-str="cycle" data-val="buried">' + (en ? "Buried (>5 cyc)<br><span style='font-size:9.8px;opacity:0.8'>Al–O Pinned</span>" : "埋覆後 (>5 循環)<br><span style='font-size:9.8px;opacity:0.8'>體相 Al–O 釘死</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-amber' + (p.cycle === "buried" ? " is-active" : "") + '" data-param-str="cycle" data-val="buried">' + (en ? "Buried (>5 cyc)<br><span style='font-size:9.8px;opacity:0.8'>Al–O Pinned</span>" : "埋覆後 (>5 循環)<br><span style='font-size:9.8px;opacity:0.8'>體相 Al–O 鍵結飽和</span>") + '</button>' +
               '</div>' +
             '</div>';
         } else if (id === "hk_hfo2_zro2") {
@@ -1776,7 +1776,7 @@
             '<div class="param-box">' +
               '<div class="param-head"><span>' + (en ? "Atmosphere (MO₇ → MO₆ + V_O)" : "退火氣氛（MO₇→MO₆ 降配位開道）") + '</span></div>' +
               '<div class="seg-group">' +
-                '<button type="button" class="seg-btn tone-amber' + (p.atm === "poor" ? " is-active" : "") + '" data-param-str="atm" data-val="poor">' + (en ? ("O-poor<br><span style='font-size:9.8px;opacity:0.8'>" + sym + "O₇→" + sym + "O₆ + V_O</span>") : ("O-poor 缺氧<br><span style='font-size:9.8px;opacity:0.8'>" + sym + "O₇→" + sym + "O₆ 開通道</span>")) + '</button>' +
+                '<button type="button" class="seg-btn tone-amber' + (p.atm === "poor" ? " is-active" : "") + '" data-param-str="atm" data-val="poor">' + (en ? ("O-poor<br><span style='font-size:9.8px;opacity:0.8'>" + sym + "O₇→" + sym + "O₆ + V_O</span>") : ("O-poor 缺氧<br><span style='font-size:9.8px;opacity:0.8'>" + sym + "O₇→" + sym + "O₆ + V_O</span>")) + '</button>' +
                 '<button type="button" class="seg-btn' + (p.atm === "rich" ? " is-active" : "") + '" data-param-str="atm" data-val="rich">' + (en ? ("O-rich<br><span style='font-size:9.8px;opacity:0.8'>Intact " + sym + "O₇</span>") : ("O-rich 富氧<br><span style='font-size:9.8px;opacity:0.8'>完整 " + sym + "O₇ 籠</span>")) + '</button>' +
               '</div>' +
             '</div>' +
@@ -1789,7 +1789,7 @@
             '<div class="param-box">' +
               '<div class="param-head"><span>' + (en ? "Composition Regime (3 Zones)" : "三組 La:Al 組成區間比較") + '</span></div>' +
               '<div class="seg-group cols-3">' +
-                '<button type="button" class="seg-btn tone-violet' + (p.regime === "la_rich" ? " is-active" : "") + '" data-param-str="regime" data-val="la_rich">' + (en ? "La-rich<br><span style='font-size:9.2px;opacity:0.8'>Al-poor</span>" : "La-rich<br><span style='font-size:9.2px;opacity:0.8'>稀 Al 最快</span>") + '</button>' +
+                '<button type="button" class="seg-btn tone-violet' + (p.regime === "la_rich" ? " is-active" : "") + '" data-param-str="regime" data-val="la_rich">' + (en ? "La-rich<br><span style='font-size:9.2px;opacity:0.8'>Al-poor</span>" : "La-rich<br><span style='font-size:9.2px;opacity:0.8'>稀 Al 遷移最快</span>") + '</button>' +
                 '<button type="button" class="seg-btn tone-amber' + (p.regime === "stoich" ? " is-active" : "") + '" data-param-str="regime" data-val="stoich">' + (en ? "1:1 Zone<br><span style='font-size:9.2px;opacity:0.8'>a-LaAlO₃</span>" : "1:1 區<br><span style='font-size:9.2px;opacity:0.8'>交聯自限</span>") + '</button>' +
                 '<button type="button" class="seg-btn tone-coral' + (p.regime === "al_rich" ? " is-active" : "") + '" data-param-str="regime" data-val="al_rich">' + (en ? "Al-rich<br><span style='font-size:9.2px;opacity:0.8'>La-poor</span>" : "Al-rich<br><span style='font-size:9.2px;opacity:0.8'>OAl₃ 瓶頸</span>") + '</button>' +
               '</div>' +
@@ -2164,7 +2164,7 @@
           var eaAct = isHf ? eaHf : eaZr;
           titleEl.textContent = en
             ? "1D Energy Landscape: a-HfO₂ vs. a-ZrO₂ Barrier Comparison (Amorphous vs. Crystalline 3.28 eV Guardrail)"
-            : "1D Energy Landscape：Al 於 a-HfO₂ vs. a-ZrO₂ 能障比較（含 O-poor 降障與晶態 3.28 eV 防呆線）";
+            : "1D Energy Landscape：Al 於 a-HfO₂ vs. a-ZrO₂ 能障比較（含 O-poor 降障與晶態 3.28 eV 基準線）";
           tagEl.textContent = (isHf ? "Active: a-HfO₂ " : "Active: a-ZrO₂ ") + "(" + (isPoor ? "O-poor MO₇→MO₆" : "O-rich MO₇") + ") · E‡ ≈ " + eaAct.toFixed(2) + " eV";
 
           vbH = isCompact ? 260 : 220;
@@ -2178,7 +2178,7 @@
 
           var yCrys = yBase - (3.28 / 3.8) * yScale;
           out.push('<line x1="' + (x0 - 12) + '" y1="' + yCrys.toFixed(1) + '" x2="' + (x1 + 18) + '" y2="' + yCrys.toFixed(1) + '" stroke="var(--coral)" stroke-width="1.6" stroke-dasharray="6 4"/>');
-          out.push('<text x="' + (x1 + 14) + '" y="' + (yCrys - 5).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="800" text-anchor="end">' + (en ? "Crystalline HfO₂ CI-NEB = 3.28 eV (NOT Amorphous!)" : "緻密晶態 HfO₂ CI-NEB = 3.28 eV（非純非晶！）") + '</text>');
+          out.push('<text x="' + (x1 + 14) + '" y="' + (yCrys - 5).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="800" text-anchor="end">' + (en ? "Crystalline HfO₂ CI-NEB = 3.28 eV (Crystalline Limit)" : "緻密晶態 HfO₂ CI-NEB = 3.28 eV（晶態基準，非純非晶）") + '</text>');
 
           out.push('<polyline points="' + drawCurveHelper(eaHf, -0.16, x0, x1, yBase, yScale) + '" fill="none" stroke="var(--cyan)" stroke-width="' + (isHf ? 3.4 : 2) + '" stroke-dasharray="' + (isHf ? "none" : "5 4") + '"/>');
           out.push('<polyline points="' + drawCurveHelper(eaZr, -0.14, x0, x1, yBase, yScale) + '" fill="none" stroke="var(--emerald)" stroke-width="' + (isHf ? 2 : 3.4) + '" stroke-dasharray="' + (isHf ? "5 4" : "none") + '"/>');
@@ -2229,7 +2229,7 @@
               line1: en ? "• [Inference] Shared vertex of 2 MOₓ + 1 AlOₓ" : "• [推論] 兩個 MOₓ 與一個 AlOₓ 共用同一頂點 O₃",
               line2: en ? "• [Inference] O(AlO₄)(MO₇)₂ → BVS = 1.89" : "• [推論] O(AlO₄)(MO₇)₂ → BVS = 1.89（極平衡）",
               line3: en ? "• [Inference] O(AlO₅)(MO₆)₂ → BVS = 1.94 (|Δs|≤0.11)" : "• [推論] O(AlO₅)(MO₆)₂ → BVS = 1.94（|Δs|≤0.11）",
-              foot: en ? "⚠ Caveat: Crystallization diverges (AlOₓ may precipitate)" : "⚠ 備註：若結晶將偏離本模型，可能導致 AlOₓ 析出"
+              foot: en ? "Note: Crystallization diverges (AlOₓ may precipitate)" : "備註：若發生結晶將偏離本模型，可能導致 AlOₓ 析出"
             }
           ];
 
@@ -2303,7 +2303,7 @@
             var vex = isHk ? xCno(3.5) : xCno(3.0), vey = isHk ? yCnm(6.0) : yCnm(3.9);
             out.push('<line x1="' + vsx.toFixed(1) + '" y1="' + vsy.toFixed(1) + '" x2="' + vex.toFixed(1) + '" y2="' + vey.toFixed(1) + '" stroke="var(--coral-strong)" stroke-width="3.4"/>');
             out.push('<circle cx="' + vex.toFixed(1) + '" cy="' + vey.toFixed(1) + '" r="6" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="2.2"/>');
-            out.push('<text x="' + (vex + 9).toFixed(1) + '" y="' + (vey + 4).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="900">' + (en ? "Off Line → True V_O!" : "偏離等計量線 → 真實 V_O！") + '</text>');
+            out.push('<text x="' + (vex + 9).toFixed(1) + '" y="' + (vey + 4).toFixed(1) + '" fill="var(--coral-strong)" font-size="9.6" font-weight="900">' + (en ? "Off Line → True V_O" : "偏離等計量線 → 真實 V_O") + '</text>');
           }
           out.push('</g>');
 
@@ -2338,9 +2338,9 @@
           out.push('<text x="32" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≤ 4 × 10⁻¹⁸ cm²/s (ToF-SIMS Upper Bound)" : "擴散係數 D(1000°C)：≤ 4 × 10⁻¹⁸ cm²/s（ToF-SIMS 解析上限）") + '</text>');
           out.push('<rect x="32" y="72" width="388" height="16" rx="8" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
           out.push('<rect x="32" y="72" width="16" height="16" rx="8" fill="var(--coral)"/>');
-          out.push('<text x="58" y="84" fill="var(--coral-strong)" font-size="10.2" font-weight="900">L = √(2Dt) ≤ ' + lLA.toFixed(1) + ' Å (' + (en ? "Less than 1 bond length!" : "不到一個化學鍵長，幾乎不動！") + ')</text>');
-          out.push('<text x="32" y="114" fill="var(--text-primary)" font-size="10.8" font-weight="800">' + (en ? "Why frozen:" : "為何幾乎凍死：") + '</text>');
-          out.push('<text x="32" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "No Na⁺/H⁺ to balance [AlO₄]⁻ → Over-bonded tricluster (BVS = 2.50!)" : "無 Na⁺/H⁺ 補償 [AlO₄]⁻ → 被迫擠成過鍵 tricluster（BVS = 2.50!）") + '</text>');
+          out.push('<text x="58" y="84" fill="var(--coral-strong)" font-size="10.2" font-weight="900">L = √(2Dt) ≤ ' + lLA.toFixed(1) + ' Å (' + (en ? "Less than 1 bond length" : "小於單一化學鍵長，動力學停滯") + ')</text>');
+          out.push('<text x="32" y="114" fill="var(--text-primary)" font-size="10.8" font-weight="800">' + (en ? "Immobilization mechanism:" : "動力學受阻機制：") + '</text>');
+          out.push('<text x="32" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "No Na⁺/H⁺ to balance [AlO₄]⁻ → Over-bonded tricluster (BVS = 2.50)" : "無 Na⁺/H⁺ 補償 [AlO₄]⁻ → 被迫擠成過鍵 tricluster（BVS = 2.50）") + '</text>');
           out.push('<text x="32" y="154" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "4.5 eV rigid Si–O wall + 6-ring oxygen chemical pinning" : "4.5 eV 剛性 Si–O 鍵高牆 ＋ 6 元環壁氧化學釘扎") + '</text>');
           out.push('<text x="32" y="182" fill="var(--coral-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ≤ 2.2 Å" : "▸ 1000°C 退火 60 s 實測基準：移動不超過 2.2 Å") + '</text>');
           out.push('</g>');
@@ -2351,11 +2351,11 @@
           out.push('<text x="476" y="62" fill="var(--text-secondary)" font-size="10.8" font-weight="700">' + (en ? "Diffusivity D(1000°C): ≈ 1 × 10⁻¹³ cm²/s (²⁶Al Radiotracer)" : "擴散係數 D(1000°C)：≈ 1 × 10⁻¹³ cm²/s（²⁶Al radiotracer）") + '</text>');
           out.push('<rect x="476" y="72" width="388" height="16" rx="8" fill="var(--bg-app)" stroke="var(--border-subtle)"/>');
           out.push('<rect x="476" y="72" width="356" height="16" rx="8" fill="var(--emerald)"/>');
-          out.push('<text x="486" y="84" fill="#052e16" font-size="10.2" font-weight="900">L ≈ ' + lFNm.toFixed(1) + ' nm (~' + (lFNm * 10).toFixed(0) + ' Å · 10⁴–10⁵× faster D!)</text>');
+          out.push('<text x="486" y="84" fill="#052e16" font-size="10.2" font-weight="900">L ≈ ' + lFNm.toFixed(1) + ' nm (~' + (lFNm * 10).toFixed(0) + ' Å · 10⁴–10⁵× higher D)</text>');
           out.push('<text x="476" y="114" fill="var(--text-primary)" font-size="10.8" font-weight="800">' + (en ? "Why migration is observed:" : "為何能明確觀察到移動：") + '</text>');
-          out.push('<text x="476" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "Trace Na⁺ / H⁺ neutralizes [AlO₄]⁻ → BVS ≈ 2.00 (no tricluster!)" : "微量 Na⁺ / H⁺ 中和 [AlO₄]⁻ → BVS ≈ 2.00（徹底免除過鍵死鎖！）") + '</text>');
+          out.push('<text x="476" y="134" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "Trace Na⁺ / H⁺ neutralizes [AlO₄]⁻ → BVS ≈ 2.00 (no tricluster)" : "微量 Na⁺ / H⁺ 中和 [AlO₄]⁻ → BVS ≈ 2.00（免除過鍵 tricluster 受阻）") + '</text>');
           out.push('<text x="476" y="154" fill="var(--text-secondary)" font-size="10.4">• ' + (en ? "Directly measured D_O > D_Al > D_Si, E_a ≈ 3.1–4.7 eV" : "實測確認 D_O > D_Al > D_Si，活化能 E_a ≈ 3.1–4.7 eV") + '</text>');
-          out.push('<text x="476" y="182" fill="var(--emerald-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ~34.6 nm (>150× farther!)" : "▸ 1000°C 退火 60 s 基準：移動約 34.6 nm（距離多 150 倍以上！）") + '</text>');
+          out.push('<text x="476" y="182" fill="var(--emerald-strong)" font-size="10.6" font-weight="800">' + (en ? "▸ 1000°C, 60 s reference: ~34.6 nm (>150× longer L)" : "▸ 1000°C 退火 60 s 基準：移動約 34.6 nm（擴散距離高出 150 倍以上）") + '</text>');
           out.push('</g>');
         }
 
@@ -2374,7 +2374,7 @@
               alPct: 92, laPct: 48,
               alLbl: en ? "Al³⁺: Very Fast (Isolated AlO₄/₅)" : "Al³⁺：極快（孤立 AlO₄/₅ 軟海）",
               laLbl: en ? "La³⁺: Moderate (LaO₇₋₉ sea)" : "La³⁺：中等（高配位軟海）",
-              note: en ? "OAl₃ annihilated → D*_Al ≫ D*_La" : "OAl₃ 徹底殲滅 → D*_Al 遠快於 D*_La"
+              note: en ? "OAl₃ depolymerized → D*_Al ≫ D*_La" : "OAl₃ 有效解聚 → D*_Al 顯著大於 D*_La"
             },
             {
               key: "stoich", x: isCompact ? 346 : 312, y: isCompact ? 10 : 14, w: isCompact ? 322 : 276, h: isCompact ? 174 : 192,
@@ -2389,7 +2389,7 @@
               title: en ? "3. La-poor / Al-rich" : "3. La-poor / Al-rich（富 Al 側）",
               alPct: 28, laPct: 16,
               alLbl: en ? "Al³⁺: Locked in OAl₃ cage" : "Al³⁺：受剛性 OAl₃ 網格鎖住",
-              laLbl: en ? "La³⁺: Interfacial breakup only" : "La³⁺：大離子難擠，靠介面解聚",
+              laLbl: en ? "La³⁺: Interfacial breakup only" : "La³⁺：大離子滲入受阻，仰賴介面解聚",
               note: en ? "Bottleneck: La³⁺ depolymerizing OAl₃" : "瓶頸：須由 La³⁺ 邊界逐層拆 OAl₃"
             }
           ];
@@ -2454,8 +2454,8 @@
             // MODE 1: Metal Vacancy V_M — O2- coordinated & electrostatically compatible
             var mx = 290 + hop * 340, my = 224 - Math.sin(hop * Math.PI) * 26;
             out.push('<text x="460" y="64" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "1. Metal Vacancy Path (V_M): Cation Hops into Adjacent O²⁻-Coordinated Shell — Coordination & Electrostatics Matched ✓"
-              : "1. 金屬空缺路徑（V_M）：陽離子躍遷至相鄰 O²⁻ 配位殼層 — 配位與靜電高度匹配 ✓") + '</text>');
+              ? "1. Metal Vacancy Path (V_M): Cation Hops into Adjacent O²⁻-Coordinated Shell — Coordination & Electrostatics Matched"
+              : "1. 金屬空缺路徑（V_M）：陽離子躍遷至相鄰 O²⁻ 配位殼層 — 配位與電性匹配") + '</text>');
 
             // Left O2- cage (origin) and Right O2- cage (target V_M)
             var leftOx = [[230,174],[290,148],[350,174],[350,274],[290,300],[230,274]];
@@ -2500,8 +2500,8 @@
             out.push('<text x="630" y="330" fill="var(--emerald-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Target V_M Surrounded by O²⁻ (−)" : "目標 V_M 周圍仍由負電 O²⁻ 包覆") + '</text>');
             out.push('<text x="460" y="358" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">' + (en ? "In amorphous oxides, V_M maps to a free-volume pocket bounded by O²⁻ anions." : "註：在非晶氧化物中，V_M 對應由 O²⁻ 圍成的局部自由體積口袋，靜電匹配規則完全一致。") + '</text>');
 
-            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Path</span> V_M ✓</div><div class="hud-chip is-emerald"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> O²⁻ (−) ' + (en ? "Matched" : "匹配") + '</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-rich / High E_F</div>';
-            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Allowed Equilibrium Site" : "合法平衡路徑 ✓");
+            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Path</span> V_M</div><div class="hud-chip is-emerald"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> O²⁻ (−) ' + (en ? "Matched" : "匹配") + '</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-rich / High E_F</div>';
+            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Permitted Equilibrium Site" : "合法平衡路徑");
             narr = en
               ? "<strong>Metal Vacancy (V_M) Path:</strong> Mⁿ⁺ hops into a neighboring cation vacancy surrounded by O²⁻ anions, preserving local coordination and electrostatic balance throughout the transition."
               : "<strong>金屬空缺路徑（V_M）</strong>：陽離子 Mⁿ⁺ 躍遷至相鄰由負電 O²⁻ 圍成的金屬空缺，全程維持陰離子配位殼層與靜電平衡（O-rich 條件可增加 V_M 濃度）。";
@@ -2509,8 +2509,8 @@
             // MODE 2: Interstitial / Interstitialcy M_i
             var ix = 260 + hop * 400, iy = 224 + Math.sin(hop * Math.PI * 2) * 18;
             out.push('<text x="460" y="64" fill="var(--cyan-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "2. Interstitial / Interstitialcy Path (M_i): Cation Shares Surrounding O²⁻ Polyhedral Vertices — Coordinated & Stable ✓"
-              : "2. 間隙／擠出路徑（M_i / Interstitialcy）：陽離子進入多面體間隙並共享周圍 O²⁻ — 配位與電性匹配 ✓") + '</text>');
+              ? "2. Interstitial / Interstitialcy Path (M_i): Cation Shares Surrounding O²⁻ Polyhedral Vertices — Coordinated & Stable"
+              : "2. 間隙／擠出路徑（M_i / Interstitialcy）：陽離子進入多面體間隙並共享周圍 O²⁻ — 配位與電性匹配") + '</text>');
 
             // Two host M sites above/below + O2- polyhedral vertices framing an interstitial corridor
             var oxNodes = [[240,164],[360,152],[460,160],[560,152],[680,164],[240,284],[360,296],[460,288],[560,296],[680,284]];
@@ -2537,8 +2537,8 @@
             out.push('<text x="' + ix.toFixed(1) + '" y="' + (iy + 4.5).toFixed(1) + '" fill="#082f49" font-size="11.5" font-weight="900" text-anchor="middle">M_i</text>');
             out.push('<text x="460" y="362" fill="var(--text-muted)" font-size="9.5" font-weight="700" text-anchor="middle">' + (en ? "Shares surrounding O²⁻ vertices (maps to coordination-switching / kick-out in amorphous networks)." : "透過共享周圍 O²⁻ 頂點維持局域配位與電中性（在非晶中對應配位切換與擠出換手）。") + '</text>');
 
-            hudLeft = '<div class="hud-chip is-cyan"><span class="k">Path</span> M_i ✓</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> ' + (en ? "Shared O²⁻ (−)" : "共享 O²⁻ 陰離子") + '</div><div class="hud-chip is-amber"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-poor / Low E_F</div>';
-            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Allowed Interstitial Path" : "合法間隙／擠出路徑 ✓");
+            hudLeft = '<div class="hud-chip is-cyan"><span class="k">Path</span> M_i</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Shell" : "配位環境") + '</span> ' + (en ? "Shared O²⁻ (−)" : "共享 O²⁻ 陰離子") + '</div><div class="hud-chip is-amber"><span class="k">' + (en ? "Favored By" : "熱力學促進") + '</span> O-poor / Low E_F</div>';
+            hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Allowed Interstitial Path" : "合法間隙／置換路徑");
             narr = en
               ? "<strong>Interstitial / Interstitialcy (M_i) Path:</strong> The migrating cation moves through open oxygen-lined interstices (or kicks out a neighbor), staying coordinated by O²⁻ throughout (favored under O-poor / low E_F)."
               : "<strong>間隙／擠出路徑（M_i）</strong>：陽離子沿多面體間隙通道遷移或與鄰居協同擠出，過程中仍與周圍負電 O²⁻ 維持配位鍵結（O-poor 與低 E_F 條件下生成能較低）。";
@@ -2547,8 +2547,8 @@
             var bounce = Math.sin(pRaw * Math.PI) * 76; // approaches V_O then gets repelled back!
             var bx = 264 + bounce, by = 224;
             out.push('<text x="460" y="64" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-              ? "3. Hard Boundary — Why Cations CANNOT Occupy V_O: Positive Cation Ring Causes Strong Repulsion & Coordination Loss ✗"
-              : "3. 配位與靜電硬邊界 — 為何陽離子無法直接走 V_O：周圍皆為正電陽離子，靜電互斥且喪失氧配位 ✗") + '</text>');
+              ? "3. Hard Boundary — Why Cations CANNOT Occupy V_O: Positive Cation Ring Causes Strong Repulsion & Coordination Loss"
+              : "3. 配位與靜電硬邊界 — 為何陽離子無法直接走 V_O：周圍皆為正電陽離子，發生靜電互斥與配位崩潰") + '</text>');
 
             // Left valid O2- cage
             [[206,174],[264,148],[322,174],[322,274],[264,300],[206,274]].forEach(function (o) {
@@ -2570,19 +2570,19 @@
 
             // Repulsion shield & red X
             out.push('<line x1="454" y1="224" x2="368" y2="224" stroke="var(--coral)" stroke-width="3" marker-end="url(#arrCoral)"/>');
-            out.push('<text x="414" y="200" fill="var(--coral-strong)" font-size="10.2" font-weight="900" text-anchor="middle">' + (en ? "+ ↔ + Repelled!" : "正正靜電互斥！") + '</text>');
-            out.push('<text x="414" y="214" fill="var(--coral-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "No O²⁻ Shell ✗" : "無 O²⁻ 配位 ✗") + '</text>');
+            out.push('<text x="414" y="200" fill="var(--coral-strong)" font-size="10.2" font-weight="900" text-anchor="middle">' + (en ? "+ ↔ + Electrostatic Repulsion" : "正電靜電互斥") + '</text>');
+            out.push('<text x="414" y="214" fill="var(--coral-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Loss of O²⁻ Shell" : "喪失 O²⁻ 配位殼層") + '</text>');
 
             out.push('<circle cx="' + bx.toFixed(1) + '" cy="' + by + '" r="17.5" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
             out.push('<text x="' + bx.toFixed(1) + '" y="' + (by + 4.5) + '" fill="#082f49" font-size="11.5" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
 
             out.push('<text x="592" y="346" fill="var(--coral-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "V_O Is an Anion Site Surrounded by (+) Cations — Forbidden Equilibrium Site" : "V_O 原屬陰離子位點、周圍全是正電 Mⁿ⁺ — 禁止直接佔位") + '</text>');
-            out.push('<text x="460" y="366" fill="var(--amber-strong)" font-size="9.3" font-weight="800" text-anchor="middle">' + (en ? "→ See View 5 (Structural Disorder) for how lateral V_O assists migration indirectly!" : "→ V_O 如何從側面輔助金屬遷移（而非入住），請見視角 5「無序度」！") + '</text>');
+            out.push('<text x="460" y="366" fill="var(--amber-strong)" font-size="9.3" font-weight="800" text-anchor="middle">' + (en ? "→ See View 5 (Structural Disorder) for indirect lateral V_O assistance." : "→ 關於側面 V_O 如何輔助金屬遷移，參見視角 5「無序度」。") + '</text>');
 
-            hudLeft = '<div class="hud-chip is-coral"><span class="k">Direct V_O</span> ' + (en ? "Forbidden ✗" : "禁止入住 ✗") + '</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Cause" : "主因") + '</span> + ↔ + ' + (en ? "Repulsion & 0 O-Shell" : "靜電互斥 ＋ 配位崩潰") + '</div>';
+            hudLeft = '<div class="hud-chip is-coral"><span class="k">Direct V_O</span> ' + (en ? "Forbidden" : "禁止佔位") + '</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Cause" : "主因") + '</span> + ↔ + ' + (en ? "Repulsion & 0 O-Shell" : "靜電互斥 ＋ 配位崩潰") + '</div>';
             hudRight = '<span class="k">' + (en ? "Rule" : "邊界") + '</span> ' + (en ? "Electrostatic Hard Boundary" : "靜電與配位硬邊界");
             alertAmber = true;
-            alertHtml = en ? "✗ Cations NEVER occupy V_O as a site; V_O only assists laterally by relaxing the saddle-point cage (View 5)." : "✗ 金屬離子絕不會住進 V_O；V_O 的真實作用是從側面輔助鬆弛與開啟鞍點（見視角 5）。";
+            alertHtml = en ? "Note: Cations do not occupy V_O as an equilibrium site; V_O assists laterally via saddle-point cage relaxation (View 5)." : "註：陽離子不佔據 V_O 作為平衡位點；V_O 係由側面輔助鞍點鬆弛與開啟（見視角 5）。";
             narr = en
               ? "<strong>Why Cations Cannot Occupy V_O Directly:</strong> An oxygen vacancy sits inside a ring of positively charged cations. Entering V_O causes severe Coulomb repulsion and strips away the O²⁻ coordination shell."
               : "<strong>為何無法直接走氧空缺（V_O）</strong>：V_O 原本是 O²⁻ 的位置，周圍緊鄰的全是正電陽離子 Mⁿ⁺；金屬離子若直接入住會遭受強烈正正靜電互斥且喪失氧配位，能量上完全禁止。";
@@ -2701,7 +2701,7 @@
             out.push('<circle cx="' + m5x.toFixed(1) + '" cy="' + m5y.toFixed(1) + '" r="17" fill="var(--cyan)" stroke="#fff" stroke-width="2"/>');
             out.push('<text x="' + m5x.toFixed(1) + '" y="' + (m5y + 4.5).toFixed(1) + '" fill="#082f49" font-size="11" font-weight="900" text-anchor="middle">Mⁿ⁺</text>');
 
-            out.push('<text x="594" y="328" fill="var(--amber-strong)" font-size="9.4" font-weight="800" text-anchor="middle">' + (en ? "V_O removes the blocking O wall (cage relaxation) while Mⁿ⁺ still lands in an O²⁻-coordinated site!" : "V_O 移除側面阻礙氧壁（cage relaxation）降能障，但 Mⁿ⁺ 仍落腳於 O²⁻ 配位籠中！") + '</text>');
+            out.push('<text x="594" y="328" fill="var(--amber-strong)" font-size="9.4" font-weight="800" text-anchor="middle">' + (en ? "V_O removes the blocking O wall (cage relaxation) while Mⁿ⁺ still lands in an O²⁻-coordinated site." : "V_O 移除側面阻礙氧壁（cage relaxation）降能障，而 Mⁿ⁺ 仍落腳於 O²⁻ 配位籠內") + '</text>');
             out.push('<text x="594" y="346" fill="var(--text-muted)" font-size="8.9" font-weight="700" text-anchor="middle">' + (en ? "Also enables V_M–V_O defect-complex co-migration in disordered matrices." : "亦可與金屬空缺組成 V_M–V_O defect complex 協同遷移。") + '</text>');
 
             hudLeft = '<div class="hud-chip is-amber"><span class="k">' + (en ? "Disorder" : "無序度") + '</span> ' + (en ? "Multi-CN + Broad Bond/Angle" : "多配位 ＋ 鍵長鍵角寬分布") + '</div><div class="hud-chip is-emerald"><span class="k">V_O Assist</span> Saddle-Point Opening</div>';
@@ -2719,8 +2719,8 @@
           var alX = 370 + rock * 76, alY = 232 - rock * 10;
 
           out.push('<text x="460" y="68" fill="var(--text-secondary)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
-            ? "20 T ²⁷Al NMR 3-Coord Coexistence: Local AlO₄ ↔ AlO₅ ↔ AlO₆ Rocking Rebounds Due to Intact OAl₃ Anchor!"
-            : "20 T ²⁷Al NMR 三配位共存：上方 OAl₃ 錨點沒斷＋鄰居未讓位 → 局域換手後被 elastic back-stress 拉回！") + '</text>');
+            ? "20 T ²⁷Al NMR 3-Coord Coexistence: Local AlO₄ ↔ AlO₅ ↔ AlO₆ Switching Rebounds Due to Intact OAl₃ Anchor"
+            : "20 T ²⁷Al NMR 三配位共存：上方 OAl₃ 錨點未斷且鄰近多面體未讓位 → 局域切換受 elastic back-stress 回復原位") + '</text>');
 
           drawMiniAlUnit(out, 118, 150, 4, "(" + nf.f4 + "%)", "var(--cyan)");
           drawMiniAlUnit(out, 118, 300, 5, "(" + nf.f5 + "%)", "var(--amber)");
@@ -2739,11 +2739,11 @@
             out.push('<circle cx="' + hx + '" cy="92" r="13" fill="var(--svg-host-fill)" stroke="var(--amber)" stroke-width="1.8"/>');
             out.push('<text x="' + hx + '" y="96" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">Al</text>');
           });
-          out.push('<text x="580" y="96" fill="var(--amber-strong)" font-size="10.2" font-weight="800">' + (en ? "← Rigid OAl₃ Anchor Intact!" : "← 剛性 OAl₃ 錨點鎖死未斷！") + '</text>');
+          out.push('<text x="580" y="96" fill="var(--amber-strong)" font-size="10.2" font-weight="800">' + (en ? "← Intact Rigid OAl₃ Anchor" : "← 剛性 OAl₃ 錨點鍵結未斷") + '</text>');
 
           if (rock > 0.32) {
             out.push('<path d="M ' + (alX - 18).toFixed(1) + ' ' + (alY - 34).toFixed(1) + ' Q 370 164 316 202" fill="none" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arrCoral)" opacity="' + rock.toFixed(2) + '"/>');
-            out.push('<text x="348" y="168" fill="var(--coral-strong)" font-size="10.2" font-weight="900" text-anchor="middle" opacity="' + rock.toFixed(2) + '">' + (en ? "Elastic Rebound!" : "彈性回拉力拉回！") + '</text>');
+            out.push('<text x="348" y="168" fill="var(--coral-strong)" font-size="10.2" font-weight="900" text-anchor="middle" opacity="' + rock.toFixed(2) + '">' + (en ? "Elastic Rebound" : "彈性回復力復位") + '</text>');
           }
 
           [oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--cyan)" stroke-width="2.8"/>'); });
@@ -2762,12 +2762,12 @@
           out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#082f49" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
 
           var cnTxt = has6 ? "6 (Transient AlO₆)" : (rock > 0.4 ? "5 (AlO₅ Bridge)" : "4 (AlO₄)");
-          hudLeft = '<div class="hud-chip is-cyan"><span class="k">CN<sub>Al</sub></span> ' + cnTxt + '</div><div class="hud-chip is-amber"><span class="k">E<sub>local</sub></span> 0.5–1.5 eV</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Net Escape" : "淨跨籠位移") + '</span> 0 Å (' + (en ? "Rebound" : "彈回") + ')</div>';
+          hudLeft = '<div class="hud-chip is-cyan"><span class="k">CN<sub>Al</sub></span> ' + cnTxt + '</div><div class="hud-chip is-amber"><span class="k">E<sub>local</sub></span> 0.5–1.5 eV</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Net Displacement" : "淨跨籠位移") + '</span> 0 Å (' + (en ? "Rebound" : "回復") + ')</div>';
           hudRight = '<span class="k">20 T NMR</span> ' + nf.f4 + '% AlO₄ · ' + nf.f5 + '% AlO₅ · ' + nf.f6 + '% AlO₆';
           phaseTag = "LOCAL ROCKING (AlO₄↔AlO₅↔AlO₆)";
           phaseCls = " is-mid";
           narr = rock > 0.45
-            ? (en ? "<strong>Local Switching (CN 5–6) → Elastic Rebound!</strong> Al³⁺ briefly grabs O₅/O₆, yet the upper OAl₃ anchor stays intact and neighbors do not shift — elastic back-stress pulls Al³⁺ straight back!" : "<strong>局域換手（CN 5–6）→ 被彈性拉回！</strong>Al³⁺ 暫時勾住 O₅/O₆，但上方 OAl₃ 錨點沒斷、鄰居多面體也沒讓位，elastic back-stress 立刻把它拉回原坑！")
+            ? (en ? "<strong>Local Switching (CN 5–6) → Elastic Rebound</strong> Al³⁺ briefly grabs O₅/O₆, yet the upper OAl₃ anchor stays intact and neighbors do not shift — elastic back-stress pulls Al³⁺ straight back!" : "<strong>局域配位切換（CN 5–6）→ 彈性回復：</strong>Al³⁺ 短暫與 O₅/O₆ 配位，但因上方 OAl₃ 錨點未斷且鄰近多面體未協同讓位，elastic back-stress 使其返回原位。")
             : (en ? "<strong>In-Cage Equilibrium:</strong> Amorphous a-Al₂O₃ natively contains 38–43% AlO₅, allowing low-barrier in-cage rocking (β-relaxation) without net diffusion." : "<strong>籠內平衡態</strong>：非晶氧化鋁天生含 38–43% AlO₅，能用低能障在籠內反覆換手（β-relaxation），但不造成長程擴散。");
         }
 
@@ -2779,7 +2779,7 @@
 
           out.push('<text x="460" y="68" fill="var(--text-secondary)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
             ? ("Dry DPMD / AIMD (" + (isSurf ? "Free Surface / Low-ρ: 1.0–1.8 eV" : "Dense Bulk: 1.8–3.0 eV") + "): Breaking OAl₃ + Neighbor CRR Erases Elastic Memory!")
-            : ("無水 DPMD / AIMD（" + (isSurf ? "Free Surface / 低密度：1.0–1.8 eV" : "Dense Bulk：1.8–3.0 eV") + "）：拆斷 OAl₃ ＋ 鄰居 CRR 讓位，徹底消除彈性記憶！")) + '</text>');
+            : ("無水 DPMD / AIMD（" + (isSurf ? "Free Surface / 低密度：1.0–1.8 eV" : "Dense Bulk：1.8–3.0 eV") + "）：OAl₃ 解離配合鄰近多面體協同重排（CRR），消除彈性記憶")) + '</text>');
 
           if (isSurf) {
             out.push('<rect x="140" y="84" width="640" height="34" fill="var(--emerald)" fill-opacity="0.08" stroke="var(--emerald-border)" stroke-dasharray="5 4"/>');
@@ -2803,7 +2803,7 @@
             out.push('<circle cx="' + hx + '" cy="96" r="13" fill="var(--svg-host-fill)" stroke="var(--amber)" stroke-width="1.7"/>');
             out.push('<text x="' + hx + '" y="100" fill="var(--text-primary)" font-size="10" font-weight="800" text-anchor="middle">Al</text>');
           });
-          if (triSplit > 14) out.push('<text x="342" y="114" fill="var(--coral-strong)" font-size="10.5" font-weight="900" text-anchor="middle">' + (en ? "OAl₃ Broken!" : "OAl₃ 拆解斷開！") + '</text>');
+          if (triSplit > 14) out.push('<text x="342" y="114" fill="var(--coral-strong)" font-size="10.5" font-weight="900" text-anchor="middle">' + (en ? "OAl₃ Dissociated" : "OAl₃ 鍵結解離") + '</text>');
 
           [oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="' + (saddleBell > 0.5 ? "var(--amber)" : "var(--cyan)") + '" stroke-width="2.8"/>'); });
           if (s < 0.94) out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + oOld.x + '" y2="' + oOld.y + '" stroke="' + (s > 0.25 ? "var(--coral)" : "var(--cyan)") + '" stroke-width="' + (s > 0.65 ? 1.8 : 2.8) + '" stroke-dasharray="' + (s > 0.2 ? "5 4" : "none") + '" stroke-opacity="' + (1 - s * 0.8).toFixed(2) + '"/>');
@@ -2821,11 +2821,11 @@
           hudLeft = '<div class="hud-chip is-violet"><span class="k">E<sub>escape</sub></span> ' + (isSurf ? "1.0–1.8 eV" : "1.8–3.0 eV") + '</div><div class="hud-chip is-amber"><span class="k">CN<sub>Al</sub></span> ' + (saddleBell > 0.5 ? "5* [AlO₅*]‡" : "4–5") + '</div><div class="hud-chip is-emerald"><span class="k">' + (en ? "Outcome" : "結果") + '</span> ' + (en ? "Irreversible Escape" : "不可逆跨籠") + '</div>';
           hudRight = '<span class="k">DPMD</span> ' + (isSurf ? "Free Surface / Low-ρ" : "Dense Bulk (0% H)");
           alertAmber = true;
-          alertHtml = en ? "ℹ Simulation only: zero-field dry a-Al₂O₃ self-diffusion has NO direct experiment yet (Gap A1)." : "ℹ 純模擬推論：零場無水純 a-Al₂O₃ 自擴散至今仍缺乏直接實驗實測（缺口 A1）。";
+          alertHtml = en ? "Simulation Note: Zero-field dry a-Al₂O₃ self-diffusion lacks direct experimental measurement (Gap A1)." : "模擬範圍備註：零場無水純 a-Al₂O₃ 自擴散尚缺直接實驗量測（缺口 A1）。";
           narr = pRaw < 0.28
-            ? (en ? "<strong>1. Over-Constrained Cage:</strong> Active Al³⁺ is locked to the upper OAl₃ tricluster inside a dry network." : "<strong>1. 無水過約束初始籠</strong>：活躍 Al³⁺ 與上方剛性 OAl₃ tricluster 共邊鎖死。")
+            ? (en ? "<strong>1. Over-Constrained Cage:</strong> Active Al³⁺ is locked to the upper OAl₃ tricluster inside a dry network." : "<strong>1. 無水受約束初始籠</strong>：Al³⁺ 與上方剛性 OAl₃ tricluster 共邊鍵結。")
             : (pRaw <= 0.72
-                ? (en ? "<strong>2. OAl₃ Breakup + CRR Saddle:</strong> Breaking OAl₃ while neighbors cooperatively shift (CRR) creates a new cage and erases elastic memory!" : "<strong>2. 拆斷 OAl₃ ＋ 鄰居 CRR 讓位</strong>：上方 OAl₃ 斷開且右側鄰居同步移位造出新坑，消除彈性回拉記憶！")
+                ? (en ? "<strong>2. OAl₃ Breakup + CRR Saddle:</strong> Breaking OAl₃ while neighbors cooperatively shift (CRR) creates a new cage and erases elastic memory." : "<strong>2. 拆斷 OAl₃ ＋ 鄰居 CRR 讓位</strong>：上方 OAl₃ 解離且右側鄰近多面體協同移位形成新孔穴，消除彈性記憶。")
                 : (en ? "<strong>3. Irreversible Cage Escape:</strong> O₁ disconnects and O₅ locks in — producing true net diffusion (see Energy Landscape below)." : "<strong>3. 完成不可逆跨籠</strong>：舊鍵 O₁ 斷開、新鍵 O₅ 鎖定，真正產生淨擴散位移（見下方 Energy Landscape 對比）。"));
         }
 
@@ -2835,8 +2835,8 @@
           var alX = lerp(316, 594, wetOn ? s : Math.sin(pRaw * Math.PI) * 0.42), alY = 234 - saddleBell * 12;
 
           out.push('<text x="460" y="68" fill="' + (wetOn ? "var(--emerald-strong)" : "var(--amber-strong)") + '" font-size="11.2" font-weight="800" text-anchor="middle">' + (wetOn
-            ? (en ? ("ERDA [H] = " + prm.hPct + " at.% (H₂O-ALD): Al–OH Scissors Cleave OAl₃ & Trigger Proton/Hydroxyl Drag (10–100×)!") : ("ERDA [H] = " + prm.hPct + " at.%（H₂O-ALD）：Al–OH 剪斷 OAl₃ 並啟動 proton/hydroxyl drag（快 10–100×）！"))
-            : (en ? ("ERDA [H] = " + prm.hPct + " at.% (Dry O₃-ALD): Dense Network (ρ≈3.2 g/cm³), Rigid OAl₃ Stays Locked!") : ("ERDA [H] = " + prm.hPct + " at.%（乾燥 O₃-ALD）：網路緻密（ρ≈3.2 g/cm³），剛性 OAl₃ 鎖死遷移！"))) + '</text>');
+            ? (en ? ("ERDA [H] = " + prm.hPct + " at.% (H₂O-ALD): Al–OH Depolymerizes OAl₃ & Triggers Proton/Hydroxyl Drag (10–100×)") : ("ERDA [H] = " + prm.hPct + " at.%（H₂O-ALD）：Al–OH 解聚 OAl₃ 並誘發 proton/hydroxyl drag（遷移率提升 10–100×）"))
+            : (en ? ("ERDA [H] = " + prm.hPct + " at.% (Dry O₃-ALD): Dense Network (ρ≈3.2 g/cm³), Rigid OAl₃ Remains Constrained") : ("ERDA [H] = " + prm.hPct + " at.%（乾燥 O₃-ALD）：網路緻密（ρ≈3.2 g/cm³），剛性 OAl₃ 抑制長程遷移"))) + '</text>');
 
           out.push('<ellipse cx="330" cy="234" rx="108" ry="92" fill="var(--cyan)" fill-opacity="0.05" stroke="var(--cyan-border)" stroke-width="1.4" stroke-dasharray="5 4"/>');
           out.push('<ellipse cx="590" cy="234" rx="108" ry="92" fill="var(--emerald)" fill-opacity="' + (wetOn ? "0.08" : "0.02") + '" stroke="' + (wetOn ? "var(--emerald-border)" : "var(--border-strong)") + '" stroke-width="1.4" stroke-dasharray="5 4"/>');
@@ -2855,7 +2855,7 @@
             out.push('<line x1="' + oTop.x + '" y1="' + oTop.y + '" x2="' + hx + '" y2="' + hy + '" stroke="var(--emerald)" stroke-width="2.5"/>');
             out.push('<circle cx="' + hx + '" cy="' + hy + '" r="10.5" fill="var(--emerald)" stroke="#fff" stroke-width="1.4"/>');
             out.push('<text x="' + hx + '" y="' + (hy + 3.5) + '" fill="#052e16" font-size="9.5" font-weight="900" text-anchor="middle">H⁺</text>');
-            out.push('<text x="' + (hx + 52) + '" y="' + (hy + 3) + '" fill="var(--emerald-strong)" font-size="10.2" font-weight="800">Al–OH ' + (en ? "Scission!" : "剪斷！") + '</text>');
+            out.push('<text x="' + (hx + 52) + '" y="' + (hy + 3) + '" fill="var(--emerald-strong)" font-size="10.2" font-weight="800">Al–OH ' + (en ? "Scission" : "解聚") + '</text>');
             if (prm.hPct >= 5) {
               var dragX = lerp(338, 620, s), dragY = 186 - saddleBell * 12;
               out.push('<circle cx="' + dragX.toFixed(1) + '" cy="' + dragY.toFixed(1) + '" r="10" fill="var(--emerald-bg)" stroke="var(--emerald)" stroke-width="1.8"/>');
@@ -2880,8 +2880,8 @@
           hudLeft = '<div class="hud-chip ' + (wetOn ? "is-emerald" : "is-cyan") + '"><span class="k">ERDA [H]</span> ' + prm.hPct + ' at.%</div><div class="hud-chip"><span class="k">RBS ρ</span> ' + rhoVal + ' g/cm³</div><div class="hud-chip ' + (wetOn ? "is-emerald" : "is-amber") + '"><span class="k">' + (en ? "Mobility" : "遷移率") + '</span> ' + (wetOn ? "10–100× Boost" : "Dry Baseline (1×)") + '</div>';
           hudRight = '<span class="k">HAXPES</span> ' + (wetOn ? "Al–OH Depolymerized" : "O₃-ALD Dense Network");
           narr = wetOn
-            ? (en ? "<strong>Hydroxyl Scission Active ([H] = " + prm.hPct + " at.%):</strong> Covalent Al–OH cuts OAl₃ bridges and lowers density to " + rhoVal + " g/cm³, dropping the barrier in the Energy Landscape below!" : "<strong>羥基剪斷啟動（[H] = " + prm.hPct + " at.%）</strong>：殘留 Al–OH 剪斷 OAl₃ 橋接並將密度降至 " + rhoVal + " g/cm³，下方 Energy Landscape 清楚呈現 barrier 隨含氫量即時下降！")
-            : (en ? "<strong>Dry O₃-ALD Limit ([H] ≤ 1 at.%):</strong> Without Al–OH scissors, dense OAl₃ stays locked. Slide [H] right to watch the barrier drop!" : "<strong>乾燥 O₃-ALD 極限（[H] ≤ 1 at.%）</strong>：少了 Al–OH 剪斷網路，緻密 OAl₃ 鎖死遷移；把左側 [H] 滑桿往右拉就能看到下方能障直線下降！");
+            ? (en ? "<strong>Hydroxyl Scission Active ([H] = " + prm.hPct + " at.%):</strong> Covalent Al–OH cuts OAl₃ bridges and lowers density to " + rhoVal + " g/cm³, lowering the effective migration barrier (see Energy Landscape)." : "<strong>羥基剪斷啟動（[H] = " + prm.hPct + " at.%）</strong>：殘留 Al–OH 剪斷 OAl₃ 橋接並將密度降至 " + rhoVal + " g/cm³，右方 Energy Landscape 顯示遷移能障隨含氫量顯著下降。")
+            : (en ? "<strong>Dry O₃-ALD Limit ([H] ≤ 1 at.%):</strong> Without Al–OH scissors, dense OAl₃ stays locked. Increase [H] to observe the barrier reduction." : "<strong>乾燥 O₃-ALD 極限（[H] ≤ 1 at.%）</strong>：少了 Al–OH 剪斷網路，緻密 OAl₃ 鎖死遷移；調高左側 [H] 參數可觀察能障下降趨勢。");
         }
 
         /* --- 4. Shimizu (1982) & Skeldon (2006) — LAST IN a-Al2O3 SERIES --- */
@@ -2930,12 +2930,12 @@
           var eaField = Math.max(0.85, 1.55 - (prm.field - 5) * 0.08).toFixed(2);
           hudLeft = '<div class="hud-chip is-cyan"><span class="k">t<sub>Al</sub></span> 0.40–0.43</div><div class="hud-chip is-amber"><span class="k">t<sub>O/OH</sub></span> 0.57–0.60</div><div class="hud-chip is-coral"><span class="k">E<sub>a</sub>(E)</span> ≈ ' + eaField + ' eV</div>';
           hudRight = '<span class="k">' + (en ? "Mechanism" : "機制") + '</span> Pringle Place-Exchange';
-          alertHtml = en ? "⚠ High-field (10⁷ V/cm) + hydrous electrolyte: DO NOT extrapolate to zero-field dry thermal films!" : "⚠ 10⁷ V/cm 強電場＋含水電解液：不可外推至零場乾燥熱退火膜！";
+          alertHtml = en ? "Caution: 10⁷ V/cm high-field + hydrous electrolyte data; do not extrapolate to zero-field dry thermal films." : "適用條件限制：10⁷ V/cm 強電場＋含水電解液環境，不可外推至零場乾燥熱退火膜。";
           narr = pRaw < 0.28
             ? (en ? "<strong>1. Xe Marker Anchored:</strong> An inert Xe plane is implanted near the surface before high-field growth." : "<strong>1. 建立不動 Xe marker</strong>：先在初始陽極膜植入極薄 Xe 標記作為內／外側新生厚度的原點。")
             : (pRaw <= 0.72
                 ? (en ? "<strong>2. Simultaneous Counter-Migration:</strong> Under E = " + prm.field + " MV/cm, Al³⁺ moves outward while O²⁻/OH⁻ moves inward via cooperative place-exchange." : "<strong>2. 強場同步反向換位</strong>：在 E = " + prm.field + " MV/cm 下，Al³⁺ 向外、O²⁻/OH⁻ 向內以 cooperative place-exchange 同步移動。")
-                : (en ? "<strong>3. RBS/TEM Reads t_Al = 0.40–0.43:</strong> ~42% new oxide grows outside Xe (Al³⁺) and ~58% inside (O²⁻/OH⁻)." : "<strong>3. RBS/TEM 讀出 t<sub>Al</sub> = 0.40–0.43</strong>：Xe 外側長出 ~42% 新膜、內側 ~58%，直接證實雙向同遷！"));
+                : (en ? "<strong>3. RBS/TEM Reads t_Al = 0.40–0.43:</strong> ~42% new oxide grows outside Xe (Al³⁺) and ~58% inside (O²⁻/OH⁻)." : "<strong>3. RBS/TEM 讀出 t<sub>Al</sub> = 0.40–0.43</strong>：Xe 外側長出 ~42% 新膜、內側 ~58%，直接證實陽／陰離子雙向協同遷移。"));
         }
 
         /* --- 8B. AlOx / HK Amorphous Mixed Polyhedral Structure (Network vs. Local Off-Center) --- */
@@ -3012,7 +3012,7 @@
             if (en) hudLeft = '<div class="hud-chip is-cyan"><span class="k">AlOₓ [Lit]</span> CN 4–6 (mostly 4–5)</div><div class="hud-chip is-emerald"><span class="k">MOₓ [Lit]</span> CN 6–8 (stable 7–8)</div><div class="hud-chip is-violet"><span class="k">O₃ [Inf.]</span> 2 MOₓ + 1 AlOₓ</div>';
             hudRight = '<span class="k">' + (en ? "State" : "狀態") + '</span> ' + (en ? "Amorphous Interwoven" : "非晶多面體交織網");
             alertAmber = true;
-            alertHtml = en ? "ℹ Scope Note: Applies to amorphous state only; crystallization may cause AlOₓ precipitation." : "ℹ 備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
+            alertHtml = en ? "Scope Note: Applies to amorphous state only; crystallization diverges and may cause AlOₓ precipitation." : "適用範圍備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
             narr = en
               ? "<strong>Amorphous Interwoven Network ([Lit] + [Inference]):</strong> Two MOₓ (HfOₓ/ZrOₓ, CN 6–8, stable 7–8) and one AlOₓ (CN 4–6, amorphous mostly 4–5) share a 3-coordinated vertex oxygen O₃ (BVS 1.89–1.94 [Inference])."
               : "<strong>非晶混成多面體網路（[文獻]＋[推論]）</strong>：MOₓ（HfOₓ/ZrOₓ，配位 6–8、穩定 7–8）與 AlOₓ（配位 4–6、非晶常見 4–5）[文獻]，由兩顆 MOₓ 與一顆 AlOₓ 共用同一頂點形成三配位混合氧 O₃（BVS 1.89–1.94）[推論]。";
@@ -3078,10 +3078,10 @@
             hudLeft = '<div class="hud-chip is-cyan"><span class="k">Off-Center [Inf.]</span> 0.3–0.5 Å</div><div class="hud-chip is-cyan"><span class="k">Al–O Bond</span> 1.75–1.85 Å (AlO₄/₅)</div><div class="hud-chip is-violet"><span class="k">O₂ BVS [Inf.]</span> 1.89–1.94</div>';
             hudRight = '<span class="k">' + (en ? "Epistemic Tag" : "證據層級") + '</span> ' + (en ? "First-Principles [Inference]" : "第一性原理 [推論]");
             alertAmber = true;
-            alertHtml = en ? "ℹ Scope Note: Applies to amorphous state only; crystallization may cause AlOₓ precipitation." : "ℹ 備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
+            alertHtml = en ? "Scope Note: Applies to amorphous state only; crystallization diverges and may cause AlOₓ precipitation." : "適用範圍備註：本頁僅描繪非晶混成態；若發生結晶將偏離此結構，可能導致 AlOₓ 析出。";
             narr = en
               ? "<strong>Why Al³⁺ Prefers AlO₄/AlO₅ Over AlO₆ in Wide MO₇₋₈ Cages [Inference]:</strong> Staying centered stretches Al–O bonds too long (>2.1 Å, under-bonded); collapsing 0.3–0.5 Å toward one wall restores optimal covalent Al–O length (1.75–1.85 Å) and opens an opposite free-volume pocket."
-              : "<strong>為何 Al³⁺ 在寬大 MO₇₋₈ 籠內偏愛 AlO₄/AlO₅ 而非 AlO₆ [推論]</strong>：若待在籠正中央會把 Al–O 鍵拉太長（>2.1 Å、鍵價不足）；向單側偏心塌縮 0.3–0.5 Å 就能抓回最舒服的 4–5 根共價鍵（1.75–1.85 Å），對側則空出自由體積口袋。";
+              : "<strong>為何 Al³⁺ 在寬大 MO₇₋₈ 籠內偏愛 AlO₄/AlO₅ 而非 AlO₆ [推論]</strong>：若待在籠正中央會把 Al–O 鍵拉太長（>2.1 Å、鍵價不足）；向單側偏心塌縮 0.3–0.5 Å 可維持較穩定之 4–5 配位共價鍵長（1.75–1.85 Å），並於對側形成自由體積孔穴。";
           }
         }
 
@@ -3135,7 +3135,7 @@
             out.push('<line x1="406" y1="226" x2="508" y2="226" stroke="var(--emerald)" stroke-width="2.6" marker-end="url(#arrEmerald)"/>');
             out.push('<text x="458" y="206" fill="var(--emerald-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "Topology Relax" : "拓撲鬆弛") + '</text>');
             out.push('<text x="458" y="246" fill="var(--text-muted)" font-size="9.2" font-weight="700" text-anchor="middle">' + (en ? "Edge → Corner" : "共邊 → 共頂") + '</text>');
-            out.push('<text x="458" y="261" fill="var(--emerald-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Zero O Loss!" : "無氧流失！") + '</text>');
+            out.push('<text x="458" y="261" fill="var(--emerald-strong)" font-size="9.2" font-weight="800" text-anchor="middle">' + (en ? "Zero O Loss" : "無氧流失") + '</text>');
 
             // Right box: Lower-density, Lower-CN (Corner-sharing) — STILL ZERO V_O!
             out.push('<rect x="520" y="88" width="326" height="272" rx="14" fill="var(--emerald)" fill-opacity="0.055" stroke="var(--emerald)" stroke-opacity="0.55" stroke-width="1.6"/>');
@@ -3166,7 +3166,7 @@
               out.push('<text x="' + cx.toFixed(1) + '" y="' + (ry + 4) + '" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + sym + charge + '</text>');
             });
             out.push('<text x="683" y="330" fill="var(--text-secondary)" font-size="9.8" font-weight="700" text-anchor="middle">' + (en ? "Lower CN_O + Free Volume · Fully Oxidized" : "氧配位同步降低 ＋ 自由體積增大 · 全正價") + '</text>');
-            out.push('<text x="683" y="347" fill="var(--emerald-strong)" font-size="10" font-weight="900" text-anchor="middle">✓ V_O = 0 (' + (en ? "No Sub-Oxide / No Gap States" : "無 sub-oxide、無缺氧能隙態") + ')</text>');
+            out.push('<text x="683" y="347" fill="var(--emerald-strong)" font-size="10" font-weight="900" text-anchor="middle">V_O = 0 (' + (en ? "No Sub-Oxide / No Gap States" : "無 sub-oxide、無缺氧能隙態") + ')</text>');
 
             hudLeft = '<div class="hud-chip is-emerald"><span class="k">O/M</span> ' + stoichStr + ' (' + (en ? "Intact" : "守恆") + ')</div><div class="hud-chip is-cyan"><span class="k">' + (en ? "Cause" : "原因") + '</span> ' + (en ? "CN_M ↓ & CN_O ↓ Together" : "CN_M 與 CN_O 同步下降") + '</div><div class="hud-chip is-emerald"><span class="k">V_O</span> 0 (' + (en ? "None" : "無額外缺氧") + ')</div>';
             hudRight = '<span class="k">' + (en ? "Conclusion" : "結論") + '</span> ' + (en ? "Lower CN ≠ More V_O" : "配位變小 ≠ V_O 變多");
@@ -3174,7 +3174,7 @@
             alertHtml = "";
             narr = en
               ? "<strong>Why Lower CN Does NOT Imply V_O:</strong> Because [O]/[M] = CN_M / CN_O, shifting from compact edge-sharing to lower-density corner-sharing lowers both CN_M and CN_O simultaneously — keeping O/M = " + stoichStr + " with zero oxygen vacancies and zero sub-oxide."
-              : "<strong>為何配位數變小不代表 V_O 變多</strong>：由鍵數守恆 [O]/[M] = CN_M / CN_O，只要多面體從緊密共邊轉為較鬆散的共頂網路，CN_M 與 CN_O 會同步下降，化學計量比依然精準守恆於 " + stoichStr + "，完全沒有缺氧！";
+              : "<strong>為何配位數變小不代表 V_O 變多</strong>：由鍵數守恆 [O]/[M] = CN_M / CN_O，只要多面體從緊密共邊轉為較鬆散的共頂網路，CN_M 與 CN_O 會同步下降，化學計量比依然精準守恆於 " + stoichStr + "，完全維持化學計量，無氧空缺產生。";
           } else {
             out.push('<text x="460" y="64" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en
               ? "True Oxygen Deficiency (V_O Formed): Chemical O Removal Drops [O]/[M] Below " + stoichStr + " & Leaves Electronic Defect States"
@@ -3218,8 +3218,8 @@
               out.push('<text x="' + cx + '" y="' + (py + 4) + '" fill="var(--text-primary)" font-size="10.2" font-weight="800" text-anchor="middle">' + (isHk ? "Hf³⁺/⁴⁺" : "Al^δ+") + '</text>');
             });
             out.push('<text x="331" y="340" fill="var(--coral-strong)" font-size="10" font-weight="800" text-anchor="middle">' + (isHk
-              ? (en ? "Local MO₇ → MO₆ AND [O]/[M] < 2.00 (True V_O!)" : "局部 MO₇ → MO₆ 且 [O]/[M] < 2.00（真實缺氧！）")
-              : (en ? "Local AlO₅ → AlO₄ AND [O]/[Al] < 1.50 (True V_O!)" : "局部 AlO₅ → AlO₄ 且 [O]/[Al] < 1.50（真實缺氧！）")) + '</text>');
+              ? (en ? "Local MO₇ → MO₆ AND [O]/[M] < 2.00 (True V_O)" : "局部 MO₇ → MO₆ 且 [O]/[M] < 2.00（真實缺氧）")
+              : (en ? "Local AlO₅ → AlO₄ AND [O]/[Al] < 1.50 (True V_O)" : "局部 AlO₅ → AlO₄ 且 [O]/[Al] < 1.50（真實缺氧）")) + '</text>');
 
             // Right card: Electronic Fingerprints of True V_O
             out.push('<rect x="594" y="88" width="248" height="272" rx="14" fill="var(--bg-card)" stroke="var(--coral)" stroke-opacity="0.55" stroke-width="1.5"/>');
@@ -3233,12 +3233,12 @@
             out.push('<text x="620" y="252" fill="var(--text-secondary)" font-size="9.5">' + (en ? "Fixed (+) charge & V_th / leakage shift" : "產生固定正電荷、V_th 漂移與漏電") + '</text>');
             out.push('<line x1="610" y1="276" x2="826" y2="276" stroke="var(--border-subtle)"/>');
             out.push('<text x="718" y="302" fill="var(--amber-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "V_O ↑  ⇒  Local CN ↓  (True)" : "V_O 變多 ⇒ 局部 CN 變小（成立）") + '</text>');
-            out.push('<text x="718" y="324" fill="var(--coral-strong)" font-size="9.8" font-weight="900" text-anchor="middle">' + (en ? "CN ↓  ⇏  V_O ↑  (Not Always!)" : "CN 變小 ⇏ V_O 變多（不必然！）") + '</text>');
+            out.push('<text x="718" y="324" fill="var(--coral-strong)" font-size="9.8" font-weight="900" text-anchor="middle">' + (en ? "CN ↓  ⇏  V_O ↑  (Not Always)" : "CN 變小 ⇏ V_O 變多（不必然成立）") + '</text>');
 
             hudLeft = '<div class="hud-chip is-coral"><span class="k">O/M</span> &lt; ' + stoichStr + ' (' + (en ? "Deficient" : "缺氧") + ')</div><div class="hud-chip is-coral"><span class="k">' + (en ? "Signature" : "指紋") + '</span> ' + (en ? "Sub-Oxide + Gap States" : "次氧化態 ＋ 能隙態") + '</div><div class="hud-chip is-amber"><span class="k">Logic</span> V_O ↑ ⇒ CN ↓ (CN ↓ ⇏ V_O ↑)</div>';
             hudRight = '<span class="k">' + (en ? "Regime" : "狀態") + '</span> ' + (en ? "True Oxygen Vacancy" : "真實氧空缺 V_O");
             alertAmber = true;
-            alertHtml = en ? "⚠ True V_O requires actual O/M depletion + electronic signatures (XPS sub-oxide / gap states), not just lower CN." : "⚠ 唯有實質缺氧（O/M 下降）並伴隨 XPS 次氧化態或能隙缺陷態時，CN 降低才代表 V_O 增加。";
+            alertHtml = en ? "Note: True V_O requires actual O/M depletion plus electronic signatures (XPS sub-oxide / gap states), not merely lower CN." : "判別基準：唯有實質缺氧（O/M 下降）並伴隨 XPS 次氧化態或能隙缺陷態時，CN 降低才對應 V_O 增加。";
             narr = en
               ? "<strong>When Lower CN Really Means V_O:</strong> Chemical oxygen extraction drops [O]/[M] below " + stoichStr + ", breaking bonds on adjacent cations (local CN ↓) AND leaving unmistakable electronic fingerprints (V_O⁰ gap states / sub-oxide or V_O²⁺ fixed charge)."
               : "<strong>何時配位數變小才真的代表 V_O 變多</strong>：唯有透過化學抽氧使 [O]/[M] 實質低於 " + stoichStr + "，緊鄰陽離子斷鍵降配位，並同時產生 XPS 次氧化態、能隙態或固定正電荷，才屬於真實 V_O。";
@@ -3258,7 +3258,7 @@
             var push = Math.sin(pRaw * Math.PI);
             var alX = 342 + push * 58, alY = 232;
             out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--coral)" fill-opacity="0.05" stroke="var(--coral)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/>');
-            out.push('<text x="460" y="66" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en ? "Löper (2018) Ultra-Pure Alkali-Free a-SiO₂: Over-Bonded Tricluster (BVS=2.50!) → ≤ 2.2 Å in 60 s at 1000°C!" : "Löper (2018) 超高純無鹼 a-SiO₂：過鍵 tricluster (BVS=2.50!) 死鎖 → 1000°C 60 s 移動不超過 2.2 Å！") + '</text>');
+            out.push('<text x="460" y="66" fill="var(--coral-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (en ? "Löper (2018) Ultra-Pure Alkali-Free a-SiO₂: Over-Bonded Tricluster (BVS=2.50) → ≤ 2.2 Å in 60 s at 1000°C" : "Löper (2018) 超高純無鹼 a-SiO₂：過鍵 tricluster (BVS=2.50) 受阻 → 1000°C 60 s 位移 ≤ 2.2 Å") + '</text>');
 
             var oOld = { x: 242, y: 232 }, oTop = { x: 460, y: 132 }, oMid = { x: 454, y: 254 }, oBot = { x: 460, y: 332 }, oNew = { x: 678, y: 232 };
             [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
@@ -3269,12 +3269,12 @@
             out.push('<line x1="560" y1="90" x2="' + oTop.x + '" y2="' + oTop.y + '" stroke="var(--coral)" stroke-width="2.6"/>');
             out.push('<circle cx="564" cy="88" r="14" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="1.9"/>');
             out.push('<text x="564" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="800" text-anchor="middle">Al</text>');
-            out.push('<text x="646" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="900">BVS = 2.50!</text>');
+            out.push('<text x="646" y="92" fill="var(--coral-strong)" font-size="10.5" font-weight="900">BVS = 2.50</text>');
 
             [oOld, oTop, oMid, oBot].forEach(function (pt) { out.push('<line x1="' + alX + '" y1="' + alY + '" x2="' + pt.x + '" y2="' + pt.y + '" stroke="var(--coral)" stroke-width="2.8"/>'); });
             if (push > 0.35) {
               out.push('<line x1="485" y1="168" x2="485" y2="296" stroke="var(--coral)" stroke-width="3" stroke-dasharray="6 4" opacity="' + push.toFixed(2) + '"/>');
-              out.push('<text x="542" y="236" fill="var(--coral-strong)" font-size="11" font-weight="900" opacity="' + push.toFixed(2) + '">' + (en ? "Deadlock Wall!" : "過鍵死鎖高牆！") + '</text>');
+              out.push('<text x="542" y="236" fill="var(--coral-strong)" font-size="11" font-weight="900" opacity="' + push.toFixed(2) + '">' + (en ? "Over-Bonded Barrier" : "過鍵受阻能障") + '</text>');
             }
             [{ pt: oOld, lbl: "O₁", c: "var(--svg-oxy-stroke)" }, { pt: oTop, lbl: "O*", c: "var(--coral)" }, { pt: oMid, lbl: "O₃", c: "var(--svg-oxy-stroke)" }, { pt: oBot, lbl: "O₄", c: "var(--svg-oxy-stroke)" }, { pt: oNew, lbl: "O₅", c: "var(--svg-oxy-stroke)" }].forEach(function (o) {
               out.push('<circle cx="' + o.pt.x + '" cy="' + o.pt.y + '" r="14" fill="var(--svg-oxy-fill)" stroke="' + o.c + '" stroke-width="2.2"/>');
@@ -3284,17 +3284,17 @@
             out.push('<circle cx="' + alX + '" cy="' + alY + '" r="18" fill="var(--coral)" stroke="#fff" stroke-width="2"/>');
             out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
 
-            hudLeft = '<div class="hud-chip is-coral"><span class="k">Löper D<sub>max</sub></span> ≤ 4×10⁻¹⁸ cm²/s</div><div class="hud-chip is-coral"><span class="k">BVS(O*)</span> 2.50 (+0.50!)</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≤ ' + lLA.toFixed(1) + ' Å</div>';
+            hudLeft = '<div class="hud-chip is-coral"><span class="k">Löper D<sub>max</sub></span> ≤ 4×10⁻¹⁸ cm²/s</div><div class="hud-chip is-coral"><span class="k">BVS(O*)</span> 2.50 (+0.50)</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≤ ' + lLA.toFixed(1) + ' Å</div>';
             hudRight = '<span class="k">ToF-SIMS</span> ' + (en ? "Alkali-Free Deadlock" : "無鹼乾膜幾乎不動");
             narr = en
-              ? "<strong>Löper (2018) Alkali-Free Deadlock:</strong> Without Na⁺ or H⁺ to neutralize [AlO₄]⁻, Al³⁺ forces a BVS=2.50 tricluster and moves ≤ " + lLA.toFixed(1) + " Å at " + prm.temp + "°C for " + prm.secs + " s. Switch left to Frischat (1969) to see the 10⁴–10⁵× jump!"
-              : "<strong>Löper (2018) 無鹼乾膜死鎖</strong>：少了 Na⁺/H⁺ 補償 [AlO₄]⁻，被迫生成 BVS=2.50 過鍵 tricluster，在 " + prm.temp + "°C 退火 " + prm.secs + " s 總位移仍 ≤ " + lLA.toFixed(1) + " Å！點擊左側切換 Frischat (1969) 立刻看補償後如何暴衝 4–5 個數量級！";
+              ? "<strong>Löper (2018) Alkali-Free Deadlock:</strong> Without Na⁺ or H⁺ to neutralize [AlO₄]⁻, Al³⁺ forces a BVS=2.50 tricluster and moves ≤ " + lLA.toFixed(1) + " Å at " + prm.temp + "°C for " + prm.secs + " s. Compare with Frischat (1969) for the 10⁴–10⁵× diffusivity contrast."
+              : "<strong>Löper (2018) 無鹼乾膜死鎖</strong>：少了 Na⁺/H⁺ 補償 [AlO₄]⁻，被迫生成 BVS=2.50 過鍵 tricluster，在 " + prm.temp + "°C 退火 " + prm.secs + " s 總位移 ≤ " + lLA.toFixed(1) + " Å；切換至 Frischat (1969) 可對照電價補償後擴散係數提升 4–5 個數量級之機制。";
           } else {
             var alX = lerp(332, 588, s), alY = 232 - saddleBell * 12;
             out.push('<polygon points="242,126 460,88 678,126 678,334 460,372 242,334" fill="var(--emerald)" fill-opacity="0.05" stroke="var(--emerald)" stroke-opacity="0.42" stroke-width="1.8" stroke-dasharray="5 4"/>');
             out.push('<text x="460" y="66" fill="var(--emerald-strong)" font-size="11.2" font-weight="800" text-anchor="middle">' + (isH
-              ? (en ? "Frischat (1969) / Wet Unlock: Trace H⁺ Forms Si–O(H)–Al (BVS≈2.00) → ~34.6 nm in 60 s at 1000°C!" : "Frischat (1969) / 質子解鎖：痕量 H⁺ 形成 Si–O(H)–Al (BVS≈2.00) → 1000°C 60 s 明確移動 ~34.6 nm！")
-              : (en ? "Frischat (1969) Infrasil Glass: Trace Na⁺ Neutralizes [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s!" : "Frischat (1969) Infrasil 石英玻璃：微量 Na⁺ 中和 [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s！")) + '</text>');
+              ? (en ? "Frischat (1969) / Wet Unlock: Trace H⁺ Forms Si–O(H)–Al (BVS≈2.00) → ~34.6 nm in 60 s at 1000°C" : "Frischat (1969) / 質子解鎖：痕量 H⁺ 形成 Si–O(H)–Al (BVS≈2.00) → 1000°C 60 s 擴散位移 ~34.6 nm")
+              : (en ? "Frischat (1969) Infrasil Glass: Trace Na⁺ Neutralizes [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s" : "Frischat (1969) Infrasil 石英玻璃：微量 Na⁺ 中和 [AlO₄]⁻ (BVS≈2.00) → D ≈ 1×10⁻¹³ cm²/s")) + '</text>');
 
             var oOld = { x: 242 - s * 10, y: 232 }, oTop = { x: 460, y: 132 + saddleBell * 8 }, oMid = { x: 454 + lerp(-14, 14, s), y: 254 }, oBot = { x: 460, y: 332 - saddleBell * 8 }, oNew = { x: 678 + (1 - s) * 10, y: 232 };
             [{x:152,y:152},{x:152,y:314},{x:460,y:60},{x:768,y:152},{x:768,y:314}].forEach(function (sn) {
@@ -3325,11 +3325,11 @@
             out.push('<circle cx="' + alX + '" cy="' + alY + '" r="17.5" fill="var(--emerald)" stroke="#fff" stroke-width="2"/>');
             out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#052e16" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
 
-            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Frischat D</span> ≈ 1×10⁻¹³ cm²/s (10⁴–10⁵×!)</div><div class="hud-chip is-emerald"><span class="k">BVS(O₂)</span> ≈ 2.00</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≈ ' + lFNm.toFixed(1) + ' nm</div>';
+            hudLeft = '<div class="hud-chip is-emerald"><span class="k">Frischat D</span> ≈ 1×10⁻¹³ cm²/s (10⁴–10⁵×)</div><div class="hud-chip is-emerald"><span class="k">BVS(O₂)</span> ≈ 2.00</div><div class="hud-chip"><span class="k">L(' + prm.temp + '°C,' + prm.secs + 's)</span> ≈ ' + lFNm.toFixed(1) + ' nm</div>';
             hudRight = '<span class="k">Infrasil</span> D<sub>O</sub> &gt; D<sub>Al</sub> &gt; D<sub>Si</sub>';
             narr = en
-              ? "<strong>Frischat (1969) Charge-Compensated Unlock:</strong> Trace " + (isH ? "H⁺" : "Na⁺") + " neutralizes [AlO₄]⁻ (BVS ≈ 2.00, no tricluster!), allowing Al to migrate ~" + lFNm.toFixed(1) + " nm at " + prm.temp + "°C (" + prm.secs + " s) — over 150× farther than Löper (2018)!"
-              : "<strong>Frischat (1969) 電價補償解鎖</strong>：微量 " + (isH ? "H⁺（Si–O(H)–Al）" : "Na⁺（Infrasil）") + " 中和 [AlO₄]⁻（BVS ≈ 2.00，免除過鍵死鎖），在 " + prm.temp + "°C " + prm.secs + " s 下明確移動約 " + lFNm.toFixed(1) + " nm（比 Löper 遠 150 倍以上！）";
+              ? "<strong>Frischat (1969) Charge-Compensated Unlock:</strong> Trace " + (isH ? "H⁺" : "Na⁺") + " neutralizes [AlO₄]⁻ (BVS ≈ 2.00, no tricluster!), allowing Al to migrate ~" + lFNm.toFixed(1) + " nm at " + prm.temp + "°C (" + prm.secs + " s) — over 150× farther than Löper (2018)."
+              : "<strong>Frischat (1969) 電價補償解鎖</strong>：微量 " + (isH ? "H⁺（Si–O(H)–Al）" : "Na⁺（Infrasil）") + " 中和 [AlO₄]⁻（BVS ≈ 2.00，免除過鍵受阻），在 " + prm.temp + "°C " + prm.secs + " s 下擴散位移約 " + lFNm.toFixed(1) + " nm（較 Löper 高出 150 倍以上）。";
           }
         }
 
@@ -3339,8 +3339,8 @@
           out.push('<rect x="80" y="210" width="760" height="168" rx="8" fill="var(--cyan)" fill-opacity="0.07" stroke="var(--cyan-border)" stroke-width="1.6"/>');
           out.push('<text x="155" y="362" fill="var(--cyan-strong)" font-size="11.5" font-weight="800">High-k ' + (en ? "Substrate" : "基底表層") + '</text>');
           out.push('<text x="460" y="68" fill="' + (isAct ? "var(--emerald-strong)" : "var(--amber-strong)") + '" font-size="11.2" font-weight="800" text-anchor="middle">' + (isAct
-            ? (en ? "Shong (2013) 200–300°C TMA ALD Cycles 1–5: Surface CLE/PLE (0.4–0.9 eV) Swaps Al into Top 0.2–0.4 nm!" : "Shong (2013) 200–300°C TMA ALD 前 1–5 循環：表面 ligand exchange (0.4–0.9 eV) 原地生成 0.2–0.4 nm 混層！")
-            : (en ? "Buried (>5 Cycles): Once Capped by Bulk a-Al₂O₃, Surface CLE/PLE Shuts Off & Al–O Bonds Pin!" : "埋覆後（>5 循環）：一旦被體相 a-Al₂O₃ 蓋住，表面換位通道關閉，Al–O 鍵釘死！")) + '</text>');
+            ? (en ? "Shong (2013) 200–300°C TMA ALD Cycles 1–5: Surface CLE/PLE (0.4–0.9 eV) Swaps Al into Top 0.2–0.4 nm" : "Shong (2013) 200–300°C TMA ALD 前 1–5 循環：表面 ligand exchange (0.4–0.9 eV) 於表層形成 0.2–0.4 nm 化學混層")
+            : (en ? "Buried (>5 Cycles): Once Capped by Bulk a-Al₂O₃, Surface CLE/PLE Shuts Off & Al–O Bonds Pin" : "埋覆後（>5 循環）：一旦被體相 a-Al₂O₃ 蓋住，表面換位通道關閉，轉為體相 Al–O 鍵結")) + '</text>');
 
           if (isAct) {
             out.push('<rect x="82" y="210" width="756" height="58" fill="var(--emerald)" fill-opacity="0.10" stroke="var(--emerald-border)" stroke-dasharray="4 3"/>');
@@ -3372,13 +3372,13 @@
               out.push('<circle cx="' + (ax + vib).toFixed(1) + '" cy="212" r="15" fill="var(--amber)" stroke="#fff" stroke-width="1.8"/>');
               out.push('<text x="' + (ax + vib).toFixed(1) + '" y="216" fill="#451a03" font-size="10.5" font-weight="900" text-anchor="middle">Al</text>');
             });
-            out.push('<text x="460" y="294" fill="var(--amber-strong)" font-size="12.2" font-weight="800" text-anchor="middle">' + (en ? "CLE/PLE Shut Off — Bulk Al–O Pinned (Switch to High-k Bulk Model for Annealing!)" : "表面換位已關閉 — 體相 Al–O 鍵釘死（後續退火請改看 High-k 體相模型！）") + '</text>');
+            out.push('<text x="460" y="294" fill="var(--amber-strong)" font-size="12.2" font-weight="800" text-anchor="middle">' + (en ? "CLE/PLE Shut Off — Bulk Al–O Pinned (See High-k Bulk Model for Post-Deposition Annealing)" : "表面換位已關閉 — 體相 Al–O 鍵釘死（後續熱退火參見 High-k 體相模型）") + '</text>');
           }
 
           hudLeft = '<div class="hud-chip is-emerald"><span class="k">T<sub>ALD</sub></span> 200–300 °C</div><div class="hud-chip is-emerald"><span class="k">E<sub>CLE/PLE</sub></span> 0.4–0.9 eV</div><div class="hud-chip"><span class="k">' + (en ? "Intermix" : "原位混層") + '</span> 0.2–0.4 nm</div>';
           hudRight = '<span class="k">Shong 2013</span> ' + (isAct ? "Surface Ligand Exchange" : "Buried & Pinned");
           narr = isAct
-            ? (en ? "<strong>Athermal Surface Ligand Exchange (Shong 2013):</strong> During 250°C TMA ALD cycles 1–5, CH₃ ligand exchange swaps Al directly into the top 0.2–0.4 nm (0.4–0.9 eV) with zero bulk thermal diffusion!" : "<strong>沉積態表面 ligand exchange（Shong 2013）</strong>：250°C TMA ALD 前 1–5 循環中，前驅物脫除 CH₄ 並原地把 Al 換入 High-k 頂部 0.2–0.4 nm（0.4–0.9 eV），這不是退火熱擴散！")
+            ? (en ? "<strong>Athermal Surface Ligand Exchange (Shong 2013):</strong> During 250°C TMA ALD cycles 1–5, CH₃ ligand exchange swaps Al directly into the top 0.2–0.4 nm (0.4–0.9 eV) with zero bulk thermal diffusion." : "<strong>沉積態表面 ligand exchange（Shong 2013）</strong>：250°C TMA ALD 前 1–5 循環中，前驅物脫除 CH₄ 並原地把 Al 換入 High-k 頂部 0.2–0.4 nm（0.4–0.9 eV），此屬沉積期表面反應，非熱退火體擴散。")
             : (en ? "<strong>Post-Closure Pinning:</strong> Once buried under bulk a-Al₂O₃, surface CLE/PLE stops completely." : "<strong>埋覆後通道關閉</strong>：被體相 a-Al₂O₃ 覆蓋後表面反應即結束，後續退火走體相多面體遷移模型。");
         }
 
@@ -3405,7 +3405,7 @@
           // Highlight the open V_O saddle doorway corridor in O-poor!
           if (isPoor && oHopT > 0.2) {
             out.push('<rect x="380" y="196" width="160" height="78" rx="38" fill="var(--amber)" fill-opacity="' + (0.14 * oHopT).toFixed(3) + '" stroke="var(--amber)" stroke-opacity="' + (0.65 * oHopT).toFixed(2) + '" stroke-width="1.8" stroke-dasharray="5 3"/>');
-            out.push('<text x="460" y="294" fill="var(--amber-strong)" font-size="10.2" font-weight="900" text-anchor="middle" opacity="' + Math.min(1, oHopT * 1.2).toFixed(2) + '">' + (en ? "Saddle V_O Channel Open!" : "鞍點 V_O 通道敞開！") + '</text>');
+            out.push('<text x="460" y="294" fill="var(--amber-strong)" font-size="10.2" font-weight="900" text-anchor="middle" opacity="' + Math.min(1, oHopT * 1.2).toFixed(2) + '">' + (en ? "Saddle V_O Channel Open" : "鞍點 V_O 通道開啟") + '</text>');
           }
 
           out.push('<ellipse cx="336" cy="232" rx="116" ry="98" fill="' + cVar + '" fill-opacity="0.05" stroke="' + cVar + '" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="6 4"/>');
@@ -3415,13 +3415,13 @@
           drawHostPoly7(out, 132, 232, sym, cVar, -1, sym + "O₇ (CN=7)");
           var rMiss = (isPoor && oHopT < 0.78) ? 5 : -1;
           var rLbl = isPoor
-            ? (oHopT < 0.78 ? (en ? sym + "O₆ (CN 7→6 ≈ AlO₆!)" : sym + "O₆（降配位 7→6，近 AlO₆！）") : (en ? sym + "O₇ (O₃ refilled)" : sym + "O₇（鞍點氧補位）"))
+            ? (oHopT < 0.78 ? (en ? sym + "O₆ (CN 7→6)" : sym + "O₆（配位降階 7→6）") : (en ? sym + "O₇ (O₃ refilled)" : sym + "O₇（鞍點氧補位）"))
             : (en ? sym + "O₇ (Intact CN=7)" : sym + "O₇（完整無缺口）");
           drawHostPoly7(out, 782, 232, sym, cVar, rMiss, rLbl);
 
           // Step-by-step coordination drop banner
           out.push('<text x="460" y="68" fill="var(--text-secondary)" font-size="11.2" font-weight="800" text-anchor="middle">' + (isPoor
-            ? (en ? ("a-" + sym + "O₂ (O-poor): " + sym + "O₇ drops to " + sym + "O₆ (near AlO₆ scale) → saddle O₃ hops in & opens V_O channel!") : ("a-" + sym + "O₂（O-poor）：宿主 " + sym + "O₇ 降配位成 " + sym + "O₆（近 AlO₆ 尺度）→ 鞍點氧 O₃ 跳入，正前方開出 V_O 通道！"))
+            ? (en ? ("a-" + sym + "O₂ (O-poor): " + sym + "O₇ drops to " + sym + "O₆ → saddle O₃ hops in & opens V_O channel") : ("a-" + sym + "O₂（O-poor）：宿主 " + sym + "O₇ 降配位成 " + sym + "O₆→ 鞍點氧 O₃ 躍遷補位並開啟 V_O 通道"))
             : (en ? ("a-" + sym + "O₂ (O-rich): Intact " + sym + "O₇₋₈ cages block channel → higher off-center self-trapping barrier") : ("a-" + sym + "O₂（O-rich）：完整 " + sym + "O₇₋₈ 籠無空口 → AlO₄/AlO₅ 須克服較高偏心自陷 barrier"))) + '</text>');
 
           if (isPoor && oHopT > 0.25) {
@@ -3446,16 +3446,16 @@
           out.push('<circle cx="' + alX + '" cy="' + alY + '" r="17.5" fill="' + alCol + '" stroke="#fff" stroke-width="2"/>');
           out.push('<text x="' + alX + '" y="' + (alY + 4.5) + '" fill="#082f49" font-size="12" font-weight="900" text-anchor="middle">Al³⁺</text>');
 
-          hudLeft = '<div class="hud-chip ' + (isPoor ? "is-amber" : "is-cyan") + '"><span class="k">Host CN</span> ' + (isPoor ? (sym + 'O₇ → ' + sym + 'O₆ (≈AlO₆)') : (sym + 'O₇₋₈ Intact')) + '</div><div class="hud-chip is-emerald"><span class="k">E<sub>a,am</sub></span> ' + (isHf ? (isPoor ? "1.5–2.2 eV" : "2.0–2.6 eV") : (isPoor ? "1.3–2.0 eV" : "1.8–2.4 eV")) + '</div><div class="hud-chip"><span class="k">BVS</span> 1.89–1.94</div>';
+          hudLeft = '<div class="hud-chip ' + (isPoor ? "is-amber" : "is-cyan") + '"><span class="k">Host CN</span> ' + (isPoor ? (sym + 'O₇ → ' + sym + 'O₆ (CN 7→6)') : (sym + 'O₇₋₈ Intact')) + '</div><div class="hud-chip is-emerald"><span class="k">E<sub>a,am</sub></span> ' + (isHf ? (isPoor ? "1.5–2.2 eV" : "2.0–2.6 eV") : (isPoor ? "1.3–2.0 eV" : "1.8–2.4 eV")) + '</div><div class="hud-chip"><span class="k">BVS</span> 1.89–1.94</div>';
           hudRight = '<span class="k">' + (isHf ? "vs. a-ZrO₂" : "vs. a-HfO₂") + '</span> ' + (isHf ? (en ? "+0.2 eV higher (Stronger Hf–O)" : "高 ~0.2 eV（Hf–O 鍵能較強）") : (en ? "-0.2 eV lower (5–10% weaker Zr–O)" : "低 ~0.2 eV（Zr–O 鍵能低 5–10%）"));
           if (prm.temp > tcLim) {
             alertAmber = !isHf;
             alertHtml = isHf
-              ? (en ? ("⚠ " + prm.temp + "°C > bulk HfO₂ T_c (~500°C): Miotti (2007) had NO XRD/TEM check for 0% crystallinity!") : ("⚠ " + prm.temp + "°C 逾 HfO₂ 塊材 T_c (~500°C)：Miotti (2007) 原文未做 XRD/TEM 驗零結晶！"))
-              : (en ? ("⚠ " + prm.temp + "°C > bulk a-ZrO₂ T_c (300–400°C): 0% crystallinity needs <1.5 nm confinement or Al-rich mix!") : ("⚠ " + prm.temp + "°C 逾純 a-ZrO₂ T_c (300–400°C)：維持純非晶須 <1.5 nm 限域或富 Al 混層！"));
+              ? (en ? ("Caution: " + prm.temp + "°C > bulk HfO₂ T_c (~500°C); Miotti (2007) lacked XRD/TEM verification for 0% crystallinity.") : ("警語：" + prm.temp + "°C 已逾 HfO₂ 塊材 T_c (~500°C)，且 Miotti (2007) 未做 XRD/TEM 驗證零結晶。"))
+              : (en ? ("Caution: " + prm.temp + "°C > bulk ZrO₂ T_c (300–400°C); 0% crystallinity requires <1.5 nm confinement or Al-rich mix.") : ("警語：" + prm.temp + "°C 已逾純 ZrO₂ T_c (300–400°C)，維持純非晶須 <1.5 nm 限域或富 Al 混層。"));
           }
           narr = isPoor
-            ? (en ? "<strong>MO₇ → MO₆ Drop + Saddle V_O Channel (" + sym + "O₂):</strong> Removing 1 vertex O drops host " + sym + "O₇ to " + sym + "O₆ (matching AlO₆ scale); blocking saddle O₃ hops into that vacancy and opens a direct V_O channel ahead of Al³⁺!" : "<strong>" + sym + "O₇ → " + sym + "O₆ 降配位＋鞍點 V_O 開通道</strong>：右側宿主少 1 顆頂點氧降成 " + sym + "O₆（配位尺度貼近 AlO₆），攔路的鞍點氧 O₃ 順勢跳入缺口，直接把空心 V_O 通道讓到 Al³⁺ 正前方！")
+            ? (en ? "<strong>MO₇ → MO₆ Drop + Saddle V_O Channel (" + sym + "O₂):</strong> Removing 1 vertex O drops host " + sym + "O₇ to " + sym + "O₆ ; blocking saddle O₃ hops into that vacancy and opens a direct V_O channel ahead of Al³⁺." : "<strong>" + sym + "O₇ → " + sym + "O₆ 降配位＋鞍點 V_O 開通道</strong>：右側宿主少 1 顆頂點氧降成 " + sym + "O₆，減緩空間擁擠並促使鞍點氧 O₃ 躍遷補位，於 Al³⁺ 前方開啟 V_O 通道。")
             : (en ? "<strong>Intact " + sym + "O₇₋₈ Cage (O-rich):</strong> All vertex oxygens are intact; Al³⁺ sits in an off-center AlO₄/AlO₅ self-trapped nest facing a higher barrier (~0.2 eV lower in a-ZrO₂ than a-HfO₂)." : "<strong>完整 " + sym + "O₇₋₈ 氧籠（O-rich）</strong>：頂點氧全數完整無空口，Al³⁺ 須克服較高偏心自陷能障（相同條件下 a-ZrO₂ 因 Zr–O 鍵略弱而低 ~0.2 eV）。");
         }
 
@@ -3469,10 +3469,10 @@
           out.push('<ellipse cx="460" cy="232" rx="374" ry="132" fill="' + (reg === "al_rich" ? "var(--coral)" : "var(--violet)") + '" fill-opacity="0.06" stroke="' + (reg === "al_rich" ? "var(--coral-border)" : "var(--violet-border)") + '" stroke-width="1.5" stroke-dasharray="6 5"/>');
 
           var cap = reg === "la_rich"
-            ? (en ? "1. La-rich / Al-poor: Basic La³⁺ Annihilates OAl₃ → Isolated AlO₄/₅ Hops Rapidly in Soft LaO₇₋₉ Sea (Al ≫ La)" : "1. La-rich / Al-poor（稀 Al 區）：強鹼 La³⁺ 殲滅 OAl₃ → 孤立 AlO₄/₅ 於軟 LaO₇₋₉ 離子海高速遷移（Al 遠快於 La）")
+            ? (en ? "1. La-rich / Al-poor: Basic La³⁺ Annihilates OAl₃ → Isolated AlO₄/₅ Hops Rapidly in Soft LaO₇₋₉ Sea (Al ≫ La)" : "1. La-rich / Al-poor（稀 Al 區）：強鹼性 La₂O₃ 解聚 OAl₃ → 孤立 AlO₄/₅ 於軟 LaO₇₋₉ 離子海高速遷移（Al 遠快於 La）")
             : (reg === "stoich"
                 ? (en ? "2. 1:1 a-LaAlO₃: Local Coordination Rises to AlO₆ & Cross-Linked Network Self-Limits Both Al and La" : "2. 1:1 a-LaAlO₃（等比例區）：局部配位升至 AlO₆ 且網路重新交聯，Al 與 La 遷移雙雙自限變慢")
-                : (en ? "3. La-poor / Al-rich: Rigid a-Al₂O₃ OAl₃ Backbone Locks Al; Bulky La³⁺ Must Depolymerize Boundary First!" : "3. La-poor / Al-rich（富 Al 側）：剛性 OAl₃ 網格鎖住 Al，大體積 La³⁺ 須在邊界逐層拆解 OAl₃ 才能推進！"));
+                : (en ? "3. La-poor / Al-rich: Rigid a-Al₂O₃ OAl₃ Backbone Locks Al; Bulky La³⁺ Must Depolymerize Boundary First" : "3. La-poor / Al-rich（富 Al 側）：剛性 OAl₃ 網格鎖住 Al，大體積 La³⁺ 須在邊界逐層拆解 OAl₃ 方能推進"));
           out.push('<text x="460" y="68" fill="' + (reg === "al_rich" ? "var(--coral-strong)" : "var(--violet-strong)") + '" font-size="11" font-weight="800" text-anchor="middle">' + cap + '</text>');
 
           // Draw La3+ nodes (count depends on regime: 5 in La-rich, 3 in 1:1, 1 attacking from left in Al-rich!)
@@ -3495,7 +3495,7 @@
               out.push('<circle cx="' + hx + '" cy="92" r="13" fill="var(--coral-bg)" stroke="var(--coral)" stroke-width="1.8"/>');
               out.push('<text x="' + hx + '" y="96" fill="var(--coral-strong)" font-size="10" font-weight="800" text-anchor="middle">Al</text>');
             });
-            out.push('<text x="612" y="96" fill="var(--coral-strong)" font-size="10.2" font-weight="900">' + (en ? "Rigid OAl₃ Bottleneck!" : "剛性 OAl₃ 拆解瓶頸！") + '</text>');
+            out.push('<text x="612" y="96" fill="var(--coral-strong)" font-size="10.2" font-weight="900">' + (en ? "Rigid OAl₃ Bottleneck" : "剛性 OAl₃ 解聚瓶頸") + '</text>');
             out.push('<line x1="176" y1="232" x2="216" y2="232" stroke="var(--violet)" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arrAmber)"/>');
             out.push('<text x="155" y="274" fill="var(--violet-strong)" font-size="9.8" font-weight="800" text-anchor="middle">' + (en ? "La³⁺ attacks boundary" : "La³⁺ 邊界解聚進攻") + '</text>');
           }
@@ -3523,12 +3523,12 @@
 
           hudLeft = '<div class="hud-chip is-violet"><span class="k">ΔH<sub>f</sub></span> -34.8 kJ/mol cat</div><div class="hud-chip is-cyan"><span class="k">Al³⁺</span> ' + (reg === "la_rich" ? "Very Fast" : (reg === "stoich" ? "Moderate-Slow" : "Locked (OAl₃)")) + '</div><div class="hud-chip is-amber"><span class="k">La³⁺</span> ' + (reg === "la_rich" ? "Moderate" : (reg === "stoich" ? "Slow (CN 9–12)" : "Boundary Attack")) + '</div>';
           hudRight = '<span class="k">T<sub>c</sub>(a-LAO)</span> 850–900 °C';
-          if (prm.temp >= 850) alertHtml = en ? "⚠ ≥850°C approaches a-LaAlO₃ crystallization T_c (850–900°C)!" : "⚠ ≥850°C 已逼近 a-LaAlO₃ 結晶溫度 T_c（850–900°C）！";
+          if (prm.temp >= 850) alertHtml = en ? "Caution: ≥850°C approaches a-LaAlO₃ crystallization T_c (850–900°C)." : "警語：≥850°C 已接近 a-LaAlO₃ 結晶溫度 T_c（850–900°C）。";
           narr = reg === "la_rich"
-            ? (en ? "<strong>La-rich / Al-poor (Fastest):</strong> OAl₃ is completely annihilated; isolated AlO₄/₅ hops rapidly in the soft LaO₇₋₉ sea (D*_Al ≫ D*_La — see 3-regime chart below)." : "<strong>La-rich / Al-poor（最快速區）</strong>：強鹼 La³⁺ 徹底殲滅 OAl₃，孤立 AlO₄/₅ 在軟 LaO₇₋₉ 離子海高速移動（D*_Al 遠快於 D*_La，見下方三區間比較圖）。")
+            ? (en ? "<strong>La-rich / Al-poor (Fastest):</strong> OAl₃ is depolymerized; isolated AlO₄/₅ hops rapidly in the soft LaO₇₋₉ sea (D*_Al ≫ D*_La — see 3-regime chart below)." : "<strong>La-rich / Al-poor（最快速區）</strong>：強鹼 La₂O₃ 有效解聚 OAl₃，孤立 AlO₄/₅ 在軟 LaO₇₋₉ 離子海高速移動（D*_Al 遠快於 D*_La，見下方三區間比較圖）。")
             : (reg === "stoich"
                 ? (en ? "<strong>1:1 a-LaAlO₃ (Self-Limiting):</strong> Rising AlO₆ coordination and cross-linking slow both Al³⁺ and La³⁺ down." : "<strong>1:1 a-LaAlO₃（交聯自限區）</strong>：局部配位升至 AlO₆ 且網路交聯變緊，Al³⁺ 與 La³⁺ 遷移速度雙雙下降。")
-                : (en ? "<strong>La-poor / Al-rich (OAl₃ Bottleneck):</strong> Dense a-Al₂O₃ OAl₃ clusters lock Al and resist bulky La³⁺; progress is gated by interfacial La³⁺ depolymerizing OAl₃!" : "<strong>La-poor / Al-rich（OAl₃ 瓶頸區）</strong>：剛性 a-Al₂O₃ 的 OAl₃ 網格鎖住 Al、也擋住大體積 La³⁺，推進速度取決於 La³⁺ 在邊界逐層拆解 OAl₃！"));
+                : (en ? "<strong>La-poor / Al-rich (OAl₃ Bottleneck):</strong> Dense a-Al₂O₃ OAl₃ clusters lock Al and resist bulky La³⁺; progress is gated by interfacial La³⁺ depolymerizing OAl₃." : "<strong>La-poor / Al-rich（OAl₃ 瓶頸區）</strong>：剛性 a-Al₂O₃ 之 OAl₃ 骨架約束 Al 並阻礙大體積 La³⁺ 滲入，推進速率取決於 La³⁺ 於介面逐層解聚 OAl₃。"));
         }
 
         svg.innerHTML = out.join("");
